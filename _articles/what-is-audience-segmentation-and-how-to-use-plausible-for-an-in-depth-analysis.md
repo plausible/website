@@ -8,7 +8,7 @@ permalink: /audience-segmentation
 ---
 Most analytics tools make audience segmentation harder than it needs to be. Buried menus, complex setup and data already incomplete because visitors rejected your cookie banner. Plausible skips the consent layer entirely: no cookies means complete data, and every filter is one click on the dashboard.
 
-![Audience segmentation in Plausible Analytics](/uploads/plausible-visitor-segmentation.png "Audience segmentation in Plausible Analytics")
+![Audience segmentation in Plausible Analytics](/uploads/plausible-visitor-segmentation.webp "Audience segmentation in Plausible Analytics")
 
 1. Ordered list
 {:toc}

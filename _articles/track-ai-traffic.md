@@ -15,7 +15,7 @@ Plausible automatically groups visits from ChatGPT, Claude, Perplexity, Gemini, 
   secondary_text="View AI traffic demo"
 %}
 
-![Plausible Analytics dashboard filtered by the AI Assistants channel, showing sources and entry pages](/uploads/ai-traffic-analytics.png "AI traffic analytics in Plausible")
+![Plausible Analytics dashboard filtered by the AI Assistants channel, showing sources and entry pages](/uploads/ai-traffic-analytics.webp "AI traffic analytics in Plausible")
 
 1. Ordered list
 {:toc}

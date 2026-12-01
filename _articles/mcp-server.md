@@ -19,7 +19,7 @@ Your assistant gets read-only access to the same aggregated stats you see in you
   secondary_text="Read the setup guide"
 %}
 
-![Plausible dashboard alongside a ChatGPT conversation ranking blog posts by Google search traffic](/uploads/plausible-mcp.png)
+![Plausible dashboard alongside a ChatGPT conversation ranking blog posts by Google search traffic](/uploads/plausible-mcp.webp)
 
 1. Ordered list
 {:toc}
