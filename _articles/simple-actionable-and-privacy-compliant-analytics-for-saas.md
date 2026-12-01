@@ -31,7 +31,7 @@ Plausible gives you accurate, privacy-friendly analytics built for the SaaS jour
 
 {% include cta-buttons.html %}
 
-![Web analytics for SaaS](/uploads/plausible-ecommerce-saas.png "Web analytics for SaaS")
+![A Plausible dashboard faded behind five points for SaaS: conversion-focused metrics, accurate revenue attribution, GDPR, CCPA and PECR compliance, funnels and segments with cross-subdomain tracking plus team collaboration tools](/uploads/plausible-ecommerce-saas.webp "Web analytics for SaaS")
 
 1. Ordered list
 {:toc}

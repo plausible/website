@@ -13,7 +13,7 @@ Plausible is trusted by {{ site.data.site.subscriber_count }} paying subscribers
 
 {% include cta-buttons.html %}
 
-![White label web analytics for SaaS platforms and website builders](/uploads/plausible-whitelabel.png "Plausible: White label web analytics")
+![White label web analytics for SaaS platforms and website builders](/uploads/plausible-whitelabel.webp "Plausible: White label web analytics")
 
 1. Ordered list
 {:toc}
