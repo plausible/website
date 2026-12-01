@@ -55,6 +55,14 @@ See what's happening on your website right now, where the traffic is coming from
 
 **[Explore real-time web analytics →](/real-time-web-analytics)**
 
+## Use your data outside the dashboard
+
+The dashboard is designed to be enough on its own. When you need to share stats, build a custom report or use the data in your own tools, you can take it with you.
+
+Export a [CSV](/docs/export-stats) of the current view, send [email](/docs/email-reports) or [Slack](/docs/slack-reports) reports and share a live view with a [shared link](/docs/shared-links) or [embedded dashboard](/docs/embed-dashboard). Build custom reports with the [Looker Studio connector](/looker-studio-connector) or the [Stats API](/docs/stats-api). You can also [ask questions through your AI assistant](/mcp-server). Enterprise plans include [scheduled raw event data exports](/docs/raw-data-export) for your data warehouse.
+
+**[See all ways to access your data →](/docs/data-access)**
+
 <aside class="more-features mt-12 p-5 sm:p-6 bg-gray-100 rounded-lg grid sm:grid-cols-2 gap-6 sm:gap-10">
   <div>
     <h2>And there’s more</h2>
@@ -68,8 +76,6 @@ See what's happening on your website right now, where the traffic is coming from
     <li><a class="feature-link" href="/docs/user-journeys">User journeys</a></li>
     <li><a class="feature-link" href="/docs/scroll-depth">Scroll depth</a></li>
     <li><a class="feature-link" href="/docs/custom-props/introduction">Custom properties</a></li>
-    <li><a class="feature-link" href="/docs/email-reports">Email reports</a></li>
-    <li><a class="feature-link" href="/docs/shared-links">Shared dashboards</a></li>
   </ul>
 </aside>
 </div>
