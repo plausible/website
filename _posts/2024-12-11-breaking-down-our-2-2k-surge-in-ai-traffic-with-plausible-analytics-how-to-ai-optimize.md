@@ -189,9 +189,7 @@ Now, “llms.txt” files are making an appearance. According to [the](https://l
 
 > We propose that those interested in providing LLM-friendly content add a /llms.txt file to their site. This is a markdown file that provides brief background information and guidance, along with links to markdown files (which can also link to external sites) providing more detailed information. This can be used, for instance, in order to provide information necessary for coders to use a library, or as part of research to learn about a person or organization and so forth. You are free to use the llms.txt logo on your site to indicate your support if you wish.
 
-Even though there’s nothing official about this, if you notice the list of projects already using an `llms.txt` file in [this library](https://llmstxt.site/), you will notice that Anthropic itself uses it too. And who is Anthropic? It’s the creator of Claude AI. So there must be some merit in this optimization.
-
-Thank us later.
+Our [llms.txt file](https://plausible.io/llms.txt) gives assistants a starting point for questions about installing Plausible. For example, it points them to the site-specific snippet for most sites and to our official NPM package when a developer wants to bundle the tracker with their app.
 
 ### Write content for citation and reference purposes
 
