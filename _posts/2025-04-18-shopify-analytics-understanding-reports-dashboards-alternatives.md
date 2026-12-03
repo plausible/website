@@ -16,6 +16,8 @@ Shopify Analytics is a capable commerce reporting system. It connects traffic to
 
 For most merchants, the practical setup is Shopify Analytics for commerce and Plausible for website traffic, campaigns and conversions. GA4 is mainly worth the additional complexity when your reporting depends heavily on the Google advertising ecosystem or advanced custom explorations.
 
+If you want to jump straight to the setup, follow our [Shopify integration guide](https://plausible.io/docs/shopify-integration).
+
 1. Ordered list
 {:toc}
 
@@ -193,7 +195,7 @@ Google Analytics uses cookies and app identifiers to measure interactions. Its s
 
 Plausible is a privacy-first alternative to Google Analytics built around a different premise: you shouldn't need to become a data engineer to understand how your website is performing.
 
-No cookies and no personal data collection. Plausible itself does not create a need for an analytics consent banner. Add the script to your theme and a custom pixel for checkout, and you have a focused analytics setup for your Shopify store.
+No cookies and no personal data collection. Plausible itself does not create a need for an analytics consent banner.
 
 ### Why Plausible is different
 
@@ -227,19 +229,11 @@ Plausible's code is [publicly available on GitHub](https://github.com/plausible/
 
 ### How to set up Plausible on Shopify
 
-**Step 1: Add the tracking script**
+Add the Plausible snippet to your Shopify theme to see which pages people visit and which campaigns bring them to your store. To follow those visits through checkout, add a custom pixel under **Settings → Customer events**. The pixel can track checkout pages and record a purchase with its order value.
 
-1. In your Shopify admin, go to Sales Channels > Online Store > Themes
-2. Click "..." next to your active theme and select "Edit code"
-3. Open the `theme.liquid` file
-4. Copy the current snippet from your Plausible site settings and paste it just before the closing `</head>` tag
-5. Save and confirm data is appearing in your Plausible dashboard
+If Shopify requires consent for the pixel, purchases from shoppers who skip or decline the banner can be missing from Plausible. That can explain why you see fewer purchases in Plausible than orders in Shopify.
 
-**Step 2: Add ecommerce tracking (optional)**
-
-To track checkout events and revenue in Plausible, follow the [Shopify integration guide](https://plausible.io/docs/shopify-integration). This covers setting up purchase goals, revenue tracking and connecting checkout events so your Plausible dashboard reflects sales alongside traffic.
-
-Once configured, you'll see conversion data and revenue inside the same dashboard as your standard traffic metrics.
+Follow the [Shopify integration guide](https://plausible.io/docs/shopify-integration) for the theme setup, pixel code and steps to verify a test order.
 
 ### Using Plausible with Shopify
 

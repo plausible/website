@@ -43,7 +43,7 @@ We also support [proxying our script as a first-party connection](https://plausi
 
 You can import past stats so seasonal trends and year-over-year comparisons stay intact inside Plausible. Our [import tool](https://plausible.io/docs/google-analytics-import) automatically detects time ranges to prevent double counting or gaps in your data.
 
-If your store runs on WordPress, WooCommerce or Shopify, setup takes minutes. We have a [WordPress plugin](https://plausible.io/wordpress-analytics-plugin) and direct integrations with the most common platforms. You can also install via [Google Tag Manager](https://plausible.io/gtm-template) or add the script directly to any site or framework. See all [installation guides](https://plausible.io/docs/integration-guides).
+For WordPress and WooCommerce, install our [WordPress plugin](https://plausible.io/wordpress-analytics-plugin). On Shopify, our [integration guide](https://plausible.io/docs/shopify-integration) shows how to track storefront visits and purchases. You can also install via [Google Tag Manager](https://plausible.io/gtm-template) or add the script directly to any site or framework. See all [installation guides](https://plausible.io/docs/integration-guides).
 
 You can run Plausible alongside GA during the transition to compare results before removing anything.
 
