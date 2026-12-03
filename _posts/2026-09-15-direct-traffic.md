@@ -40,7 +40,7 @@ They don't have to type them. Someone can reach a specific product page or artic
 * A link in a PDF, slide deck or downloaded document.
 * A copied URL pasted into the address bar.
 * A bookmark or a suggestion from their browser history.
-* A QR code pointing to the page.
+* A [QR code pointing to the page](/blog/qr-code-tracking).
 
 When a browser opens a link, it can tell your site where the visitor came from. That information is called the **referrer**. Apps and documents don't always supply one, and an untagged URL may offer no other clue.
 

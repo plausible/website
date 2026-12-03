@@ -152,7 +152,7 @@ Sometimes the source and landing page are enough to explain a visit. But when yo
 
 ## 6. Check campaign traffic with UTM parameters
 
-That is the role of campaign tagging. Referral data alone is not enough for reliable campaign tracking. Links in email, apps, QR codes, documents and private messages may otherwise be recorded as Direct, and a platform name alone cannot distinguish one campaign from another.
+That is the role of campaign tagging. Referral data alone is not enough for reliable campaign tracking. Links in email, apps, [QR codes](/blog/qr-code-tracking), documents and private messages may otherwise be recorded as Direct, and a platform name alone cannot distinguish one campaign from another.
 
 UTM parameters are labels added to the destination URL. A tagged link can look like this:
 

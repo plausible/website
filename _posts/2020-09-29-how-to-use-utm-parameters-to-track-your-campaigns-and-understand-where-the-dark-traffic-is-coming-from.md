@@ -32,6 +32,8 @@ The volume of "android-app" entries in your Plausible "Top Sources" report will 
 
 Tagging your links with UTM parameters is a solution to minimize dark traffic even further.
 
+For printed campaigns, our [QR code tracking guide](/blog/qr-code-tracking) shows how to tag the destination link, compare flyer placements and measure bookings in Plausible.
+
 ## How do I see UTM campaign stats in Plausible Analytics?
 
 When you have UTM tagged links in your emails, social media and other platforms, you can see clicks on these links in your Plausible Analytics dashboard. You can see referral sources of your traffic, even those that would otherwise be listed as "Direct / None": 
