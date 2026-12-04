@@ -1,17 +1,14 @@
 ---
 layout: post
-title: "What is PII? Meaning and examples of personal data you shouldn't send to analytics"
+title: "What is PII? Types, examples and what to watch out for"
 description: PII (personally identifiable information) is any data that can identify a person. See what counts, real examples in URLs, forms and emails, and how to keep it out of your analytics.
 slug: pii-examples
 date: 2026-06-17T15:20:20.000Z
+last_modified_at: 2026-12-04
 author: hricha-shandily
 image: /uploads/pii-examples.png
 image-alt: examples of personal data that should not be sent to analytics
 ---
-
-Website analytics is useful when it helps you understand what people do on your site. It becomes risky when it starts collecting details that can identify a person.
-
-That is where PII comes in.
 
 PII, or personally identifiable information, is any information that can identify a specific person either on its own or when combined with other data.
 
