@@ -11,7 +11,7 @@ With GA4, you can't. Ecommerce revenue tracking in GA requires cookies, which me
 
 {% include cta-buttons.html %}
 
-![Website analytics for ecommerce](/uploads/plausible-for-ecommerce.png "Website analytics for ecommerce")
+![A Plausible dashboard faded behind four points: paid ads and campaign tracking, accurate revenue attribution, custom goals and sales funnel tracking and GDPR, CCPA and PECR compliance](/uploads/plausible-for-ecommerce.webp "Website analytics for ecommerce")
 
 1. Ordered list
 {:toc}
@@ -97,7 +97,7 @@ For open-ended exploration, [user journeys](https://plausible.io/docs/user-journ
 
 You can send monetary values alongside custom events to [track revenue for your store](https://plausible.io/docs/ecommerce-revenue-tracking). Revenue attribution shows you which campaigns and landing pages generate the most revenue, not just the most clicks. It works from the visit itself, so you don't need customer IDs, payment-provider API keys or records of individual shoppers.
 
-![Plausible ecommerce revenue tracking](/uploads/plausible-ecommerce-revenue-goal.png "Plausible ecommerce revenue tracking")
+![Plausible ecommerce revenue tracking](/uploads/plausible-ecommerce-revenue-goal.webp "Plausible ecommerce revenue tracking")
 
 Revenue tracking supports multiple currencies. You'll see total revenue and average order value in your dashboard, and all revenue metrics are fully filterable by date, referral source, campaign, entry page, country or device.
 

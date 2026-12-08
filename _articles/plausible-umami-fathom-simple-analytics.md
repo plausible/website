@@ -73,7 +73,7 @@ And if you need session recordings or individual user profiles, none of these fo
 
 ## When Plausible is the better fit
 
-Plausible makes the most sense when you want the whole chain in the EU, from the company to the servers it uses. Or when you want to know the company will be around and independent in five years. We've been doing this since 2019, we answer to our subscribers and nobody else, and the code is open for anyone to audit.
+Plausible makes the most sense when you want the whole chain in the EU, from the company to the servers it uses. Or when you want to know the company will be around and independent in five years. We've been doing this since 2018, we answer to our subscribers and nobody else, and the code is open for anyone to audit.
 
 Beyond the basics you get [funnels](/docs/funnel-analysis), [ecommerce revenue](/docs/ecommerce-revenue-tracking), the [Search Console integration](/docs/google-search-console-integration) and a [stats API](/docs/stats-api), all on the same simple dashboard.
 

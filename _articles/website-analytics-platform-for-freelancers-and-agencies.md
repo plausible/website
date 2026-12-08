@@ -31,7 +31,7 @@ Plausible replaces that with a dashboard any client can read in 30 seconds. No t
 
 {% include cta-buttons.html %}
 
-![Google Analytics alternative for agencies, freelancers and consultants](/uploads/plausible-freelancers-agencies.png "Google Analytics alternative for agencies, freelancers and consultants")
+![A Plausible dashboard faded behind four points: automated email reports, team collaboration tools, a holistic network overview and GA4 import](/uploads/plausible-freelancers-agencies.webp "Google Analytics alternative for agencies, freelancers and consultants")
 
 1. Ordered list
 {:toc}
@@ -50,7 +50,7 @@ Here's the longer [comparison with GA4](/vs-google-analytics).
 
 You manage all your client sites, your own site and any side projects from one Plausible login, and switch between them in a click.
 
-![Switch between sites in Plausible Analytics](/uploads/plausible-all-sites.png "Switch between sites in Plausible Analytics")
+![Switch between sites in Plausible Analytics](/uploads/plausible-all-sites.webp "Switch between sites in Plausible Analytics")
 
 Agencies split ownership in different ways, and you can mix them:
 
@@ -72,7 +72,7 @@ Most clients never need to log in.
 
 **Guest access** works for clients who want more. You can [invite them](/docs/users-roles) with view-only access or let them manage settings too.
 
-![Plausible email reports](/uploads/email-reports.webp "Plausible email reports")
+![Plausible email reports](/uploads/plausible-email-reports-settings.webp "Plausible email reports")
 
 ## Show clients what your work is doing
 
@@ -82,7 +82,7 @@ Clients pay you for results, so the dashboard should make those easy to point at
 * **Campaigns:** tag your links with UTM parameters using our [UTM builder](/utm-builder) and every campaign shows up with its visitors and conversions.
 * **Conversions:** signups, purchases, downloads and outbound clicks can all be [goals](/docs/goal-conversions), most of them without touching code. Business plan sites also get [revenue tracking](/docs/ecommerce-revenue-tracking), [funnels](/docs/funnel-analysis) and [user journeys](/docs/user-journeys).
 
-If you build monthly reports in Looker Studio, the [Looker Studio connector](/docs/looker-studio) lets you reuse one template across all client sites.
+If you build monthly reports in Google Data Studio, the [Data Studio connector](/docs/looker-studio) lets you reuse one template across all client sites.
 
 For a quick client question or a first draft of an update, [connect your AI assistant to Plausible](/mcp-server). Ask about a specific client site, compare its traffic and conversions or summarize the month’s changes. You’ll need to be a member of the team that owns the site; guest access alone does not support the connection.
 

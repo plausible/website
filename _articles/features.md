@@ -59,7 +59,7 @@ See what's happening on your website right now, where the traffic is coming from
 
 The dashboard is designed to be enough on its own. When you need to share stats, build a custom report or use the data in your own tools, you can take it with you.
 
-Export a [CSV](/docs/export-stats) of the current view, send [email](/docs/email-reports) or [Slack](/docs/slack-reports) reports and share a live view with a [shared link](/docs/shared-links) or [embedded dashboard](/docs/embed-dashboard). Build custom reports with the [Looker Studio connector](/looker-studio-connector) or the [Stats API](/docs/stats-api). You can also [ask questions through your AI assistant](/mcp-server). Enterprise plans include [scheduled raw event data exports](/docs/raw-data-export) for your data warehouse.
+Export a [CSV](/docs/export-stats) of the current view, send [email](/docs/email-reports) or [Slack](/docs/slack-reports) reports and share a live view with a [shared link](/docs/shared-links) or [embedded dashboard](/docs/embed-dashboard). Build custom reports with the [Data Studio connector](/looker-studio-connector) or the [Stats API](/docs/stats-api). You can also [ask questions through your AI assistant](/mcp-server). Enterprise plans include [scheduled raw event data exports](/docs/raw-data-export) for your data warehouse.
 
 **[See all ways to access your data →](/docs/data-access)**
 
