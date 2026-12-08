@@ -9,7 +9,7 @@ Matomo and Plausible both offer a way out of Google Analytics, but they make dif
 
 Plausible is built for people who need to understand their traffic and conversions without turning analytics into a separate discipline. It deliberately does not reproduce every report or visitor-level view found in Matomo.
 
-Matomo, formerly known as Piwik, was founded in 2007 and is the most well known open source alternative to Google Analytics. [Plausible Analytics](https://plausible.io) launched in 2019 and has grown to become a widely used alternative. Let's look at where they differ.
+Matomo, formerly known as Piwik, was founded in 2007 and is the most well known open source alternative to Google Analytics. [Plausible Analytics](https://plausible.io) was started in December 2018 and has grown to become a widely used alternative. Let's look at where they differ.
 
 ## Choose based on the tradeoff
 

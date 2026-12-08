@@ -31,7 +31,7 @@ For those who hoped ChatGPT might one day rival Google as a traffic source, the 
 
 Yet when we look at our own numbers, the picture isn’t entirely bleak. Engagement signals are up, even as traffic fell. Here’s what we’re seeing:
 
-Below is the screenshot of our [live Plausible dashboard](https://plausible.io/plausible.io?f=is,source,chatgpt.com&period=custom&keybindHint=C&from=2025-07-21&to=2025-08-26&comparison=previous_period) for the period starting 21 July, compared to the previous period, filtered for ChatGPT-referred traffic.
+Below is the screenshot of our [live Plausible dashboard](https://plausible.io/plausible.io?f=is,source,chatgpt.com&period=custom&keybindHint=C&from=2025-07-21&to=2025-08-26&comparison=previous_period) for the period starting 21 July, compared to the previous period, filtered for ChatGPT-referred traffic. You can [track ChatGPT and other AI traffic](https://plausible.io/track-ai-traffic) on your own site the same way.
 
 ![drop in traffic from chatgpt since 21 july 2025](/uploads/21-jul-chatgpt-traffic-drop.png "drop in traffic from chatgpt since 21 july 2025")
 

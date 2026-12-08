@@ -32,7 +32,7 @@ Here’s what we do differently.
 
 {% include cta-buttons.html %}
 
-![Plausible: The most accurate web analytics tool](/uploads/plausible-most-accurate-web-analytics.png "Plausible: The most accurate web analytics tool")
+![A Plausible dashboard faded behind four points: no sampling or modeling, built-in bot and spam filtering, ad blocker resilience and fresh data](/uploads/plausible-most-accurate-web-analytics.webp "Plausible: The most accurate web analytics tool")
 
 1. Ordered list
 {:toc}
