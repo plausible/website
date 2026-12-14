@@ -7,7 +7,7 @@ permalink: "/privacy"
 
 **TL;DR:** For plausible.io visitors, we do not use cookies and we do not collect any personal data. If you decide to create an account, we ask for the bare minimum and only share it with services that are absolutely necessary for the app to function.
 
-At Plausible Analytics, we are committed to complying with GDPR, CCPA, PECR and other privacy regulations on our website and in our analytics product. The privacy of your data — and it is your data, not ours! — is a big deal to us.
+At Plausible Analytics, we are committed to complying with GDPR, CCPA, PECR and other privacy regulations on our website and in our analytics product. The privacy of your data (and it is your data, not ours!) is a big deal to us.
 
 In this policy, we lay out what data we collect and why, how your data is handled and your rights to your data. We promise we never sell your data: never have, never will.
 
@@ -114,7 +114,7 @@ Your account data (customers and subscribers):
 
 For visitors to plausible.io:
 
-- **Friendly Captcha** (European, Germany): spam protection on our registration and login pages
+- **Friendly Captcha** (European, Germany): spam protection on our registration and password reset pages
 - **Algolia and Anthropic** *(optional)*: documentation search, only if you use the search on our docs site. Algolia provides the search and Anthropic powers the AI answers. Anthropic doesn't use your search questions to train its AI models.
 - **Mailchimp** *(optional)*: blog subscriptions, only if you subscribe to our blog. Open and link tracking are disabled on all emails.
 
@@ -134,7 +134,7 @@ We retain your information for as long as your account is active and as necessar
 
 We do not retain personal data longer than necessary to fulfill the purposes described in this policy, unless a longer retention period is required by law.
 
-You can delete your Plausible Analytics account at any time. All your data will be permanently deleted without undue delay upon account deletion.
+You can delete your Plausible Analytics account at any time. All your data will be permanently deleted without undue delay upon account deletion. Copies in our encrypted backups are removed automatically within 30 days.
 
 ---
 
@@ -159,5 +159,5 @@ Contact us at privacy@plausible.io with any questions, comments or concerns.
 
 ---
 
-**Last updated: November 2026**  
-Clarified wording. No change to how we handle your data.
+**Last updated: December 2026**  
+Corrected where spam protection runs and added how long backup copies are kept. No change to how we handle your data.

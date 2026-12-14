@@ -55,9 +55,11 @@ You are solely responsible for properly canceling your account. An email to canc
 
 If you cancel the service before the end of your current paid period, your cancellation will take effect at the end of the current billing cycle and you will not be charged again. All of your stats will be inaccessible after the time you paid for expires.
 
-If your trial expires without a paid subscription, or your paid subscription lapses, we will stop collecting new stats and eventually permanently delete the affected team's dashboards and all their stats unless you subscribe or resubscribe. We will notify you before deletion so you have time to subscribe, resubscribe or [export your stats](https://plausible.io/docs/export-stats). Deleted dashboards and stats cannot be recovered. Data may remain in backups for a limited period before permanent deletion.
+If your trial expires without a paid subscription, or your paid subscription lapses, we will stop collecting new stats and eventually permanently delete the affected team's dashboards and all their stats unless you subscribe or resubscribe. We will notify you before deletion so you have time to subscribe, resubscribe or [export your stats](https://plausible.io/docs/export-stats). Deleted dashboards and stats cannot be recovered.
 
 You can choose to [delete your account](https://plausible.io/docs/delete-account) and all your site stats at any time. All your stats will be permanently deleted without undue delay when you delete your Plausible Analytics account.
+
+In both cases, copies in our encrypted backups are removed automatically within 30 days.
 
 We reserve the right to suspend or terminate your account and refuse any current or future use of the service for any reason at any time. Such termination will result in the deactivation or deletion of your account or access to your data. Plausible Analytics reserves the right to refuse service to anyone for any reason at any time.
 
@@ -131,6 +133,6 @@ If you have a question about these Terms of Service, please [contact us](https:/
 
 ---
 
-**Last updated: September 2026**
+**Last updated: December 2026**
 
-Added an explicit policy for stopping stats collection and deleting dashboards and stats after trial expiry or subscription lapse, with advance notice.
+Added how long backup copies are kept after deletion.

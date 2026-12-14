@@ -97,6 +97,8 @@ All data will be permanently deleted without undue delay upon deletion. This act
 
 You instruct Plausible Analytics to delete the affected team's dashboards and stats after trial expiry or subscription lapse in accordance with the [Cancellation and termination section of our Terms of Service](https://plausible.io/terms#cancellation-and-termination). We will notify you before deletion so you have time to subscribe, resubscribe or export your stats. This deletion is irreversible.
 
+In both cases, copies in our encrypted backups are removed automatically within 30 days.
+
 ## Customer undertakings and Plausible Analytics assistance
 
 * Customer warrants that it has the necessary rights to provide visitor data for processing.
@@ -127,6 +129,6 @@ If you have questions about this DPA, contact us at privacy@plausible.io.
 
 ---
 
-**Last updated: November 2026**
+**Last updated: December 2026**
 
-Minor clarifications. No changes to data handling.
+Added how long backup copies are kept after deletion. No changes to data handling.
