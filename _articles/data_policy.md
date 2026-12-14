@@ -61,7 +61,7 @@ The next section explains how we generate daily visitor identifiers without stor
 
 We do not generate persistent identifiers. We do not use cookies, browser cache or local storage to identify visitors.
 
-Every HTTP request includes IP address and User-Agent. We use these to generate a daily identifier:
+Every HTTP request includes the IP address and User-Agent. We use these to generate a daily identifier:
 
 ```text
 hash(daily_salt + website_domain + ip_address + user_agent)
@@ -93,7 +93,7 @@ Like any request on the web, ours carries the visitor's IP address and User-Agen
 
 ---
 
-## Hosted in the EU powered by European-owned infrastructure
+## Hosted in the EU, powered by European-owned infrastructure
 
 We are a small team based in the EU. The legal entity is incorporated in Estonia.
 
@@ -115,7 +115,7 @@ We do not sell your data and only share it with trusted service providers where 
 
 Your data is not used for advertising, profiling or monetization.
 
-You can delete your account and your site data at any time. All data will be permanently deleted without undue delay. Once deleted, it cannot be recovered.
+You can delete your account and your site data at any time. All data will be permanently deleted without undue delay and you can't recover it. Copies in our encrypted backups are removed automatically within 30 days.
 
 ---
 
@@ -139,5 +139,5 @@ You can [sign up for a free trial](https://plausible.io/register) and explore pr
 
 ---
 
-**Last updated: November 2026**  
-Clarifications only. No material changes to data handling.
+**Last updated: December 2026**  
+Added how long backup copies are kept after deletion. No material changes to data handling.

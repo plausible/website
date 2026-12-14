@@ -122,7 +122,7 @@ Plausible is hosted within data centers provided by Hetzner and UpCloud, which m
 
 ## Availability and infrastructure monitoring 
 
-We monitor application performance and infrastructure around the clock. Alerts page an on-call engineer at any hour. Our CDN shields the service against DDoS attacks at the edge.
+We monitor application performance and infrastructure around the clock. Alerts page an on-call engineer at any hour. Our CDN shields the service against DDoS attacks at the edge and our hosting provider adds DDoS protection at the network level.
 
 We aim to provide continuous availability but do not guarantee uninterrupted service. You can view current and historical uptime on our [status page](https://status.plausible.io).
 
@@ -132,9 +132,9 @@ Our code is open source and publicly available. This allows independent verifica
 
 ## Software quality assurance
 
-We deploy updates multiple times per week. Every change goes through peer review and automated testing before release and authors cannot approve their own changes. Every change ships with a rollback plan.
+We deploy updates multiple times per week. Every change to the product code goes through peer review and automated testing before release and authors cannot approve their own changes. Every change ships with a rollback plan.
 
-Automated dependency scanning runs daily across all package ecosystems and opens update requests when a vulnerability is found. Regular vulnerability scans run on top of that.
+Automated dependency scanning runs daily across all package ecosystems and opens update requests when a vulnerability is found. The public addresses of our production servers are port-scanned daily and any unexpected open port is flagged for investigation. An automated security scan of the codebase runs every quarter.
 
 ## Data privacy and legal documents 
 
@@ -150,5 +150,5 @@ If you have any questions about our security practices, please [contact us](http
 
 ---
 
-**Last updated: November 2026**  
-Minor clarifications. No changes to data handling.
+**Last updated: December 2026**  
+Added scanning and DDoS protection details. No changes to data handling.
