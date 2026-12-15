@@ -190,7 +190,7 @@ And you can see how many visits vs uniques you got from each channel, source, ca
 
 ![top sources report in plausible](/uploads/top-sources.png "top sources report in plausible")
 
-We also do a bunch of other stuff that GA4 does not, like consolidating duplicate entries stemming from case-sensitivity, correctly grouping traffic from AI referrals, etc. There’s a good overview provided [here](https://plausible.io/docs/top-referrers).
+We also do a bunch of other stuff that GA4 does not, like consolidating duplicate entries stemming from case-sensitivity, correctly grouping traffic from AI referrals, etc. Our guide explains how Plausible groups [traffic sources, referrers and UTM campaigns](https://plausible.io/docs/top-referrers).
 
 In GA4, you get a separate Traffic acquisition and User acquisition report. Traffic acquisition tracks the sources from where traffic is acquired. User acquisition tracks the sources from where individual users are acquired.
 
@@ -227,7 +227,7 @@ We explain [this process and custom dimensions in more detail](https://plausible
 ## Other reasons Plausible is a superior web analytics choice
 
 * Plausible is [privacy-friendly](https://plausible.io/privacy-focused-web-analytics) by default. We never use any cookies or persistent identifiers to track visitors outside of your website. This means you are compliant with various regulations around the world by default, be it GDPR, CCPA, PECR, or anything else. You won’t even need to put up a cookie consent banner from our side.
-* Our stats are always more accurate as compared to Google Analytics because their tracking script is widely blocked by ad blockers and privacy-friendly browsers. There are various other reasons for such inaccuracies that we discuss [here](https://plausible.io/most-accurate-web-analytics).
+* Our stats are always more accurate as compared to Google Analytics because their tracking script is widely blocked by ad blockers and privacy-friendly browsers. We explain these issues in our [comparison of Plausible and Google Analytics accuracy](https://plausible.io/most-accurate-web-analytics).
 * We have an extremely [lightweight script](https://plausible.io/lightweight-web-analytics) at {{ site.data.site.plausible_script_kb }}KB, {{ site.data.site.script_ratio }}x smaller than GA’s.
 * You can also compare Plausible with [Matomo](https://plausible.io/vs-matomo) and [Cloudflare Analytics](https://plausible.io/vs-cloudflare-web-analytics).
 * We are open-source and completely transparent with our practices. We don’t sell your customers data, are not involved in ad tech, and are an independent team that only cares about a good product.

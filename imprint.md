@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Imprint
+description: "Company details for Plausible Insights OÜ, including its registered address, registration number and VAT number."
 permalink: /imprint
 ---
 

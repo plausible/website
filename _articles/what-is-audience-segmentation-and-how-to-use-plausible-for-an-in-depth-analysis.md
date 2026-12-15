@@ -162,7 +162,7 @@ Google Analytics 4 buries audience segmentation behind layers of menus. “Audie
 
 In GA4, you can create audience groups based on user behavior and use them for things like retargeting ads in Google Ads. 
 
-The problem is that third-party cookie deprecation has made this whole approach unreliable. Even though the phase-out has been delayed, most users still reject cookies, which keeps the issue very much alive. We've covered these issues in more detail in another [article](https://plausible.io/blog/paid-ads-cookieless-analytics).
+The problem is that third-party cookie deprecation has made this whole approach unreliable. Even though the phase-out has been delayed, most users still reject cookies, which keeps the issue very much alive. We've covered these issues in more detail in our guide to [paid ads with cookieless analytics](https://plausible.io/blog/paid-ads-cookieless-analytics).
 
 Moreover, [recent independent studies](https://www.orbitmedia.com/blog/inaccurate-google-analytics-traffic-sources/) have shown that the data tracked in Google Analytics is not accurate, missing up to 55% of traffic compared to Plausible.
 

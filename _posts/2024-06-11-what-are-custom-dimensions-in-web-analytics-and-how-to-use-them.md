@@ -119,7 +119,7 @@ Custom dimensions in Google Analytics 4 (GA4) let you attach extra, custom-defin
 
    In the GA4 interface: go to Admin → Custom definitions → Create custom dimension.
 
-   * Choose a Dimension name (the display name you want to see in reports.)[](https://www.analyticsmania.com/post/a-guide-to-custom-dimensions-in-google-analytics-4/?utm_source=chatgpt.com)
+   * Choose a Dimension name (the display name you want to see in reports.)
    * Select the correct Scope (Event, User, or Item) depending on how you sent the data.
    * For Event parameter / User property / Item property, enter the exact name of the parameter/property as sent in your tracking setup. Even if it doesn’t show in autocomplete, you can type it manually.
    * Optionally, add a Description, helpful for documentation and future reference.
@@ -159,7 +159,7 @@ To set up custom properties (same thing as custom dimensions in GA4) in your Pla
    Secondly, add these custom events as goals to your Plausible dashboard easily. So there’s no distinction/confusion between custom events and custom goals.
 2. **Mark which properties you want tracked**. Once you know which custom event-goals you are tracking, simply edit the JS snippet to let it know which [properties to track](https://plausible.io/docs/custom-props/introduction) as well.
 
-Then, you will be able to add all the properties that your JS snippet is sending to your dashboard in one click. Once this is set up, you will be able to filter and segment your traffic based on properties on your dashboard, among other things. Full info [here](https://plausible.io/docs/custom-props/props-dashboard).
+Then, you will be able to add all the properties that your JS snippet is sending to your dashboard in one click. Once this is set up, you will be able to filter and segment your traffic based on properties on your dashboard, among other things. See how to [configure custom properties and use them to segment your traffic](https://plausible.io/docs/custom-props/props-dashboard).
 
 Because of this simplicity, you avoid the complexity of scopes (event/user/item), quotas, historical data limitations, or dashboards filled with dozens of dimension-setup screens, you just send extra data when needed.
 

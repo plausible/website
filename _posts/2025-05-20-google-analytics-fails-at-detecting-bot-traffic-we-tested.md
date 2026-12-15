@@ -66,7 +66,7 @@ To ensure the data is clean and the bot has the best chance to pose as a real hu
 
 The website was hosted on Vercel, allowing us to observe all the requests that were made to the website. This helped us verify our results, ensuring that the data was actually received by the browser. We also ensured that any bot detection and blocking on Vercel was disabled.
 
-You can find the script that automated the browser [here](https://gist.github.com/Hricha-Shandily/8510495f597fc70a8d7d4294c3120878), and the script that was used to run this test in bulk [here](https://gist.github.com/Hricha-Shandily/4c09fac752f3d02994111c0b994aa8b3), in case you wish to replicate the results.
+You can use the [browser automation script](https://gist.github.com/Hricha-Shandily/8510495f597fc70a8d7d4294c3120878) and the [script for running the test in bulk](https://gist.github.com/Hricha-Shandily/4c09fac752f3d02994111c0b994aa8b3) to replicate the results.
 
 Alright, result time!
 
@@ -232,6 +232,6 @@ Keeping your analytics clean isn’t about perfection – it’s about removing 
 
 As of January 2025, we had blocked about 2 billion bots from accessing sites and skewing stats of Plausible subscribers.
 
-We are proud to have built a more accurate alternative to Google Analytics, not just in terms of detecting bot traffic but also in terms of recording traffic regardless of cookie consent banner declines, ad blockers blocking scripts, maintaining location accuracy, etc. – while being privacy-friendly and well-accepted by the end-user. You can see a full comparison [here](https://plausible.io/most-accurate-web-analytics).
+We are proud to have built a more accurate alternative to Google Analytics, not just in terms of detecting bot traffic but also in terms of recording traffic regardless of cookie consent banner declines, ad blockers blocking scripts, maintaining location accuracy, etc. – while being privacy-friendly and well-accepted by the end-user. See our [full comparison of Plausible and Google Analytics accuracy](https://plausible.io/most-accurate-web-analytics).
 
 You can conduct your own tests like we did and share your results with us. Or [start a free 30-day trial](https://plausible.io/register) and see how clean your own data looks compared to what you had before.
