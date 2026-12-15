@@ -30,7 +30,7 @@ You get the data you need to understand your site. Your visitors get an experien
 
 {% include cta-buttons.html %}
 
-![Plausible: Privacy-friendly website analytics](/uploads/plausible-privacy-friendly.png "Plausible: Privacy-friendly website analytics")
+![A Plausible dashboard faded behind four privacy points: no cookies or persistent identifiers, minimal data collection, data never sold or shared and hosting in the EU](/uploads/plausible-privacy-friendly.webp "Plausible: Privacy-friendly website analytics")
 
 1. Ordered list
 {:toc}
@@ -47,7 +47,7 @@ This matters in the market for privacy software. Proprietary tools cannot always
 
 We're a small team based in the EU. Our legal entity is incorporated in Estonia.
 
-All data we collect is kept fully secured, encrypted and hosted on renewable energy powered servers in Falkenstein, Germany, owned by Hetzner, a European company. We use Bunny (a European provider from Slovenia) for our global CDN and DDoS protection.
+All data we collect is kept fully secured and encrypted on European-owned infrastructure. Our main servers are powered by renewable energy in Falkenstein, Germany, and owned by Hetzner, a European company. We use UpCloud (a European provider from Finland) for database hosting and storage of data exports and Bunny (a European provider from Slovenia) for our global CDN and DDoS protection.
 
 All visitor data is exclusively processed on servers owned and operated by European companies, covered by the EU's strict data privacy laws. Your website data [never leaves the EU](https://plausible.io/eu-hosted-web-analytics), and Plausible is [EU-owned rather than only EU-hosted](/blog/eu-hosted-analytics-vs-eu-owned-analytics).
 
@@ -73,7 +73,7 @@ You can see exactly what you'd get in [our live demo dashboard](https://plausibl
 
 ## No persistent tracking of any kind
 
-The goal of Plausible is to track overall trends in your website traffic, not to track individual visitors. All the data is in aggregate only.
+The goal of Plausible is to track overall trends in your website traffic, not to track individual visitors.
 
 We do not track visitors across devices, websites or time. All data is isolated to a single device, a single website and a single day. There is no way to know whether the same person visits from another device, visits another site, or returns the next day.
 
@@ -111,7 +111,7 @@ Plausible is open source, so anyone can audit exactly what we collect. We run th
 
 ## Give Plausible a try
 
-Hugging Face, Ghost, Basecamp, Harvard, Home Assistant and thousands of other sites trust Plausible with their analytics. You can try it free for 30 days with no credit card required. [See pricing](https://plausible.io/#pricing) or [start your free trial](https://plausible.io/register).
+Stripe, Mozilla, Hugging Face, Ghost, Basecamp, Harvard, Home Assistant and thousands of other sites trust Plausible with their analytics. You can try it free for 30 days with no credit card required. [See pricing](https://plausible.io/#pricing) or [start your free trial](https://plausible.io/register).
 
 Setup takes a few minutes. Add a single script tag to your site and you're collecting data. You can run Plausible alongside your current analytics provider and only remove the other script once you're happy with what Plausible provides.
 

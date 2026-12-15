@@ -24,7 +24,7 @@ Here's a brief summary of our data security practices:
 * Data access is firewalled and user-restricted
 * Our code is transparent and can be audited
 * Performance is monitored and uptime is disclosed
-* Data can be exported via CSV or stats API
+* Aggregated stats can be exported via CSV or queried through our stats API. Enterprise customers can receive individual event records through scheduled raw event data exports
 * We don’t collect or store personal data about website visitors that can be used to identify individuals
 * We don’t store debit or credit card details
 * We do not store visitor data outside the EU
@@ -42,7 +42,7 @@ By using Plausible, all the site measurement is carried out in an anonymous and 
 
 ## Personal data
 
-We don't use cookies, browser cache or local storage. We don't store, retrieve or extract anything from visitor devices. The data we process cannot be used to identify any single individual.
+We don't use cookies, browser cache or local storage to identify visitors, and we store nothing on visitor devices. The only thing our script reads from local storage is an optional opt-out flag that site owners and visitors set themselves to [exclude their own visits](https://plausible.io/docs/excluding-localstorage). The data we process cannot be used to identify any single individual.
 
 Every HTTP request sends the IP address and the User-Agent to the server so we use that. We generate a daily changing identifier utilizing the visitor’s IP address and User-Agent. To anonymize these data points and make them impossible to relate to the user, we run them through a hash function with a rotating salt. 
 
@@ -60,7 +60,7 @@ We use hashing techniques to ensure that visitor data cannot be reversed or used
 
 ## Server location
 
-All visitor data is kept encrypted in Germany on servers owned by a German company (Hetzner). This ensures that all website data is covered by the European Union’s strict data protection laws. Visitor data does not leave the EU.
+All visitor data is kept encrypted on European-owned infrastructure. Our main servers are in Falkenstein, Germany, and owned by a German company (Hetzner). We use UpCloud, a Finnish company, for database hosting and storage of data exports, and Bunny, a Slovenian company, as our CDN. This ensures that all website data is covered by the European Union’s strict data protection laws. Visitor data does not leave the EU.
 
 ## Data ownership
 
@@ -68,7 +68,7 @@ You retain full ownership and control of your website data. We do not sell your 
 
 ## Data portability
 
-You can export your data at any time in [CSV format](https://plausible.io/docs/export-stats) or by using our [stats API](https://plausible.io/docs/stats-api).
+You can export aggregated stats at any time in [CSV format](https://plausible.io/docs/export-stats) or query them using our [stats API](https://plausible.io/docs/stats-api). Enterprise customers who need individual event records can use [scheduled raw event data exports](https://plausible.io/docs/raw-data-export), delivered daily to their S3-compatible storage.
 
 ## Data deletion
 
@@ -118,11 +118,11 @@ Payments are handled by Paddle. We do not store payment card details.
 
 ## Physical security
 
-Plausible is hosted within data centers provided by Hetzner, which maintains strong physical and environmental security controls.
+Plausible is hosted within data centers provided by Hetzner and UpCloud, which maintain strong physical and environmental security controls.
 
 ## Availability and infrastructure monitoring 
 
-We monitor application performance and infrastructure around the clock. Alerts page an on-call engineer at any hour. Our CDN shields the service against DDoS attacks at the edge.
+We monitor application performance and infrastructure around the clock. Alerts page an on-call engineer at any hour. Our CDN shields the service against DDoS attacks at the edge and our hosting provider adds DDoS protection at the network level.
 
 We aim to provide continuous availability but do not guarantee uninterrupted service. You can view current and historical uptime on our [status page](https://status.plausible.io).
 
@@ -132,9 +132,9 @@ Our code is open source and publicly available. This allows independent verifica
 
 ## Software quality assurance
 
-We deploy updates multiple times per week. Every change goes through peer review and automated testing before release and authors cannot approve their own changes. Every change ships with a rollback plan.
+We deploy updates multiple times per week. Every change to the product code goes through peer review and automated testing before release and authors cannot approve their own changes. Every change ships with a rollback plan.
 
-Automated dependency scanning runs daily across all package ecosystems and opens update requests when a vulnerability is found. Regular vulnerability scans run on top of that.
+Automated dependency scanning runs daily across all package ecosystems and opens update requests when a vulnerability is found. The public addresses of our production servers are port-scanned daily and any unexpected open port is flagged for investigation. An automated security scan of the codebase runs every quarter.
 
 ## Data privacy and legal documents 
 
@@ -150,5 +150,5 @@ If you have any questions about our security practices, please [contact us](http
 
 ---
 
-**Last updated: August 2026**  
-Added specifics on encryption, backups, incident response and monitoring. No changes to data handling.
+**Last updated: December 2026**  
+Added scanning and DDoS protection details. No changes to data handling.

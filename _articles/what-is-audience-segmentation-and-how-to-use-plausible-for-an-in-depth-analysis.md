@@ -8,7 +8,7 @@ permalink: /audience-segmentation
 ---
 Most analytics tools make audience segmentation harder than it needs to be. Buried menus, complex setup and data already incomplete because visitors rejected your cookie banner. Plausible skips the consent layer entirely: no cookies means complete data, and every filter is one click on the dashboard.
 
-![Audience segmentation in Plausible Analytics](/uploads/plausible-visitor-segmentation.png "Audience segmentation in Plausible Analytics")
+![Audience segmentation in Plausible Analytics](/uploads/plausible-visitor-segmentation.webp "Audience segmentation in Plausible Analytics")
 
 1. Ordered list
 {:toc}
@@ -107,7 +107,7 @@ Here is what to configure to go deeper than the default segments.
 
 ### For segmenting by traffic source: tag your campaigns
 
-Use campaign parameters to segment traffic without building profiles or tracking people. Plausible captures them automatically as aggregate data. No cookies, no user profiles, no cross-site tracking.
+Use campaign parameters to segment traffic without building profiles or tracking people. Plausible captures campaign parameters automatically and uses them to group your dashboard statistics. No cookies, no user profiles, no cross-site tracking.
 
 When sharing links on social media, in paid ads or newsletters, [tag them](https://plausible.io/docs/top-referrers) with query parameters like ref, source, utm_source, utm_medium, utm_campaign, utm_content and utm_term.
 
@@ -121,7 +121,7 @@ Custom events let you segment by what visitors actually do. Track specific actio
 
 Plausible offers [several ways](https://plausible.io/docs/goal-conversions) to track events, some without any code edits: enhanced measurements, pageview goals and custom event goals.
 
-You can also collect additional context about events with [custom dimensions](https://plausible.io/blog/custom-dimensions-analytics) to create custom metrics, and compose goals into [funnels](https://plausible.io/blog/funnels-conversion-optimization) to measure drop-off across a defined conversion sequence, or trace the paths visitors actually take with [user journeys](https://plausible.io/docs/user-journeys). 
+You can also collect additional context about events with [custom dimensions](https://plausible.io/blog/custom-dimensions-analytics) to create custom metrics, and chain pages and events into [funnels](https://plausible.io/blog/funnels-conversion-optimization) to measure drop-off across a defined conversion sequence, or trace the paths visitors actually take with [user journeys](https://plausible.io/docs/user-journeys). 
 
 You get a clear picture of what drives conversions without collecting personal data about who did it.
 
@@ -150,7 +150,7 @@ Unlike GA4, Plausible does not track or sell user behavior, so you can skip [coo
 
 Our tracking script is [lightweight](https://plausible.io/lightweight-web-analytics), which prevents the slowdowns caused by heavier scripts and is good for SEO. 
 
-We also filter out referrer spam and data center traffic, and accurately attribute mobile traffic from apps like Gmail and Slack. We exclude ~32K data center IP ranges by default, which covers a large share of known bot traffic and prevents it from inflating your stats.
+We also filter out referrer spam and data center traffic, and accurately attribute mobile traffic from apps like Gmail and Slack. We exclude ~{{ site.data.site.datacenter_ip_ranges }} data center IP ranges by default, which covers a large share of known bot traffic and prevents it from inflating your stats.
 
 For example, Cookiebot CMP users see a constant spike in their direct traffic because their sites are scanned constantly by the Cookiebot's bots, requiring manual exclusions in GA4. There are other similar cases, but Plausible handles them all automatically.
 
@@ -166,6 +166,6 @@ The problem is that third-party cookie deprecation has made this whole approach 
 
 Moreover, [recent independent studies](https://www.orbitmedia.com/blog/inaccurate-google-analytics-traffic-sources/) have shown that the data tracked in Google Analytics is not accurate, missing up to 55% of traffic compared to Plausible.
 
-GA4 is not GDPR-compliant, is known to profile your users and sell their data, requires a learning curve and compromises the user experience. We cover [the full comparison between Plausible and Google Analytics](https://plausible.io/vs-google-analytics) in detail.
+GA4 uses cookies, so it needs a consent banner in the EU, and several EU data protection authorities have ruled against specific uses of it. It also takes time to learn and slows down your site. We cover [the full comparison between Plausible and Google Analytics](https://plausible.io/vs-google-analytics) in detail.
 
-Plausible is trusted by {{ site.data.site.subscriber_count }} teams including Hugging Face, Ghost, Basecamp and Home Assistant. [Try it free for 30 days](https://plausible.io/register), no credit card required. Run it alongside Google Analytics and see how the audience numbers compare when data is complete.
+Plausible is trusted by {{ site.data.site.subscriber_count }} teams including Mozilla, Hugging Face, Ghost, Basecamp and Home Assistant. [Try it free for 30 days](https://plausible.io/register), no credit card required. Run it alongside Google Analytics and see how the audience numbers compare when data is complete.

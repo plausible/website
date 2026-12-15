@@ -1,14 +1,14 @@
 ---
 layout: article
 title: "Cookieless web analytics: accurate data without the consent banner"
-description: Plausible Analytics is built cookieless by design. No persistent identifiers, no consent banners and no data gaps from visitors who declined tracking. GDPR and CCPA compliant by default.
+description: Cookieless web analytics and tracking without persistent identifiers or consent banners. Measure traffic and conversions while protecting visitor privacy.
 permalink: /cookieless-web-analytics
 cta_headline: "Ready for analytics without the cookie banner?"
 ---
 
 Most analytics tools were built around individual tracking. To connect a visitor's first visit to a return visit, a paid ad click to a conversion, you need a persistent identifier. Cookies became the default because they made that possible.
 
-That model worked until privacy regulations caught up with it. GDPR, CCPA and similar laws require informed consent before placing persistent identifiers on a visitor's device. Consent requires a banner. And every visitor who declines or ignores the banner disappears from your data.
+That model worked until privacy regulations caught up with it. In the EU, placing non-essential identifiers on a visitor's device requires informed consent. Consent requires a banner. And every visitor who declines or ignores the banner disappears from your data.
 
 [Plausible](https://plausible.io/) is analytics without cookies or any persistent identifiers, built that way from the start. Not as a workaround for regulations, but because individual tracking was never the goal. The result is analytics that works for the full range of your visitors, requires no consent banner under most privacy regulations and keeps your data complete by default.
 
@@ -32,24 +32,32 @@ That model worked until privacy regulations caught up with it. GDPR, CCPA and si
 
 {% include cta-buttons.html %}
 
-![Plausible: cookieless web analytics without consent banners](/uploads/plausible-cookieless-web-analytics.png "Plausible: cookieless web analytics")
+![Plausible: cookieless web analytics without consent banners](/uploads/plausible-cookieless-web-analytics.webp "Plausible: cookieless web analytics")
 
 1. Ordered list
 {:toc}
+
+## What is cookieless tracking?
+
+Cookieless tracking is a way to do [web analytics](/blog/web-analytics) without storing cookies or building persistent profiles of individual visitors. A cookieless analytics tool can count visits, pageviews, traffic sources and conversions without following people across websites or across days.
+
+Not every tool described as cookieless works the same way. Some replace cookies with device fingerprinting, login IDs or server-side profiles. Plausible does not. We use a daily rotating identifier to estimate unique visitors. It cannot be used to follow someone across websites or across days.
+
+That tradeoff is deliberate. You cannot use Plausible to reconstruct an individual's activity across multiple days or devices. In return, you get useful website analytics without persistent identification or the consent machinery that comes with it.
 
 ## Why cookies became a compliance problem
 
 Analytics tools like Google Analytics were built to track individuals. Knowing that the same person visited three times, arrived from a paid ad and then purchased requires connecting those events to a persistent identity. Cookies do that reliably, which is why they became the default.
 
-The problem is not the cookie itself. The problem is what it represents: personal data collection tied to an identifiable device. Under GDPR, CCPA and similar laws, collecting personal data requires a legal basis. For most commercial websites, that basis is consent. Consent requires a banner. The banner creates a split: visitors who click accept get tracked, visitors who decline do not.
+The problem is not the cookie itself. The problem is what it represents: personal data collection tied to an identifiable device. Under GDPR, collecting personal data requires a legal basis. For most commercial websites, that basis is consent. Consent requires a banner. The banner creates a split: visitors who click accept get tracked, visitors who decline do not.
 
 Google Analytics cannot measure what it has no permission to touch. The data gap that results is structural. It is not a configuration problem you can route around.
 
-## How cookieless analytics works differently
+## How Plausible provides cookieless analytics
 
-Plausible is cookie-free analytics: no cookies, no persistent identifiers, nothing to consent to. To count unique visitors, we generate a random string of letters and numbers that is reset every 24 hours. There is no way to connect a visitor's activity across sessions, across days or across devices. There is no individual record to protect because no individual record is created.
+Plausible is cookie-free analytics: no cookies, no persistent identifiers, nothing to consent to. To count unique visitors, we hash the IP address and User-Agent with a salt that is deleted every 24 hours. The raw IP address is never stored. We do not build persistent visitor profiles or track people across websites or devices.
 
-Every metric on your Plausible dashboard is an aggregate count: how many visitors, how many pageviews, which pages were most visited, which sources sent the most traffic. That is what most site owners actually need to make decisions about their content, their campaigns and their product. We collect less and show you more of what matters.
+The Plausible dashboard presents aggregated statistics: how many visitors, how many pageviews, which pages were most visited, which sources sent the most traffic. That is what most site owners actually need to make decisions about their content, their campaigns and their product. We collect less and show you more of what matters.
 
 Because no personal data is collected, no consent banner is required. No consent platform. No privacy policy addition. No ongoing compliance operation.
 
@@ -72,6 +80,8 @@ Cookie consent banners exist because personal data is being collected. Remove th
 Because Plausible does not collect personal data or use persistent identifiers, no consent banner is required under most privacy regulations including GDPR and CCPA. An independent legal assessment of this was written by an experienced data protection expert and lawyer: [GDPR-compliant web analytics without consent](/blog/legal-assessment-gdpr-eprivacy).
 
 This matters practically beyond just the banner itself. Cookie consent compliance involves a consent management platform, documented consent records, granular opt-out controls and ongoing audits of what fires after a decline. That is a non-trivial compliance operation that cookieless analytics removes the need for entirely.
+
+If you still need a banner for other tools on your site, Plausible can run outside it. Our [consent management platform guide](https://plausible.io/docs/consent-management-platforms) shows how to set that up in Cookiebot, OneTrust and others.
 
 Your visitors also get a cleaner experience. No modal asking them to make a decision before they can read your page. No dark pattern to ignore.
 

@@ -7,7 +7,7 @@ permalink: "/privacy"
 
 **TL;DR:** For plausible.io visitors, we do not use cookies and we do not collect any personal data. If you decide to create an account, we ask for the bare minimum and only share it with services that are absolutely necessary for the app to function.
 
-At Plausible Analytics, we are committed to complying with GDPR, CCPA, PECR and other privacy regulations on our website and in our analytics product. The privacy of your data — and it is your data, not ours! — is a big deal to us.
+At Plausible Analytics, we are committed to complying with GDPR, CCPA, PECR and other privacy regulations on our website and in our analytics product. The privacy of your data (and it is your data, not ours!) is a big deal to us.
 
 In this policy, we lay out what data we collect and why, how your data is handled and your rights to your data. We promise we never sell your data: never have, never will.
 
@@ -57,7 +57,7 @@ The privacy of our website visitors is important to us so we do not track indivi
 - No information is mined and harvested for personal and behavioral trends  
 - No information is monetized  
 
-We use Plausible Analytics to collect some anonymous usage data for statistical purposes. The goal is to track overall trends in our website traffic, not to track individual visitors. All the data is in aggregate only.
+We use Plausible Analytics to collect some anonymous usage data for statistical purposes. The goal is to track overall trends in our website traffic, not to track individual visitors.
 
 Data collected includes referral sources, top pages, visit duration, information from the devices (device type, operating system, country and browser) used during the visit and more. You can see full details in our data policy.
 
@@ -88,7 +88,7 @@ An email address is required to create an account. You need to provide us with y
 
 A persistent first-party cookie is stored to keep you logged in. This is necessary for the service to function and so you don’t have to log in on each returning session.
 
-All of the data that we collect is kept fully secured, encrypted and hosted on 100% renewable energy powered servers in Falkenstein, Germany. Your site data never leaves the EU.
+Your website stats are encrypted and hosted on European-owned infrastructure, with the main servers powered by 100% renewable energy in Falkenstein, Germany. Your site data never leaves the EU. Account data is handled by the service providers listed below.
 
 We use a small number of trusted external service providers.
 
@@ -109,13 +109,13 @@ Your account data (customers and subscribers):
 - **Gravatar**: account profile picture, fetched via a proxy to ensure no personal data is exposed
 - **DuckDuckGo**: site favicon, fetched via a proxy
 - **Google** *(optional)*: if you import Google Analytics data or connect integrations, Google may share account-related data with us to provide the service.
-- **Help Scout and Anthropic** *(optional)*: support correspondence, only if you contact us. Help Scout stores the emails and Anthropic may help us draft replies. A team member reviews every reply before it is sent.
+- **Help Scout and Anthropic** *(optional)*: support correspondence. Help Scout stores the emails and Anthropic may help us draft replies. Anthropic doesn't use this data to train its AI models.
 - **Nolt** *(optional)*: product feedback, only if you submit feedback
 
 For visitors to plausible.io:
 
-- **hCaptcha**: spam protection on our registration page
-- **Algolia and Anthropic** *(optional)*: documentation search, only if you use the search on our docs site. Algolia provides the search and Anthropic powers the AI answers.
+- **Friendly Captcha** (European, Germany): spam protection on our registration and password reset pages
+- **Algolia and Anthropic** *(optional)*: documentation search, only if you use the search on our docs site. Algolia provides the search and Anthropic powers the AI answers. Anthropic doesn't use your search questions to train its AI models.
 - **Mailchimp** *(optional)*: blog subscriptions, only if you subscribe to our blog. Open and link tracking are disabled on all emails.
 
 For more details on our subprocessors, see our Data Processing Agreement.
@@ -134,7 +134,7 @@ We retain your information for as long as your account is active and as necessar
 
 We do not retain personal data longer than necessary to fulfill the purposes described in this policy, unless a longer retention period is required by law.
 
-You can delete your Plausible Analytics account at any time. All your data will be permanently deleted without undue delay upon account deletion.
+You can delete your Plausible Analytics account at any time. All your data will be permanently deleted without undue delay upon account deletion. Copies in our encrypted backups are removed automatically within 30 days.
 
 ---
 
@@ -159,5 +159,5 @@ Contact us at privacy@plausible.io with any questions, comments or concerns.
 
 ---
 
-**Last updated: July 2026**  
-Added Anthropic for drafting support replies and for AI answers in the docs search. Grouped subprocessors by the type of data they handle.
+**Last updated: December 2026**  
+Corrected where spam protection runs and added how long backup copies are kept. No change to how we handle your data.

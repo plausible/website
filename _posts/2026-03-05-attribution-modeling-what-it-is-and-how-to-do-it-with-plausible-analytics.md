@@ -57,7 +57,7 @@ Many attribution systems now rely on modeled estimates to fill those gaps rather
 
 No tool can fully reconstruct every touchpoint in a modern buyer journey.
 
-Cross-device behavior, private browsing, internal link sharing, offline conversations, and dark social, all do create blind spots.
+Cross-device behavior, private browsing, internal link sharing, offline conversations, and [dark social](https://plausible.io/blog/direct-traffic), all do create blind spots.
 
 For many teams, especially smaller B2B or SaaS companies, the question is not “Can we track everything?” but:
 
@@ -91,7 +91,7 @@ This also means **we** **don’t need to rely on modeled data**, nor try to reco
 
 ### How Plausible collects and presents data
 
-Plausible [does not use cookies](https://plausible.io/data-policy) or persistent identifiers. It does not track users across devices or build behavioral profiles. We track website level data and aggregated analytics only. 
+Plausible [does not use cookies](https://plausible.io/data-policy) or persistent identifiers. It does not track users across devices or build behavioral profiles.
 
 Take a look at our **[live demo](https://plausible.io/plausible.io)** but here’s an overview of the main data you can see in the dashboard:
 
@@ -208,7 +208,7 @@ This layer is often the most actionable because it directly informs where market
 
 ### 5. Use funnels to understand progression
 
-Plausible does not reconstruct multi-session journeys, but you can build [funnels](https://plausible.io/blog/funnels-conversion-optimization) by stitching together goals to understand if and how many visitors are moving between key steps, what and where the dropoffs are, etc. 
+Plausible does not reconstruct multi-session journeys, but you can build [funnels](https://plausible.io/blog/funnels-conversion-optimization) by stitching together pages and events to understand if and how many visitors are moving between key steps, what and where the dropoffs are, etc. 
 
 For open-ended path analysis, you can also use [User Journeys](https://plausible.io/docs/user-journeys) to see what visitors did before or after a conversion. We explain the strategy and examples in our guide to [website journey analytics](https://plausible.io/blog/website-journey-analytics).
 

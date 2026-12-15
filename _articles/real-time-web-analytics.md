@@ -25,7 +25,7 @@ Plausible gives you the count and the context in the same simple, one-page dashb
   secondary_text="Test real-time view now"
 %}
 
-![Plausible real-time web analytics dashboard with key reports, live filtering and bot filtering](/uploads/plausible-real-time-web-analytics.png "Plausible real-time web analytics dashboard")
+![Plausible real-time web analytics dashboard with key reports, live filtering and bot filtering](/uploads/plausible-real-time-web-analytics.webp "Plausible real-time web analytics dashboard")
 
 1. Ordered list
 {:toc}

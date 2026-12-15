@@ -11,7 +11,7 @@ With GA4, you can't. Ecommerce revenue tracking in GA requires cookies, which me
 
 {% include cta-buttons.html %}
 
-![Website analytics for ecommerce](/uploads/plausible-for-ecommerce.png "Website analytics for ecommerce")
+![A Plausible dashboard faded behind four points: paid ads and campaign tracking, accurate revenue attribution, custom goals and sales funnel tracking and GDPR, CCPA and PECR compliance](/uploads/plausible-for-ecommerce.webp "Website analytics for ecommerce")
 
 1. Ordered list
 {:toc}
@@ -34,7 +34,7 @@ Because Plausible is privacy-friendly by default, it isn't blocked at the same r
 
 On top of that, Plausible takes several steps to [improve data accuracy](https://plausible.io/most-accurate-web-analytics):
 
-* Bots don't buy. When crawlers inflate product page views, conversion rates drop artificially and campaign performance looks worse than it is. We exclude around 32,000 data center IP ranges by default to keep your checkout funnel metrics clean.
+* Bots don't buy. When crawlers inflate product page views, conversion rates drop artificially and campaign performance looks worse than it is. We exclude around {{ site.data.site.datacenter_ip_ranges }} data center IP ranges by default to keep your checkout funnel metrics clean.
 * VPN and Tor browser visitors are grouped under "Anonymous VPN Service" to reduce noise in location reports.
 
 We also support [proxying our script as a first-party connection](https://plausible.io/docs/proxy/introduction) for even higher accuracy.
@@ -43,7 +43,7 @@ We also support [proxying our script as a first-party connection](https://plausi
 
 You can import past stats so seasonal trends and year-over-year comparisons stay intact inside Plausible. Our [import tool](https://plausible.io/docs/google-analytics-import) automatically detects time ranges to prevent double counting or gaps in your data.
 
-If your store runs on WordPress, WooCommerce or Shopify, setup takes minutes. We have a [WordPress plugin](https://plausible.io/wordpress-analytics-plugin) and direct integrations with the most common platforms. You can also install via [Google Tag Manager](https://plausible.io/gtm-template) or add the script directly to any site or framework. See all [installation guides](https://plausible.io/docs/integration-guides).
+For WordPress and WooCommerce, install our [WordPress plugin](https://plausible.io/wordpress-analytics-plugin). On Shopify, our [integration guide](https://plausible.io/docs/shopify-integration) shows how to track storefront visits and purchases. You can also install via [Google Tag Manager](https://plausible.io/gtm-template) or add the script directly to any site or framework. See all [installation guides](https://plausible.io/docs/integration-guides).
 
 You can run Plausible alongside GA during the transition to compare results before removing anything.
 
@@ -87,19 +87,21 @@ Here are the instructions on [how to get started with goals and events](https://
 
 ### Build checkout funnels
 
-Once you have custom events set up, you can build funnels to see where visitors drop off between steps. This helps you find friction points in your checkout flow and improve conversion rates. Here are the instructions on [how to get started with funnels](https://plausible.io/docs/funnel-analysis).
+You can chain pages and events into a funnel to see where visitors drop off between steps. This helps you find friction points in your checkout flow and improve conversion rates. Here are the instructions on [how to get started with funnels](https://plausible.io/docs/funnel-analysis).
+
+If shoppers can skip steps, choose **Flexible** when adding or editing your funnel. Only the first and last steps are required. For example, in a "View product → View cart → Purchase" funnel, shoppers who buy without visiting the cart page still count as converted.
 
 For open-ended exploration, [user journeys](https://plausible.io/docs/user-journeys) let you trace what shoppers do before or after any page without defining the path upfront.
 
 ## Track ecommerce revenue
 
-You can send monetary values alongside custom events to [track revenue for your store](https://plausible.io/docs/ecommerce-revenue-tracking). Revenue attribution shows you which campaigns and landing pages generate the most revenue, not just the most clicks.
+You can send monetary values alongside custom events to [track revenue for your store](https://plausible.io/docs/ecommerce-revenue-tracking). Revenue attribution shows you which campaigns and landing pages generate the most revenue, not just the most clicks. It works from the visit itself, so you don't need customer IDs, payment-provider API keys or records of individual shoppers.
 
-![Plausible ecommerce revenue tracking](/uploads/plausible-ecommerce-revenue-goal.png "Plausible ecommerce revenue tracking")
+![Plausible ecommerce revenue tracking](/uploads/plausible-ecommerce-revenue-goal.webp "Plausible ecommerce revenue tracking")
 
 Revenue tracking supports multiple currencies. You'll see total revenue and average order value in your dashboard, and all revenue metrics are fully filterable by date, referral source, campaign, entry page, country or device.
 
-GA4 ecommerce tracking relies on cookies to do this. Plausible doesn't, which means no consent banner between your visitor and your checkout, and no data lost to declines.
+GA4 ecommerce tracking relies on cookies to do this. Plausible doesn't, which means no consent banner between your visitor and your checkout, and no data lost to declines. On Shopify, the checkout is the exception: in regions where Shopify asks for consent, it only loads checkout pixels, including Plausible's, for shoppers who accept its banner unless you change the pixel's privacy setting. Our [Shopify guide](https://plausible.io/docs/shopify-integration#choose-the-pixels-customer-privacy-settings) shows how.
 
 Also see: [How to boost ecommerce sales by tracking revenue attribution in web analytics](https://plausible.io/blog/ecommerce-revenue-attribution)
 
@@ -118,7 +120,7 @@ You can then filter and segment your dashboard by those properties. Just make su
 
 ## See organic search and AI traffic clearly
 
-The **Organic Search** channel shows how much of your traffic comes from search engines. The **AI Assistants** channel tracks visits from tools like ChatGPT, Perplexity and Google Gemini as a separate group. For ecommerce, both represent discovery without ad spend: shoppers who found your store without you paying for the click.
+The **Organic Search** channel shows how much of your traffic comes from search engines. The **[AI Assistants](/track-ai-traffic)** channel tracks visits from tools like ChatGPT, Perplexity and Google Gemini as a separate group. For ecommerce, both represent discovery without ad spend: shoppers who found your store without you paying for the click.
 
 Connect [Google Search Console](https://plausible.io/docs/google-search-console-integration) to see which search queries bring organic visitors to your store and which pages they land on.
 
@@ -154,9 +156,10 @@ Or generate a private [shared link](https://plausible.io/docs/shared-links) to t
 
 ## Other teams use Plausible for
 
-* [SaaS products](/for-saas) — tracking trial signups, activation funnels and campaign attribution
-* [Content and publishing](/for-bloggers-creators) — tracking what drives traffic, engagement and subscriptions
-* [Agencies and freelancers](/for-freelancers-agencies) — multi-site management, client reporting and GDPR compliance built in
+* [SaaS products](/for-saas): tracking trial signups, activation funnels and campaign attribution
+* [Content and publishing](/for-bloggers-creators): tracking what drives traffic, engagement and subscriptions
+* [Agencies and freelancers](/for-freelancers-agencies): multi-site management, client reporting and GDPR compliance built in
+* [Public sector](/for-public-sector): EU-owned hosting, no consent banners and a clear procurement path for public institutions
 
 ## Try Plausible Analytics
 
@@ -164,4 +167,4 @@ Or generate a private [shared link](https://plausible.io/docs/shared-links) to t
 
 We charge a subscription fee instead of monetizing your data. That's the model that keeps our incentives aligned with yours.
 
-**Larger organization?** If your team needs Single Sign-On or scheduled raw event exports for your data warehouse, see [enterprise web analytics](/enterprise-web-analytics).
+**Larger organization?** If your team needs Single Sign-On or scheduled raw event data exports for your data warehouse, see [enterprise web analytics](/enterprise-web-analytics).

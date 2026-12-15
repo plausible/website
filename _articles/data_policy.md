@@ -11,37 +11,57 @@ Even though the purpose of [Plausible Analytics](https://plausible.io) is to tra
 
 Here’s a closer look at what we collect, how we use it and how we comply with privacy regulations such as GDPR, CCPA and PECR.
 
-![Plausible Data Policy](/uploads/plausible-data-policy.png "Plausible Data Policy")
+![A Plausible dashboard faded behind four points: full data ownership, GDPR, CCPA and PECR compliance, hosting in the EU and no personal data stored](/uploads/plausible-data-policy.webp "Plausible Data Policy")
+
+{% include cta-box.html
+  headline="Web analytics with no cookies and no personal data. See it running on our own site"
+  link="/register"
+  link_text="Start free trial"
+  secondary_link="/plausible.io"
+  secondary_text="View live demo"
+%}
 
 1. Ordered list
 {:toc}
 
 ## First things first: What we collect and what we use it for
 
-We do not track people across their devices or across websites and apps. All data is isolated to a single day, a single website and a single device. There is no way to know whether the same person visits a site from more than one device or visits another website.
+The goal of Plausible Analytics is to understand overall trends in your website traffic. We don't use cookies or generate persistent visitor identifiers.
 
-The goal of Plausible Analytics is to track overall trends in your website traffic, not individual visitors. We don't use cookies, we don't generate persistent identifiers and we don’t collect or store personal data that can be used to identify individuals. All data is aggregated.
+We do not track people across devices, websites or apps. The daily visitor identifier is specific to a single website and device. It does not let us recognize the same visitor across days, across devices or on another website.
 
-By using Plausible Analytics, all site measurement is carried out anonymously. We measure only the most essential data points and nothing else.
+We store individual event and session records to calculate your website statistics. The dashboard presents aggregated statistics.
 
-Here is the complete list of what we collect and store:
+We collect and store the following types of analytics data:
 
-| Data point | Example | Comment |
+| Data point | Example | What we use it for |
 |---|---|---|
-| **Page URL** | _https://yoursite.com/pricing_ | Hostname and path are collected. Query parameters are discarded except for `ref`, `utm_*` and similar campaign parameters. |
-| **HTTP Referer** | _https://facebook.com_ | Used to show referral sources. |
-| **Browser** | _Chrome 86.0_ | Derived from User-Agent. Full User-Agent is discarded. |
-| **Operating system** | _macOS 10.15_ | Derived from User-Agent. Full User-Agent is discarded. |
-| **Device type** | _Desktop_ | Derived from User-Agent. |
-| **Country, region, city** | _United Kingdom, England, London_ | Derived from IP address. IP address is not stored. |
+| **Page URL** | `yoursite.com/pricing` | Shows which pages receive traffic. |
+| **Referral sources and campaigns** | `facebook.com`, `utm_source=newsletter` | Shows where traffic and conversions come from. |
+| **Browser, operating system and device type** | Chrome 153.0, macOS 10.15, desktop | Shows which browsers and devices visitors use. |
+| **Country, region and city** | United Kingdom, England, London | Shows visitors' approximate locations. |
+| **Engagement measurements** | Scroll depth, engagement time | Measures engagement with your pages. |
+| **Pageviews and custom events (when configured)** | `pageview`, `Signup`, `Download` | Counts pageviews automatically and custom events according to your tracking setup. |
+| **Custom properties (when configured)** | `author=Jane`, `category=Technology` | Adds information you choose to send with events. |
+| **Revenue data (when configured)** | `49.00 EUR` | Measures revenue from conversions. |
+
+We derive browser, operating system and device type from the User-Agent and approximate location from the IP address. We do not store raw User-Agent strings or IP addresses.
+
+Browser and operating system versions are stored as the major and minor version only, such as Chrome 153.0. Location is recorded only as country, region and city, never as an exact location.
+
+For page URLs, we store the hostname and path. Query parameters are discarded except for supported campaign and referral parameters.
+
+We record when each event is received and use these records to calculate statistics such as entry and exit pages, pageviews per visit and visit duration. Session identifiers group events into visits.
+
+The next section explains how we generate daily visitor identifiers without storing raw IP addresses or User-Agent strings.
 
 ---
 
 ## How we count unique visitors without cookies
 
-We do not generate persistent identifiers. We do not use cookies, browser cache or local storage.
+We do not generate persistent identifiers. We do not use cookies, browser cache or local storage to identify visitors.
 
-Every HTTP request includes IP address and User-Agent. We use these to generate a daily identifier:
+Every HTTP request includes the IP address and User-Agent. We use these to generate a daily identifier:
 
 ```text
 hash(daily_salt + website_domain + ip_address + user_agent)
@@ -53,7 +73,27 @@ This approach prevents tracking users across days while still providing useful a
 
 ---
 
-## Hosted in the EU powered by European-owned infrastructure
+## What our script does in the visitor's browser
+
+Our script stores nothing on the visitor's device. It sets no cookies and writes nothing to local storage or the browser cache.
+
+For each pageview or event, it sends one request to Plausible with:
+
+* The page URL
+* The referrer
+* The event name, plus any custom properties or revenue the site has set up
+* Scroll depth and engagement time, measured while the page is open
+
+Before sending, it checks two things in the browser:
+
+* Whether the browser reports being controlled by automation tools such as Selenium or Playwright. These visits aren't recorded. Regular browsers aren't affected.
+* Whether a `plausible_ignore` flag is set in local storage. Site owners and visitors set this flag to [exclude their own visits](https://plausible.io/docs/excluding-localstorage). Our script only reads it, never writes it, and doesn't send it to us.
+
+Like any request on the web, ours carries the visitor's IP address and User-Agent. We use them for the daily identifier described above and to derive browser, device and location data, and we don't store them.
+
+---
+
+## Hosted in the EU, powered by European-owned infrastructure
 
 We are a small team based in the EU. The legal entity is incorporated in Estonia.
 
@@ -75,7 +115,9 @@ We do not sell your data and only share it with trusted service providers where 
 
 Your data is not used for advertising, profiling or monetization.
 
-You can delete your account and your site data at any time. All data will be permanently deleted without undue delay. Once deleted, it cannot be recovered.
+There's no retention limit on your site stats. They're kept for as long as your subscription is active. If your trial expires or your subscription lapses, they're deleted as our [Terms of Service](https://plausible.io/terms#cancellation-and-termination) describe.
+
+You can delete your account and your site data at any time. All data will be permanently deleted without undue delay and you can't recover it. Copies in our encrypted backups are removed automatically within 30 days.
 
 ---
 
@@ -99,5 +141,5 @@ You can [sign up for a free trial](https://plausible.io/register) and explore pr
 
 ---
 
-**Last updated: March 2026**  
-Clarifications only. No material changes to data handling.
+**Last updated: December 2026**  
+Added how long site stats are kept and how long backup copies are kept after deletion. No material changes to data handling.

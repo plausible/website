@@ -40,7 +40,7 @@ layout: default
         </div>
       </div>
       <figure class="w-full" style="aspect-ratio: 4 / 3;">
-        <img class="w-full h-full object-cover rounded-b-xl" src="/assets/images/privacy-focused-web-analytics.jpg" alt="Privacy-focused web analytics dashboard" />
+        <img class="w-full h-full object-cover rounded-b-xl" src="/assets/images/privacy-focused-web-analytics.webp" alt="Privacy-focused web analytics dashboard" />
       </figure>
   </div>
 </div>
@@ -73,7 +73,7 @@ layout: default
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
         </svg>
         <div class="space-y-2">
-          <dt class="text-lg font-medium text-gray-900 leading-6">Monitor traffic from AI tools</dt>
+          <dt class="text-lg font-medium text-gray-900 leading-6">Track AI traffic</dt>
           <dd class="flex space-x-3">
             <span class="text-base text-gray-500 leading-6">See which AI tools like ChatGPT, Perplexity, or Claude send you traffic. Identify pages that attract AI visitors and the conversions they complete.
 </span>
@@ -110,9 +110,9 @@ layout: default
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
         </svg>
         <div class="space-y-2">
-          <dt class="text-lg font-medium text-gray-900 leading-6">Real-time dashboard</dt>
+          <dt class="text-lg font-medium text-gray-900 leading-6">Ask your AI assistant about your stats</dt>
           <dd class="flex space-x-3">
-            <span class="text-base text-gray-500 leading-6">Monitor live traffic with the same metrics as your main dashboard. Updates every 30 seconds without refreshing the page.</span>
+            <span class="text-base text-gray-500 leading-6">Connect your assistant through MCP to explore your traffic, compare time periods and see which pages and sources drive conversions.</span>
           </dd>
         </div>
       </div>
@@ -162,7 +162,7 @@ layout: default
       People ❤️  Plausible
     </h2>
     <p class="max-w-3xl mx-auto mt-3 text-xl text-center text-gray-500 sm:mt-4">
-      Plausible runs reliably at any scale, from small sites to hundreds of millions of monthly visitors, and is trusted by thousands of companies that have switched from Google Analytics.
+      From small sites to hundreds of millions of monthly visitors, Plausible is trusted by thousands of organizations, including Stripe, Mozilla, MongoDB, Harvard University and Sentry.
     </p>
 
     <div class="pb-12 mt-10 bg-white sm:pb-16">
@@ -179,10 +179,10 @@ layout: default
             </div>
             <div class="flex flex-col p-6 text-center border-t border-b border-gray-100 sm:border-0 sm:border-l sm:border-r">
               <dt class="order-2 mt-2 text-lg font-medium text-gray-500 leading-6">
-              Tracked pageviews
+              Events stored
               </dt>
               <dd class="order-1 text-5xl font-extrabold text-indigo-600">
-              {{ site.data.site.pageviews_tracked }}
+              {{ site.data.site.events_stored }}
               </dd>
             </div>
             <div class="flex flex-col p-6 text-center border-t border-gray-100 sm:border-0 sm:border-l">
@@ -230,15 +230,15 @@ layout: default
       </p>
       <h3>Simple analytics at a glance</h3>
       <p>
-        Plausible is <a href="/simple-web-analytics">simple analytics</a>. It is easy to understand and cuts through the noise. Check your site traffic and get the essential insights on one page in one minute. Get an aggregated view of all your sites in a consolidated dashboard. There are no layers of menus and no need to build custom reports, custom dashboards or PowerPoint documents. You can even import your Google Analytics stats.
+        Plausible is <a href="/simple-web-analytics">simple web analytics</a> that cuts through the noise. See where your visitors come from, which pages they read and what drives signups or sales, all on one page. You can check your traffic in real time, compare date ranges or see all your sites in one dashboard without building a custom report.
       </p>
       <h3>Lightweight script that keeps your site speed fast</h3>
       <p>
-      Plausible is <a href="/lightweight-web-analytics">lightweight analytics</a>. Our script is {{ site.data.site.script_ratio }} times smaller than Google Analytics. Every visitor that loads your site downloads {{ site.data.site.ga4_script_kb }}KB less JavaScript. Less data transferred means less energy used and less carbon emitted, for every visitor, every day. A site with 100,000 monthly visitors saves around 4 kg of CO2 per year by switching.
+      Plausible is <a href="/lightweight-web-analytics">lightweight web analytics</a>. Our script is {{ site.data.site.script_ratio }} times smaller than Google Analytics. Every visitor that loads your site downloads {{ site.data.site.ga4_script_kb }}KB less JavaScript. Less data transferred means less energy used and less carbon emitted, for every visitor, every day. A site with 100,000 monthly visitors saves around 4 kg of CO2 per year by switching.
       </p>
       <h3>No need for cookie banners or GDPR consent</h3>
       <p>
-      Plausible is <a href="/privacy-focused-web-analytics">privacy-friendly analytics</a> that doesn't process personal data or track individual users. No cookies, no persistent identifiers, no cross-site or cross-device tracking. Your site data is not used for any other purposes. All visitor data is exclusively processed on servers owned and operated by European companies and never leaves the EU.
+      Plausible is <a href="/privacy-focused-web-analytics">privacy-friendly web analytics</a> that doesn't collect personal data or track individual users. No cookies, no persistent identifiers, no cross-site or cross-device tracking. Your site data is not used for any other purposes. All visitor data is processed on servers owned by European companies and never leaves the EU.
       </p>
       <p>
       We invite you to take a look around, explore our <a href="/plausible.io">live demo</a> and <a href="/register">try Plausible</a> for free. We'd be honored to have you as a customer. Thank you.

@@ -30,7 +30,7 @@ A tool can call itself privacy-friendly while still using cookies, requiring a c
 
 {% include cta-buttons.html %}
 
-![How to choose a privacy-friendly web analytics tool](/uploads/plausible-privacy-friendly.png "How to choose a privacy-friendly web analytics tool")
+![A Plausible dashboard faded behind four privacy points: no cookies or persistent identifiers, minimal data collection, data never sold or shared and hosting in the EU](/uploads/plausible-privacy-friendly.webp "How to choose a privacy-friendly web analytics tool")
 
 1. Ordered list
 {:toc}
@@ -43,6 +43,8 @@ There is no single best tool for every site. A personal blog, agency client dash
 
 Use the criteria below as a stable checklist. They let you evaluate any analytics tool without relying on feature tables that go stale as products change.
 
+If you're weighing Plausible against Umami, Fathom or Simple Analytics specifically, we've applied these criteria in [Plausible, Umami, Fathom or Simple Analytics: how to choose](/plausible-umami-fathom-simple-analytics). And here's [when Plausible is not the right fit](/when-not-to-use-plausible).
+
 ## Does it require a cookie consent banner?
 
 In Europe, cookie banners are usually about two related questions: does the tool store or access information on the visitor's device, and does it process personal data? Persistent identifiers, tracking cookies, cross-site tracking and many analytics configurations need consent before they run.
@@ -51,7 +53,7 @@ If an analytics setup requires a consent banner before it can collect data, that
 
 A genuinely cookieless tool that does not collect personal data should not need a banner just to run analytics. The key is whether this is true by design, not only after disabling features or accepting lower functionality.
 
-The practical consequence matters: when analytics depends on consent, visitors who decline are usually missing from the directly measured data. On EU-focused sites, consent acceptance rates commonly run 40 to 60 percent.
+The practical consequence matters: when analytics depends on consent, visitors who decline are usually missing from the directly measured data. On EU-focused sites, consent acceptance rates commonly run 40 to 60 percent. Built-in tools handle this differently, so check [how consent and visitor recognition affect analytics in Shopify, Squarespace, Wix and other website platforms](/blog/cms-built-in-analytics) before comparing their totals.
 
 There is also a compliance overhead cost that goes beyond the banner itself. Running a consent-based setup typically requires a consent management platform such as OneTrust or Cookiebot, documented consent records, granular opt-out controls and ongoing audits of what tags fire after a visitor declines. These are recurring costs, not one-time setup. A tool that removes the need for consent removes this entire layer.
 
@@ -162,7 +164,7 @@ The trade-off is maintenance. A self-hosted analytics server is infrastructure y
 
 **EU hosting:** Plausible is incorporated in Estonia, built by a team in the EU and hosted entirely on [EU-owned infrastructure](/eu-hosted-web-analytics): Hetzner in Germany, UpCloud in Finland and Bunny in Slovenia. Visitor data never leaves the EU, which substantially reduces EU-US transfer risk. No US parent company, no investor control, no US infrastructure. Compliance documentation including a DPA, data policy and independent legal assessment is on the [compliance page](/compliance).
 
-**Track record:** Plausible has been running since 2018. The team is {{ site.data.site.team_size }} people working on it full time, bootstrapped and profitable, with {{ site.data.site.subscriber_count }} paying customers. Hugging Face, Ghost, Home Assistant, the Rails Foundation, Harvard University and Sentry all run Plausible.
+**Track record:** Plausible has been running since 2018. The team is {{ site.data.site.team_size }} people working on it full time, bootstrapped and profitable, with {{ site.data.site.subscriber_count }} paying customers. Stripe, Hugging Face, Ghost, Home Assistant, the Rails Foundation, Harvard University and Sentry all run Plausible.
 
 **Business model:** Plausible is funded entirely by subscribers. There is no advertising business, no data resale and no investor pressure to expand data collection. That is what funds the product.
 

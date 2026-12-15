@@ -31,7 +31,7 @@ Most analytics tools try to do more every year. Plausible goes in the other dire
 
 {% include cta-buttons.html %}
 
-![When Plausible is the right fit](/uploads/when-not-to-use-plausible.png "When Plausible is the right fit")
+![When Plausible is the right fit](/uploads/when-not-to-use-plausible.webp "When Plausible is the right fit")
 
 1. Ordered list
 {:toc}
@@ -60,7 +60,7 @@ This boundary is also what makes Plausible compliant with GDPR, CCPA and similar
 
 ## Plausible is not a full product analytics platform
 
-Website analytics and product analytics are different disciplines.
+[Website analytics and product analytics are different disciplines](/blog/web-analytics-vs-product-analytics).
 
 Plausible covers what happens on your public website: traffic sources, pageviews, conversions, custom events, funnels, properties and user journeys. It does not cover what logged-in users do inside your product over time.
 
@@ -128,4 +128,4 @@ Plausible is likely not a good fit if you:
 
 If Plausible fits what you are looking for, [start a free 30-day trial](/register). No credit card required. Run it alongside what you use now and see how the results compare on your own site. You can also review our [compliance documentation](/compliance) before you decide.
 
-If you are also evaluating other privacy-friendly tools, our [buyer's guide to privacy-friendly analytics](/privacy-friendly-web-analytics) covers the criteria that separate tools that are genuinely privacy-first from those that only claim to be.
+If you are also evaluating other privacy-friendly tools, our [buyer's guide to privacy-friendly analytics](/privacy-friendly-web-analytics) covers the criteria that separate tools that are genuinely privacy-first from those that only claim to be. For a direct look at Umami, Fathom and Simple Analytics, see [how to choose between them and Plausible](/plausible-umami-fathom-simple-analytics).

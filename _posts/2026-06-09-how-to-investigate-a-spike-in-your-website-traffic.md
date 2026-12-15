@@ -20,6 +20,14 @@ Before you celebrate or panic, it's important to understand where the traffic is
 1. Ordered list
 {:toc}
 
+{% include cta-box.html
+  headline="Investigate a traffic spike in one dashboard: sources, pages, countries and devices, with no cookies"
+  link="/register"
+  link_text="Start free trial"
+  secondary_link="/plausible.io"
+  secondary_text="View live demo"
+%}
+
 ## Is it bot traffic?
 
 This is usually the first thing to check because a spike caused by bots is not something you want to report as growth. There is no single dashboard clue that proves "this is definitely a bot". But a few strong signals together can make the answer pretty clear.
@@ -131,13 +139,15 @@ Here's what that would look like in the Plausible dashboard:
 
 If you filter the dashboard by a source, compare that filtered view with yesterday, the previous period or a custom period too. That helps you confirm whether this source is truly spiking or just following its usual pattern.
 
+If you’re already discussing the spike with your AI assistant, [connect it to Plausible](/mcp-server) and ask: “Compare yesterday with the day before for example.com. Which sources and entry pages contributed most to the increase in visitors?” Use your own site and the dates around your spike. This helps narrow down where to investigate; you’ll still need context to explain why it happened.
+
 If the answer is obvious at this stage, you may not need to keep digging. For example, if you launched a newsletter at 10 AM and Email traffic spiked at 10:05 AM with normal engagement, that is probably your answer. Note it down, compare the outcome with your expectations, and you can move on.
 
 Here is what spikes from different sources mean.
 
 ### If the spike came from Direct
 
-A "Direct/none" traffic spike can mean several things.
+A ["Direct/none" traffic spike](https://plausible.io/blog/direct-traffic#direct-traffic-suddenly-spiked-is-it-bots) can mean several things.
 
 It could be good: more people are typing your URL, using bookmarks, searching your brand and clicking through, or sharing your link in private places such as Slack, Discord, WhatsApp, email or newsletters. This is often called dark traffic because the original source is not passed along.
 
@@ -176,7 +186,7 @@ If AI referrals caused the spike, check:
 * Whether the visitors behave like qualified traffic or quick curiosity clicks
 * Whether the spike matches a public discussion or trend in your niche
 
-This kind of traffic can be volatile. A page may be cited one week and disappear from answers the next. So treat AI referral spikes as a useful discovery signal, but still judge them by engagement, conversions and whether they bring the kind of visitors you want.
+This kind of traffic can be volatile. A page may be cited one week and disappear from answers the next. So treat AI referral spikes as a useful discovery signal, but [judge AI traffic by its engagement and conversions](/track-ai-traffic), not the spike alone.
 
 ### If the spike came from Organic Social
 

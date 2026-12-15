@@ -62,7 +62,7 @@ But if you want to know where these insights are typically housed (based on the 
 
 **Unique visitors**: Are known as “users” in GA4 and this metric is available in the User Acquisition report. 
 
-*Quick context*: Why “user acquisition”? This is because GA4 profiles users and tries to separate unique users from total sessions, with the help of [cookies](https://plausible.io/blog/chrome-third-party-cookies). Plausible, though, is privacy-friendly and only counts aggregated stats in terms of sessions and never tracks individual users.
+*Quick context*: Why “user acquisition”? This is because GA4 profiles users and tries to separate unique users from total sessions, with the help of [cookies](https://plausible.io/blog/chrome-third-party-cookies). Plausible reports aggregated visitor, session and pageview statistics without building profiles of individual visitors.
 
 **Total visits**: Are known as “sessions” in GA4 and this metric is available in the Traffic Acquisition report.
 
@@ -191,6 +191,7 @@ And you can see how many visits vs uniques you got from each channel, source, ca
 ![top sources report in plausible](/uploads/top-sources.png "top sources report in plausible")
 
 We also do a bunch of other stuff that GA4 does not, like consolidating duplicate entries stemming from case-sensitivity, correctly grouping traffic from AI referrals, etc. Our guide explains how Plausible groups [traffic sources, referrers and UTM campaigns](https://plausible.io/docs/top-referrers).
+We also do a bunch of other stuff that GA4 does not, like consolidating duplicate entries stemming from case-sensitivity and [correctly grouping traffic from AI referrals](/track-ai-traffic). There’s a good overview of our traffic-source reporting [here](https://plausible.io/docs/top-referrers).
 
 In GA4, you get a separate Traffic acquisition and User acquisition report. Traffic acquisition tracks the sources from where traffic is acquired. User acquisition tracks the sources from where individual users are acquired.
 
@@ -225,6 +226,8 @@ On top of that, custom dimensions are not easy to set up in GA4. You need to set
 We explain [this process and custom dimensions in more detail](https://plausible.io/blog/custom-dimensions-analytics)
 
 ## Other reasons Plausible is a superior web analytics choice
+
+The differences go beyond finding the right report. We also look at [capabilities GA4 lacks or makes harder to use](/blog/google-analytics-lacks-plausible-features), including sharing live dashboards without a login and keeping optional steps in a funnel.
 
 * Plausible is [privacy-friendly](https://plausible.io/privacy-focused-web-analytics) by default. We never use any cookies or persistent identifiers to track visitors outside of your website. This means you are compliant with various regulations around the world by default, be it GDPR, CCPA, PECR, or anything else. You won’t even need to put up a cookie consent banner from our side.
 * Our stats are always more accurate as compared to Google Analytics because their tracking script is widely blocked by ad blockers and privacy-friendly browsers. We explain these issues in our [comparison of Plausible and Google Analytics accuracy](https://plausible.io/most-accurate-web-analytics).

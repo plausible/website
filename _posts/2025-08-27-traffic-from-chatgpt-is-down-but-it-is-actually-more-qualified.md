@@ -31,7 +31,7 @@ For those who hoped ChatGPT might one day rival Google as a traffic source, the 
 
 Yet when we look at our own numbers, the picture isn’t entirely bleak. Engagement signals are up, even as traffic fell. Here’s what we’re seeing:
 
-Below is the screenshot of our [live Plausible dashboard](https://plausible.io/plausible.io?f=is,source,chatgpt.com&period=custom&keybindHint=C&from=2025-07-21&to=2025-08-26&comparison=previous_period) for the period starting 21 July, compared to the previous period, filtered for ChatGPT-referred traffic.
+Below is the screenshot of our [live Plausible dashboard](https://plausible.io/plausible.io?f=is,source,chatgpt.com&period=custom&keybindHint=C&from=2025-07-21&to=2025-08-26&comparison=previous_period) for the period starting 21 July, compared to the previous period, filtered for ChatGPT-referred traffic. You can [track ChatGPT and other AI traffic](https://plausible.io/track-ai-traffic) on your own site the same way.
 
 ![drop in traffic from chatgpt since 21 july 2025](/uploads/21-jul-chatgpt-traffic-drop.png "drop in traffic from chatgpt since 21 july 2025")
 
@@ -49,7 +49,7 @@ Even though the traffic has definitely gone down for us by significant margins, 
 
 This trend suggests ChatGPT is leaning more on neutral, high-trust sources (like Wikipedia, Reddit, and neutral sites). For site owners, it means one thing: low-quality or filler content won’t make the cut. 
 
-People-first, original, and trustworthy content is still finding its way into GPT chats — and still sending valuable traffic.
+People-first, original, and trustworthy content is still finding its way into GPT chats—and still sending valuable traffic.
 
 ## What does this mean?
 
@@ -93,6 +93,6 @@ Such content cannot be duplicated and is instead cited across different content 
 
 ## Conclusion
 
-Traffic from ChatGPT may never match Google’s scale, and these drops prove how volatile referral traffic from new platforms can be. The short-term feels negative — fewer clicks, fewer signups. But the silver lining is that quality is rising: those who do arrive are more engaged and more likely to convert.
+Traffic from ChatGPT may never match Google’s scale, and these drops prove how volatile referral traffic from new platforms can be. The short-term feels negative—fewer clicks, fewer signups. But the silver lining is that quality is rising: those who do arrive are more engaged and more likely to convert.
 
 For site owners, the lesson is clear: don’t bank on ChatGPT as the next Google, but do treat it as a growing channel where people-first content can win trust, attention, and conversions.

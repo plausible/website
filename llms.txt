@@ -1,0 +1,42 @@
+# Plausible Analytics
+
+> Plausible is a lightweight, open-source and privacy-friendly Google Analytics alternative built and hosted in the EU. It does not use cookies or collect personal data. Plausible itself does not create a need for an analytics consent banner.
+
+Use the site-specific snippet from Plausible site settings (`https://plausible.io/js/pa-XXXXX.js`) for most installations. Use the official `@plausible-analytics/tracker` NPM package to bundle the tracker with an app or pin its version. Install one method to avoid counting pageviews twice.
+
+## Getting started
+
+- [Add the Plausible script](https://plausible.io/docs/plausible-script): Install the lightweight tracking snippet from your site settings
+- [Official NPM package](https://plausible.io/docs/npm-package): Install and initialize `@plausible-analytics/tracker` in JavaScript and TypeScript apps
+- [Integration guides](https://plausible.io/docs/integration-guides): All official and community integrations by platform and framework
+- [Single-page application (SPA) support](https://plausible.io/docs/spa-support): Automatic client-side route tracking
+- [Proxying Plausible](https://plausible.io/docs/proxy/introduction): Serve the script and send events through your own domain
+
+## Framework and platform guides
+
+- [Next.js](https://plausible.io/docs/nextjs-integration): App Router setup with `@plausible-analytics/tracker` or the script tag
+- [Next.js proxy guide](https://plausible.io/docs/proxy/guides/nextjs): Proxy Plausible with Next.js `rewrites()`
+- [React](https://plausible.io/docs/react-integration): Add Plausible to a React app
+- [React Router](https://plausible.io/docs/react-router-integration): Setup for React Router framework and library modes
+- [Astro](https://plausible.io/docs/astro-integration): Add Plausible in an Astro layout
+- [TanStack Start](https://plausible.io/docs/tanstack-start-integration): Setup in `__root.tsx`
+- [WordPress](https://plausible.io/docs/wordpress-integration): Official WordPress plugin with WooCommerce revenue tracking
+- [Shopify](https://plausible.io/docs/shopify-integration): Theme snippet and Customer events custom pixel setup
+- [Framer](https://plausible.io/docs/framer-integration): Add Plausible via Framer custom code settings
+- [Webflow](https://plausible.io/docs/webflow-integration): Add Plausible to a Webflow site
+
+## Tracking, APIs and data access
+
+- [Custom events and goals](https://plausible.io/docs/custom-event-goals): Track custom events, properties and conversions
+- [Ecommerce revenue tracking](https://plausible.io/docs/ecommerce-revenue-tracking): Track purchase events and revenue
+- [Data access overview](https://plausible.io/docs/data-access): Exports, reports, APIs, Looker Studio, MCP and raw exports
+- [MCP server](https://plausible.io/docs/mcp): Connect AI assistants like Claude and Cursor to query your Plausible stats (`https://plausible.io/mcp`)
+- [Stats API](https://plausible.io/docs/stats-api): Query aggregate analytics data programmatically
+- [Sites API](https://plausible.io/docs/sites-api): Provision and manage sites programmatically
+- [Events API](https://plausible.io/docs/events-api): Send pageviews and custom events from servers or apps
+
+## Product and privacy
+
+- [Features](https://plausible.io/features): Overview of Plausible Analytics features
+- [Plausible vs Google Analytics](https://plausible.io/vs-google-analytics): Comparison of Plausible and GA4
+- [Data policy](https://plausible.io/data-policy): What Plausible collects, how it is processed and EU hosting details

@@ -227,6 +227,14 @@ See how much a small conversion rate improvement is worth in terms of additional
 })();
 </script>
 
+{% include cta-box.html
+  headline="See your conversion rate by source, page and campaign in Plausible, with no cookies and no consent banner"
+  link="/register"
+  link_text="Start free trial"
+  secondary_link="/plausible.io"
+  secondary_text="View live demo"
+%}
+
 ## What is a good conversion rate?
 
 Conversion rate varies widely depending on what you define as a conversion and what type of site you run.
@@ -247,6 +255,8 @@ The more useful question is not "is my rate good?" but "is my rate improving?"
 Getting more traffic is not always the answer. If your site converts at 1%, doubling your traffic doubles your conversions but costs money and effort. Improving your conversion rate from 1% to 2% achieves the same result without buying more traffic.
 
 In practice the two work together: you need enough traffic to test ideas meaningfully, and you need a reasonable conversion rate to justify growing traffic. But most sites have more room to improve conversion than to double their visitor count.
+
+Testing a change to improve it? Use the [A/B test significance calculator](/ab-test-significance-calculator) to check whether the result is real.
 
 ## How to track conversions in Plausible
 

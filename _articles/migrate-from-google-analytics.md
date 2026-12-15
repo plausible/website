@@ -8,6 +8,8 @@ cta_headline: "Ready to leave Google Analytics behind?"
 
 If you have decided to leave GA4, this guide covers the practical steps: importing your data, setting up goals and tracking, and understanding what will feel different.
 
+More than {{ site.data.site.google_analytics_import_sites }} sites have imported their Google Analytics history into Plausible. Bring your historical stats with you, so switching doesn't mean starting from scratch.
+
 This is not a comparison page. If you are still deciding, start with [Plausible vs Google Analytics](/vs-google-analytics). If you are ready to switch, read on.
 
 <figure class="my-6 pl-5 border-l-4 border-indigo-200">
@@ -30,7 +32,7 @@ This is not a comparison page. If you are still deciding, start with [Plausible 
 
 {% include cta-buttons.html %}
 
-![Plausible migration from Google Analytics](/uploads/plausible-migrate-from-ga.png "Plausible migration from Google Analytics")
+![Plausible migration from Google Analytics](/uploads/plausible-migrate-from-ga.webp "Plausible migration from Google Analytics")
 
 1. Ordered list
 {:toc}
@@ -53,6 +55,8 @@ GA4 is built for user profiling and ad attribution. Most of its complexity exist
 - Audiences for retargeting campaigns
 - Multi-touch attribution (Plausible uses last-touch only)
 
+If user-level reports, cohorts or retention analysis matter to your business, read our comparison of [web analytics and product analytics](/blog/web-analytics-vs-product-analytics) before migrating. You may want to use Plausible alongside a dedicated product analytics tool.
+
 ## Step 1: Start your Plausible trial
 
 [Start a free 30-day trial →](https://plausible.io/register)
@@ -61,7 +65,7 @@ You can run Plausible alongside GA4 while you get familiar with the new dashboar
 
 ## Step 2: Import your historical data
 
-Before removing GA4, import your historical GA4 data into Plausible so you have continuity. Plausible handles deduplication so there are no gaps or double-counting issues.
+Before removing GA4, import your historical GA4 data into Plausible so you can refer back to it. Plausible adjusts import date ranges to avoid double-counting. Imports depend on the data available in GA4 and cannot fill gaps after Plausible started collecting your traffic.
 
 [How to import your Google Analytics data →](/docs/google-analytics-import)
 
@@ -84,7 +88,7 @@ Outbound link clicks, file downloads and form completions can be tracked automat
 [Set up custom event goals →](/docs/custom-event-goals)
 [Automatic link and download tracking →](/docs/script-extensions)
 
-For funnels, build 2-8 step funnels using any combination of your goals as steps. [Funnel analysis →](/docs/funnel-analysis)
+Build 2-8 step funnels from any pages and events on your site. [Funnel analysis →](/docs/funnel-analysis)
 
 For open-ended path exploration without a predefined sequence, pick any page or event as a starting point and trace what visitors did next. [User journeys →](/docs/user-journeys)
 
@@ -101,6 +105,8 @@ Connect your Search Console property to see keyword data alongside your traffic 
 **Data Studio**: The official connector lets you build custom charts and blend Plausible data with other sources like ad spend or CRM data. [Data Studio connector →](/docs/looker-studio)
 
 **Stats API**: Pull any metric programmatically for internal dashboards or BI tools. [Stats API →](/docs/stats-api)
+
+**MCP server**: Connect your AI assistant and ask questions about your stats in plain language, without building a report first. [Plausible MCP server →](/mcp-server)
 
 **CSV export**: Download stats directly from the dashboard for one-off reports. [Export stats →](/docs/export-stats)
 
@@ -128,6 +134,7 @@ Plausible and GA4 will never show identical numbers. They measure differently by
 | Scroll depth | 90% threshold only | Full 1-100% automatic |
 | Data Studio | Yes | Yes, official connector |
 | Stats API | Yes | Yes |
+| MCP server for AI assistants | Yes, official server you run yourself | Yes, official and included on all plans |
 | Retention and cohorts | Yes | Not available |
 | Retargeting audiences | Yes | Not available |
 | Modeled or estimated data | Yes | No |

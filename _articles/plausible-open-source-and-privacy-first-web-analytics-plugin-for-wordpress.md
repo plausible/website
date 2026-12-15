@@ -33,7 +33,7 @@ Thousands of teams including Ghost, Basecamp and the Python Software Foundation 
 
 {% include cta-buttons.html primary_link="https://wordpress.org/plugins/plausible-analytics/" primary_text="On WordPress" secondary_text="Live demo" %}
 
-![Plausible Analytics WordPress plugin](/uploads/plausible-wordpress-plugin.png "Plausible Analytics WordPress plugin")
+![Plausible Analytics WordPress plugin](/uploads/plausible-wordpress-plugin.webp "Plausible Analytics WordPress plugin")
 
 
 1. Ordered list
@@ -43,7 +43,7 @@ Thousands of teams including Ghost, Basecamp and the Python Software Foundation 
 
 Here is how Plausible compares to [Google Analytics](https://plausible.io/vs-google-analytics):
 
-* No cookies, no long-term identifiers, no personal data collection. Fully GDPR, CCPA and PECR compliant out of the box. All data is processed on [EU-owned infrastructure](https://plausible.io/blog/google-analytics-illegal). Read more about [privacy-first web analytics](https://plausible.io/privacy-focused-web-analytics).
+* No cookies, no long-term identifiers, no personal data collection. Fully GDPR, CCPA and PECR compliant out of the box. All data is processed on [EU-owned infrastructure](/eu-hosted-web-analytics). Read more about [privacy-first web analytics](https://plausible.io/privacy-focused-web-analytics).
 * [Lightweight script](https://plausible.io/lightweight-web-analytics) that's just {{ site.data.site.plausible_script_kb }} KB, {{ site.data.site.script_ratio }} times smaller than Google Analytics, so it will not slow down your site.
 * [Much more accurate](https://plausible.io/most-accurate-web-analytics) than GA4. Not blocked by most ad blockers and not affected by cookie consent losses.
 * [Simple to use](https://plausible.io/simple-web-analytics) from day one. All key metrics on one page: top posts, referral sources, engagement metrics (time on page, scroll depth, bounce rate and more), external link clicks and goal conversions.
@@ -72,5 +72,7 @@ Plausible lets you measure traffic, understand trends, analyze sources, track ca
 1. [Register your Plausible account](https://plausible.io/register). We only ask for your name and email, and the 30-day trial needs no credit card.
 2. Install the **Plausible Analytics** plugin from the [official WordPress plugin directory](https://wordpress.org/plugins/plausible-analytics/) and activate it.
 3. Paste your plugin token into the plugin settings and click Connect. That's it, your site is now being tracked.
+
+Running a WordPress multisite network? You can combine its traffic in one Plausible dashboard. Activate the plugin across the network or on individual sites, then connect it in each site's settings using the same Plausible domain. See the [multisite setup guide](https://plausible.io/docs/wordpress-integration#wordpress-multisite-networks) for the steps and separate-dashboard options.
 
 For setup details, every plugin setting, the proxy, ecommerce revenue tracking and troubleshooting, see the [WordPress plugin documentation](https://plausible.io/docs/wordpress-integration).

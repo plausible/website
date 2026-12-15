@@ -108,7 +108,7 @@ The overall level of traffic from Google search (or other search engine that dri
 
 #### Search queries people find your site with
 
-Plausible Analytics allows you to [integrate your Google Search Console account](https://plausible.io/docs/google-search-console-integration/) so you can see all the search queries that Google sends you traffic with. This tells you whether you're ranking for any relevant keyword phrases and how your SEO strategy performs.
+Plausible Analytics allows you to [integrate your Google Search Console account](https://plausible.io/docs/google-search-console-integration/) so you can see all the search queries that Google sends you traffic with. This tells you whether you're ranking for any relevant keyword phrases and [how your SEO strategy performs](/google-search-console).
 
 ![Our top search queries from Google](/uploads/top-google-search-queries.png)
 
@@ -209,7 +209,7 @@ Shows the first page people view on your site.
 
 ### Direct / None
 
-This referral source includes visitors who typed your URL into their browser, clicked a link in an email or a mobile app. It also includes other visitors who were [missing a referrer header](https://plausible.io/blog/referrer-policy). For many websites, "Direct / None" stands at the top of their referral sources. 
+This referral source includes visitors who typed your URL into their browser, clicked a link in an email or a mobile app. It also includes other visitors who were [missing a referrer header](https://plausible.io/blog/referrer-policy). For many websites, ["Direct / None" stands at the top of their referral sources](https://plausible.io/blog/direct-traffic#why-is-direct-traffic-my-biggest-source).
 
 #### How to minimize the amount of traffic without referrals 
 

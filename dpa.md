@@ -7,7 +7,7 @@ permalink: "/dpa"
 
 Thank you for using Plausible Analytics!
 
-Plausible Analytics is a European company and our data infrastructure is based in Germany and subject to the EU's strong data privacy laws. Processing and storing data in a secure, fair and transparent way is extremely important to us. 
+Plausible Analytics is a European company and our data infrastructure is based in the EU and subject to its strong data privacy laws. Processing and storing data in a secure, fair and transparent way is extremely important to us. 
 
 This Data Processing Agreement (“DPA”) is an addendum to the [Terms of Service](https://plausible.io/terms) between Plausible Analytics and the customer. 
 
@@ -39,7 +39,7 @@ Even though the purpose of Plausible Analytics is to measure website usage, this
 
 By using Plausible Analytics, all site measurement is carried out in an anonymous and privacy-friendly way. We minimize data collection in general. We measure only the most essential data points and nothing else.
 
-We do not attempt to generate a device-persistent identifier. We do not use cookies, browser cache nor local storage. We do not store, retrieve nor extract anything from visitor devices.
+We do not attempt to generate a device-persistent identifier. We do not use cookies, browser cache nor local storage to identify visitors, and we store nothing on visitor devices. The only thing our script reads from local storage is an optional opt-out flag, which site owners and visitors set themselves to [exclude their own visits](https://plausible.io/docs/excluding-localstorage). The script never writes this flag or sends it to us.
 
 Every HTTP request includes the IP address and User-Agent. We generate a daily changing identifier based on these inputs. To anonymize these datapoints and make them impossible to relate back to the user, we run them through a hash function with a rotating salt.
 
@@ -55,7 +55,7 @@ You can find more information in our publicly available [data policy](https://pl
 
 ## Organizational and technical security measures
 
-All tracked data is secured, encrypted and hosted on renewable energy powered servers in Germany. Visitor data is processed and stored within the European Union on EU-owned infrastructure.
+All tracked data is secured and encrypted. Our main servers are powered by renewable energy in Falkenstein, Germany (Hetzner), and UpCloud in Finland provides database hosting and storage of data exports. Visitor data is processed and stored within the European Union on EU-owned infrastructure.
 
 We use HTTPS in transit and strong hashing techniques. We apply strict firewall rules, private networking and secure backups. Passwords are hashed using bcrypt.
 
@@ -69,7 +69,7 @@ More details are available on our [security page](https://plausible.io/security)
 
 * Plausible Analytics will notify the customer without undue delay if an instruction infringes applicable Data Protection Legislation.
 
-* Plausible Analytics ensures confidentiality of visitor data.
+* Plausible Analytics ensures confidentiality of visitor data. Persons authorised to process visitor data have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality.
 
 * Authorized personnel may access visitor data where necessary to provide support, maintain the service and ensure security.
 
@@ -81,15 +81,23 @@ More details are available on our [security page](https://plausible.io/security)
 
 * Plausible Analytics will notify the customer of any data breach without undue delay (no later than 48 hours) and take appropriate mitigation steps.
 
-* Plausible Analytics processes data only on documented instructions and does not modify or delete data unless instructed or required by law.
+* Plausible Analytics processes data only on documented instructions and does not modify or delete data unless instructed or required by law. These instructions include the deletion policy described below.
 
 * Plausible Analytics assists the customer with data protection obligations and forwards data subject requests to the customer.
+
+* Plausible Analytics makes available to the customer the information necessary to demonstrate compliance with Article 28 GDPR, primarily through our published documentation (see our [compliance page](https://plausible.io/compliance)) and written answers to the customer's questions.
+
+* Where that information is not sufficient, or a supervisory authority requires it, Plausible Analytics allows for and contributes to audits, including inspections, conducted by the customer or an independent auditor mandated by the customer. Such audits require at least 30 days' written notice, take place during normal business hours without disrupting the service, are limited to once per year unless a supervisory authority requires otherwise, are bound by confidentiality, and are carried out at the customer's cost. Inspections cover Plausible Analytics' own systems and processes. Facilities operated by our hosting providers are covered by those providers' own security controls.
 
 ## How we handle delete instructions
 
 You can choose to delete your account and delete your site stats at any time.
 
 All data will be permanently deleted without undue delay upon deletion. This action is irreversible.
+
+You instruct Plausible Analytics to delete the affected team's dashboards and stats after trial expiry or subscription lapse in accordance with the [Cancellation and termination section of our Terms of Service](https://plausible.io/terms#cancellation-and-termination). We will notify you before deletion so you have time to subscribe, resubscribe or export your stats. This deletion is irreversible.
+
+In both cases, copies in our encrypted backups are removed automatically within 30 days.
 
 ## Customer undertakings and Plausible Analytics assistance
 
@@ -121,5 +129,6 @@ If you have questions about this DPA, contact us at privacy@plausible.io.
 
 ---
 
-**Last updated: March 2026**  
-Clarifications only. No material changes to data processing.
+**Last updated: December 2026**
+
+Added how long backup copies are kept after deletion. No changes to data handling.

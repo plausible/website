@@ -1,7 +1,7 @@
 ---
 layout: article
-title: "Plausible vs Google Analytics 4 (GA4): What changed and why people are switching"
-description: GA4 is a fundamentally different product from Universal Analytics. If you're reconsidering your setup, here's how Plausible compares and what you actually gain by switching.
+title: "Plausible vs GA4: a simpler Google Analytics 4 alternative"
+description: "Looking for a GA4 alternative? Plausible shows your traffic on one simple dashboard, with no cookie banner and no personal data. Installs with one script tag."
 permalink: /vs-google-analytics
 cta_headline: "Ready to switch from Google Analytics?"
 ---
@@ -16,7 +16,7 @@ If you're using GA4 and wondering whether it's still the right tool, that's a re
 | Personal data collected | No | Yes |
 | Script blocked by ad blockers | Rarely | Often |
 | Data modeled or estimated | No | Yes (consent mode) |
-| Data retention | From 3 years | 14 months on free plan |
+| Data retention | No limit while you're subscribed | 2 or 14 months of event-level data on the free plan |
 | Setup complexity | One script tag | Tag Manager, events, custom reports |
 | Hosted in the EU | Yes | No |
 | Open source | Yes | No |
@@ -41,7 +41,7 @@ If you're using GA4 and wondering whether it's still the right tool, that's a re
 
 {% include cta-buttons.html %}
 
-![Plausible vs Google Analytics 4 comparison](/uploads/plausible-vs-ga.png "Plausible vs Google Analytics 4 comparison")
+![Plausible vs Google Analytics 4 comparison](/uploads/plausible-vs-ga.webp "Plausible vs Google Analytics 4 comparison")
 
 1. Ordered list
 {:toc}
@@ -66,6 +66,8 @@ The result: basic tasks that took one click in Universal Analytics now require s
 
 Plausible gives you all the important metrics on one page: visitors, sources, pages, countries, devices, goals and revenue attribution. You can invite team members, connect to Search Console, build custom reports in Data Studio, import your historical data and use features like funnels, user journeys and realtime reporting. See what it looks like on our [live demo](https://plausible.io/plausible.io).
 
+For concrete examples, see how [Plausible handles everyday tasks that GA4 makes harder](/blog/google-analytics-lacks-plausible-features), from sharing a dashboard without an account to building funnels with optional steps.
+
 ### GA4 made accuracy worse, not better
 
 GA4 misses a substantial share of traffic compared to what actually visits your site.
@@ -76,7 +78,7 @@ Beyond consent, GA4 is part of the adtech ecosystem. Most adblockers target it s
 
 Plausible doesn't require consent and isn't part of the adtech ecosystem, so it's [far less likely to be blocked](https://plausible.io/blog/do-ad-blockers-block-plausible-analytics). You can also [proxy our script](https://plausible.io/docs/proxy/introduction) through your own domain for first-party collection. Additional accuracy improvements built in by default:
 
-* Known referrer spam and data center traffic is filtered out. We exclude around 32,000 data center IP ranges to prevent bot inflation that GA4 doesn't handle automatically.
+* Known referrer spam and data center traffic is filtered out. We exclude around {{ site.data.site.datacenter_ip_ranges }} data center IP ranges to prevent bot inflation that GA4 doesn't handle automatically.
 * Android app traffic is properly attributed. GA4 traditionally lumps this into "Direct / None." For sites with significant mobile traffic, this accounts for 10% or more of previously unattributed visits from apps like Gmail, Slack and Telegram.
 * VPN and Tor traffic is grouped under "Anonymous VPN Service" to reduce location noise.
 
@@ -132,6 +134,6 @@ Plausible is not the right fit for every use case. If you need session replay, u
 
 ## Ready to switch?
 
-You can [import your historical Google Analytics data](https://plausible.io/docs/google-analytics-import) so you don't lose your historical stats. For a full walkthrough, see the [GA to Plausible migration guide](/migrate-from-google-analytics).
+More than {{ site.data.site.google_analytics_import_sites }} sites have imported their Google Analytics history into Plausible. You can [bring your historical stats with you](https://plausible.io/docs/google-analytics-import), so switching doesn't mean starting from scratch. Follow our [GA to Plausible migration guide](/migrate-from-google-analytics) to import your data, set up goals and understand what changes.
 
 [Start your 30-day free trial](https://plausible.io/register). No credit card required. Install it alongside Google Analytics, check both dashboards side by side and switch when you're ready.

@@ -4,7 +4,7 @@ title: How to use UTM parameters to track your campaigns and understand dark tra
 description: UTM parameters help you understand where your traffic comes from. Learn what they are, how to use them and how to track your campaigns in Plausible Analytics.
 slug: utm-tracking-tags
 date: 2020-09-29T15:06:06.455Z
-last_modified_at: 2026-04-21
+last_modified_at: 2026-11-12
 author: marko-saric
 image: /uploads/utm-campaign-tracking.png
 image-alt: UTM campaign tracking with Plausible Analytics
@@ -22,7 +22,7 @@ Already know UTM tags and just need to build a link? Use the [UTM builder](/utm-
 
 UTM stands for Urchin Tracking Module. Urchin was an analytics company Google acquired in 2005 and turned into [Google Analytics](https://plausible.io/vs-google-analytics). The UTM parameter format they introduced became the standard and is now supported by all major analytics tools.
 
-A lot of website traffic [doesn't have a referrer header](https://plausible.io/blog/referrer-policy). This traffic is called dark traffic. You may know it as "Direct / None" in your Plausible Analytics dashboard.
+A lot of website traffic [doesn't have a referrer header](https://plausible.io/blog/referrer-policy). This traffic is called dark traffic. You may know it as "[Direct / None](https://plausible.io/blog/direct-traffic)" in your Plausible Analytics dashboard.
 
 Dark traffic includes clicks from emails, clicks from documents, clicks from mobile messengers, bookmarks, people typing in the URL directly into the browser and many other mechanisms. Site owners cannot see which referrer sources are sending that traffic.
 
@@ -31,6 +31,8 @@ By default, Plausible Analytics attempts to uncover traffic originating from And
 The volume of "android-app" entries in your Plausible "Top Sources" report will vary based on your site and audience. For sites with significant mobile traffic, this recovers 10% or more previously unattributed traffic from apps like Gmail, Slack and Telegram.
 
 Tagging your links with UTM parameters is a solution to minimize dark traffic even further.
+
+For printed campaigns, our [QR code tracking guide](/blog/qr-code-tracking) shows how to tag the destination link, compare flyer placements and measure bookings in Plausible.
 
 ## How do I see UTM campaign stats in Plausible Analytics?
 
@@ -43,6 +45,8 @@ When you have UTM tagged links in your emails, social media and other platforms,
 1. See which content on your site is visited by people that clicked on the links tagged with that UTM
 2. See which of your goals and events people that click on tagged URLs convert on
 3. See details about visitors that click on the tagged URLs such as what country they are from and what device, browser and OS they use
+
+You can also [ask your AI assistant about your campaigns](/mcp-server) through Plausible’s official MCP connection. For example: “Compare the UTM campaigns `spring-launch` and `spring-newsletter` for April 2026 by visitors, signup conversions and signup rate.” Use your own campaign names and dates, with signups configured as a [goal](/docs/goal-conversions).
 
 {% include cta-box.html
   headline="Build and validate UTM links before you publish with our free tools"
@@ -138,7 +142,7 @@ Or you could track individual newsletter that you send out to your subscribers:
 
 For email newsletter campaigns, a useful naming convention could be to include the date the email was sent and the subject line as your `utm_campaign` tag.
 
-Note that many email platforms like Mailchimp, ConvertKit and HubSpot can auto-generate UTM parameters for links in your campaigns. Check your platform's settings before tagging links manually.
+Many email platforms can add UTM tags to the links in your campaigns automatically, so check your platform's settings before you tag links by hand. Some tie this to Google Analytics. Mailchimp, for instance, only adds UTM tags once you connect a Google Analytics account. Without one, tag each link yourself as in the example above, or build the links with our [UTM builder](/utm-builder) before you paste them into the email. Mailchimp also adds its own `mc_cid` and `mc_eid` parameters to your links. Plausible doesn't record them, so they don't show up in your dashboard.
 
 ### Compare paid vs organic social media activities 
 
@@ -220,7 +224,7 @@ If you get no traffic from links tagged with UTM parameters, then your UTM repor
 
 In order to test whether your UTM tagged link works, simply click on it and check your Plausible Analytics dashboard. Your visit should immediately show on the dashboard.
 
-Note that in Plausible Analytics the referral sources are counted only when they start a new session so you won't be able to use this method to test your links multiple times each day. Our session length is one day long.
+Note that in Plausible Analytics the referral source and UTM tags are counted only when they start a new visit. A visit ends after 30 minutes without activity, so to test the same link again, wait at least 30 minutes after your last pageview.
 
 ## Try Plausible UTM campaign tracking
 

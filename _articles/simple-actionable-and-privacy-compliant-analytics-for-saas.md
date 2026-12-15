@@ -31,7 +31,7 @@ Plausible gives you accurate, privacy-friendly analytics built for the SaaS jour
 
 {% include cta-buttons.html %}
 
-![Web analytics for SaaS](/uploads/plausible-ecommerce-saas.png "Web analytics for SaaS")
+![A Plausible dashboard faded behind five points for SaaS: conversion-focused metrics, accurate revenue attribution, GDPR, CCPA and PECR compliance, funnels and segments with cross-subdomain tracking plus team collaboration tools](/uploads/plausible-ecommerce-saas.webp "Web analytics for SaaS")
 
 1. Ordered list
 {:toc}
@@ -54,7 +54,7 @@ Because Plausible is privacy-friendly by default, it isn't blocked at the same r
 
 We also take additional steps to [improve data accuracy](https://plausible.io/most-accurate-web-analytics):
 
-* Scrapers routinely crawl pricing pages and docs. Without filtering, they inflate traffic numbers and dilute your signup attribution. We exclude around 32,000 data center IP ranges by default to keep your trial and conversion metrics reliable.
+* Scrapers routinely crawl pricing pages and docs. Without filtering, they inflate traffic numbers and dilute your signup attribution. We exclude around {{ site.data.site.datacenter_ip_ranges }} data center IP ranges by default to keep your trial and conversion metrics reliable.
 * We support [proxying our script as a first-party connection](https://plausible.io/docs/proxy/introduction) for even higher accuracy on sites where ad blocker rates are high. See [which blockers can affect Plausible and when proxying helps](https://plausible.io/blog/do-ad-blockers-block-plausible-analytics).
 
 The result is data you can act on, not numbers you have to discount by an estimated correction factor.
@@ -86,9 +86,17 @@ You can track any action you want visitors to take: visiting a pricing page, cli
 
 Each goal shows you completions, conversion rate and which referral sources are driving those completions. So when your growth team asks which channel delivers the most paying customers, not just the most signups, Plausible can answer it. Here are the instructions on [how to get started with goals and events](https://plausible.io/docs/custom-event-goals).
 
+### Revenue from your checkout
+
+Plausible credits revenue to the visit the purchase happened in. There's no payment integration to connect, no API key to hand over and no customer ID stored.
+
+Send the amount and currency with a purchase event when a checkout succeeds, whether it runs on Stripe, Paddle, Lemon Squeezy, Polar or your own billing page. Plausible then shows total and average revenue by referral source, campaign, entry page, country and device, and on every funnel step that uses the purchase goal. Purchases in other currencies are converted to your reporting currency automatically. Here are the instructions on [how to track revenue](https://plausible.io/docs/ecommerce-revenue-tracking#track-payments-from-stripe-paddle-lemon-squeezy-and-polar).
+
+Renewals, refunds and MRR stay in your billing system, because Plausible doesn't link a payment to a person across visits. If customers upgrade days after their trial, track the trial start as your attributed conversion and keep using Stripe or Paddle for trial-to-paid and churn. See [how to track trials and later upgrades](https://plausible.io/docs/ecommerce-revenue-tracking#saas-trials-and-upgrades-that-happen-in-a-later-visit).
+
 ### Funnel analysis
 
-Once you have goals set up, you can chain them into a funnel to see where visitors drop off between steps. A typical SaaS funnel might track: visited pricing → started trial → completed onboarding → upgraded to paid.
+You can chain pages and events into a funnel to see where visitors drop off between steps. A typical SaaS funnel might track: visited pricing → started trial → completed onboarding.
 
 Funnel analysis shows you exactly where the conversion breaks down. Here are the instructions on [how to get started with funnels](https://plausible.io/docs/funnel-analysis).
 
@@ -119,7 +127,7 @@ See "[how to use UTM parameters to track your campaigns](https://plausible.io/bl
 
 ## See organic search and AI traffic clearly
 
-The **Organic Search** channel shows how much of your traffic comes from search engines. The **AI Assistants** channel groups traffic from tools like ChatGPT, Perplexity and Google Gemini separately. For SaaS, these are often your highest-intent visitors: someone searching for a solution or asking an AI tool for a recommendation is actively evaluating options in your category.
+The **Organic Search** channel shows how much of your traffic comes from search engines. The **[AI Assistants](/track-ai-traffic)** channel groups traffic from tools like ChatGPT, Perplexity and Google Gemini separately. For SaaS, these are often your highest-intent visitors: someone searching for a solution or asking an AI tool for a recommendation is actively evaluating options in your category.
 
 Connect [Google Search Console](https://plausible.io/docs/google-search-console-integration) to see which search queries bring organic visitors to your site and which pages they land on.
 
@@ -131,6 +139,8 @@ You can attach metadata to any event or pageview to track dimensions Plausible d
 * Tracking which experiment variant a visitor saw
 * Measuring feature adoption events
 * Comparing engagement across product areas
+
+*Plausible can measure aggregate feature usage, but it is not designed for user-level retention or behavioral cohorts. See [how web analytics and product analytics differ](/blog/web-analytics-vs-product-analytics), including where Plausible fits.*
 
 You can then filter and segment your dashboard by those properties to answer questions about your product, not just your marketing site. Learn more about [custom properties for events](https://plausible.io/docs/custom-event-goals#using-custom-props) and [for pageviews](https://plausible.io/docs/custom-props/for-pageviews).
 
@@ -150,6 +160,10 @@ You can invite teammates and assign roles: view-only access to the dashboard or 
 
 Set up weekly or monthly [email reports](https://plausible.io/docs/email-reports) for stakeholders who want a regular summary without logging in. Or generate a private [shared link](https://plausible.io/docs/shared-links) for investors, advisors or board members who want to check numbers without needing an account.
 
+## Ask about your stats from your AI assistant
+
+If you’re already working with an AI assistant, [connect it to Plausible](/mcp-server) and ask about your traffic and signups right there. Check which landing pages brought the most signups, compare your UTM campaigns or draft a short update for your team. Signup questions use the goals you’ve configured in Plausible. The connection is read-only and included on all plans.
+
 ## Access your data via API
 
 If you need programmatic access, the [stats API](https://plausible.io/docs/stats-api) lets you pull any metric from your Plausible dashboard into your own systems. Useful for feeding data into internal tools, automating reports or combining analytics with your product data in a warehouse.
@@ -168,9 +182,10 @@ Plausible supports white-label and OEM integrations: embed a fully featured dash
 
 ## Other teams use Plausible for
 
-* [Ecommerce](/for-ecommerce) — revenue attribution and checkout funnels without cookies or consent banners
-* [Content and publishing](/for-bloggers-creators) — tracking what drives traffic, engagement and subscriptions
-* [Agencies and freelancers](/for-freelancers-agencies) — multi-site management, client reporting and GDPR compliance built in
+* [Ecommerce](/for-ecommerce): revenue attribution and checkout funnels without cookies or consent banners
+* [Content and publishing](/for-bloggers-creators): tracking what drives traffic, engagement and subscriptions
+* [Agencies and freelancers](/for-freelancers-agencies): multi-site management, client reporting and GDPR compliance built in
+* [Public sector](/for-public-sector): EU-owned hosting, no consent banners and a clear procurement path for public institutions
 
 ## Try Plausible Analytics
 
@@ -178,4 +193,4 @@ Plausible supports white-label and OEM integrations: embed a fully featured dash
 
 We charge a subscription fee instead of monetizing your data. That's the model that keeps our incentives aligned with yours.
 
-**Larger organization?** If your team needs Single Sign-On, the Sites API or scheduled raw event exports, see [enterprise web analytics](/enterprise-web-analytics).
+**Larger organization?** If your team needs Single Sign-On, the Sites API or scheduled raw event data exports, see [enterprise web analytics](/enterprise-web-analytics).

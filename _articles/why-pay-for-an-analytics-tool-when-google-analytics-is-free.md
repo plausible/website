@@ -1,7 +1,7 @@
 ---
 layout: article
 title: Why pay for an analytics tool when Google Analytics is free?
-description: Google Analytics isn't free. Here's what it costs in time, compliance overhead and missing data, and why Plausible is a better deal.
+description: "Google Analytics 4 is free to install. The real cost is setup time, consent banners and the visitors who decline them. Plausible starts at $9/month."
 permalink: /paid-analytics-vs-free-ga
 cta_headline: "Ready for analytics worth paying for?"
 ---
@@ -22,7 +22,7 @@ This page breaks down what GA actually costs and why Plausible is a better deal.
 
 {% include cta-buttons.html %}
 
-![Why pay for Plausible Analytics](/uploads/plausible-paid-analytics-vs-free-ga.png "Why pay for Plausible Analytics")
+![A Plausible dashboard faded behind four points: no data selling, no banner fatigue, no consultants required and fast customer support](/uploads/plausible-paid-analytics-vs-free-ga.webp "Why pay for Plausible Analytics")
 
 1. Ordered list
 {:toc}

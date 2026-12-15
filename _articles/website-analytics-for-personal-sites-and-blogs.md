@@ -31,7 +31,7 @@ Media companies and digital publishers are one of the largest groups using Plaus
 
 {% include cta-buttons.html %}
 
-![Website analytics for publishers and content creators](/uploads/plausible-bloggers-creators.png "Website analytics for publishers and content creators")
+![A Plausible dashboard faded behind four points: Simple & intuitive dashboard, No cookie banners, Privacy-first tracking and Quick & easy install](/uploads/plausible-bloggers-creators.webp "Website analytics for publishers and content creators")
 
 1. Ordered list
 {:toc}
@@ -86,7 +86,7 @@ Among your hundreds or thousands of articles, some perform well immediately whil
 
 Open the **[Top Pages](https://plausible.io/docs/top-pages)** report in your Plausible dashboard. You can quickly see which pages attract the most readers and how those readers engage with each story.
 
-![Top pages report in Plausible](/uploads/top-pages-in-plausible.png "Top pages report in Plausible")
+![Top pages report in Plausible](/uploads/top-pages-in-plausible.webp "Top pages report in Plausible")
 
 The report includes metrics such as:
 
@@ -111,7 +111,7 @@ Search remains one of the most important ways readers discover content.
 
 In Plausible, open the **Channels** tab and filter by **Organic search**. You can see which articles attract search traffic and which continue to perform long after publication. The **Entry Pages** tab shows the pages actually pulling in organic visitors.
 
-![Organic search performance in Plausible](/uploads/organic-search-performance-in-plausible.png "Organic search performance in Plausible")
+![Organic search performance in Plausible](/uploads/organic-search-performance-in-plausible.webp "Organic search performance in Plausible")
 
 You can even [connect Search Console](https://plausible.io/docs/google-search-console-integration) to Plausible to see the search terms in Google bringing you traffic and a better analysis of SEO efforts.
 
@@ -148,7 +148,7 @@ Plausible lets you track meaningful [goals](https://plausible.io/docs/goal-conve
 
 You can use [codeless form submissions tracking](https://plausible.io/docs/form-submissions-tracking) for newsletter signups, or set up [pageview goals](https://plausible.io/docs/pageview-goals) to track a `/thank-you` or `/subscription-confirmed` page without writing any code.
 
-You can also chain multiple goals into a [funnel](https://plausible.io/docs/funnel-analysis) to measure drop-off across a defined sequence of steps, or use [user journeys](https://plausible.io/docs/user-journeys) to discover the paths readers actually take.
+You can also chain pages and events into a [funnel](https://plausible.io/docs/funnel-analysis) to measure drop-off across a defined sequence of steps, or use [user journeys](https://plausible.io/docs/user-journeys) to discover the paths readers actually take.
 
 ### Track monetization metrics and ad engagement
 
@@ -191,11 +191,14 @@ Plausible can be added to any website with a simple script, and it works smoothl
 
 Many publishers run their sites on WordPress, Ghost, Drupal, or custom CMS setups. You can find setup [guides](https://plausible.io/docs/integration-guides) for most popular platforms, and there is a dedicated [WordPress plugin](https://plausible.io/wordpress-analytics-plugin) that takes a few minutes to set up.
 
+If your publishing platform already includes traffic reports, first compare [what its built-in analytics covers and what an independent tool would add](/blog/cms-built-in-analytics). That helps you avoid installing a second tool to answer a question your existing dashboard already handles.
+
 ## Other teams use Plausible for
 
-* [SaaS products](/for-saas) — tracking trial signups, activation funnels and campaign attribution
-* [Ecommerce](/for-ecommerce) — revenue attribution and checkout funnels without cookies or consent banners
-* [Agencies and freelancers](/for-freelancers-agencies) — multi-site management, client reporting and GDPR compliance built in
+* [SaaS products](/for-saas): tracking trial signups, activation funnels and campaign attribution
+* [Ecommerce](/for-ecommerce): revenue attribution and checkout funnels without cookies or consent banners
+* [Agencies and freelancers](/for-freelancers-agencies): multi-site management, client reporting and GDPR compliance built in
+* [Public sector](/for-public-sector): EU-owned hosting, no consent banners and a clear procurement path for public institutions
 
 ## Try Plausible
 

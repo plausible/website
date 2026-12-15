@@ -32,7 +32,7 @@ Here’s what we do differently.
 
 {% include cta-buttons.html %}
 
-![Plausible: The most accurate web analytics tool](/uploads/plausible-most-accurate-web-analytics.png "Plausible: The most accurate web analytics tool")
+![A Plausible dashboard faded behind four points: no sampling or modeling, built-in bot and spam filtering, ad blocker resilience and fresh data](/uploads/plausible-most-accurate-web-analytics.webp "Plausible: The most accurate web analytics tool")
 
 1. Ordered list
 {:toc}
@@ -76,7 +76,7 @@ At Plausible, we detect and automatically exclude bots by:
 * Blocking traffic originating from data centers
 * Detecting and excluding unnatural traffic patterns
 
-Plausible also excludes ~32,000 data center IP ranges by default. GA4 does not.
+Plausible also excludes ~{{ site.data.site.datacenter_ip_ranges }} data center IP ranges by default. GA4 does not.
 
 Plausible's bot filtering also evolves with the web. Rather than depending solely on static bot lists, we continuously detect and exclude new forms of automated traffic as they appear.
 
@@ -88,7 +88,7 @@ So GA users need to manually find out which IP addresses are being used by the C
 
 And all this depends on noticing the problem in the first place, then wading through jargon and support guides to fix it. All you wanted was to see real site stats.
 
-Plausible excludes 32k IP ranges, bots, crawlers, referrer spam and other known non-human activity from the get-go. [In a test we ran](https://plausible.io/blog/server-log-analysis), we saw 18x more pageviews with server-side tracking than with Plausible, which shows the volume of spam traffic that Plausible excludes.
+Plausible excludes ~{{ site.data.site.datacenter_ip_ranges }} data center IP ranges, bots, crawlers, referrer spam and other known non-human activity from the get-go. [In a test we ran](https://plausible.io/blog/server-log-analysis), we saw 18x more pageviews with server-side tracking than with Plausible, which shows the volume of spam traffic that Plausible excludes.
 
 ### Tracking script being blocked by ad blockers and browsers
 

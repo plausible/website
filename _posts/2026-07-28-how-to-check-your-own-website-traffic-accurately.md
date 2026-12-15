@@ -11,12 +11,20 @@ image-alt: Plausible Analytics dashboard showing a year of website traffic, sour
 
 Checking your website traffic can sound like a matter of finding one number. In practice, it starts with a more useful question: are people finding the site, and what happens when they do?
 
-The most accurate way to answer that question is to install a web analytics tool on the site you own. This gives you first-party data based on visits that actually happened, rather than an outside tool's estimate.
+The most accurate way to answer that question is to install a [web analytics tool](/blog/web-analytics) on the site you own. This gives you first-party data based on visits that actually happened, rather than an outside tool's estimate.
 
 This guide helps you set up measurement, learn to read the dashboard, and gradually turn raw traffic into something you can act on. The examples use Plausible Analytics, but the same basic questions apply to any web analytics.
 
 1. Ordered list
 {:toc}
+
+{% include cta-box.html
+  headline="Check your own traffic with first-party data. Plausible installs with one script tag and uses no cookies"
+  link="/register"
+  link_text="Start free trial"
+  secondary_link="/plausible.io"
+  secondary_text="View live demo"
+%}
 
 ## 1. Install analytics on your website
 
@@ -110,6 +118,8 @@ Depending on your analytics tool, traffic may be grouped into channels such as:
 
 Start with channels for the broad picture, then drill into exact sources. If Organic Search grew, was it Google, Bing or another search engine? If Referral traffic spiked, which site linked to you? If AI traffic increased, did it come from ChatGPT, Perplexity or another service?
 
+Our guide to [AI traffic analytics](/track-ai-traffic) explains how to connect those referrals to landing pages, engagement and conversions.
+
 “Direct” does not always mean someone typed your address into the browser. It is the fallback when reliable referral or campaign information is missing. Bookmarks, untagged emails, private messages, apps, redirects and links that strip referral information can all appear as Direct.
 
 To judge traffic quality, click a source to filter the rest of the dashboard. Then check its landing pages, engagement and conversions. The source with the most visitors is not necessarily the most valuable source.
@@ -142,7 +152,7 @@ Sometimes the source and landing page are enough to explain a visit. But when yo
 
 ## 6. Check campaign traffic with UTM parameters
 
-That is the role of campaign tagging. Referral data alone is not enough for reliable campaign tracking. Links in email, apps, QR codes, documents and private messages may otherwise be recorded as Direct, and a platform name alone cannot distinguish one campaign from another.
+That is the role of campaign tagging. Referral data alone is not enough for reliable campaign tracking. Links in email, apps, [QR codes](/blog/qr-code-tracking), documents and private messages may otherwise be recorded as Direct, and a platform name alone cannot distinguish one campaign from another.
 
 UTM parameters are labels added to the destination URL. A tagged link can look like this:
 
