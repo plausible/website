@@ -32,7 +32,7 @@ This is not a comparison page. If you are still deciding, start with [Plausible 
 
 {% include cta-buttons.html %}
 
-![Plausible migration from Google Analytics](/uploads/plausible-migrate-from-ga.png "Plausible migration from Google Analytics")
+![Plausible migration from Google Analytics](/uploads/plausible-migrate-from-ga.webp "Plausible migration from Google Analytics")
 
 1. Ordered list
 {:toc}

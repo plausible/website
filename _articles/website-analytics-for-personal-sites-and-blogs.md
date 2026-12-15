@@ -31,7 +31,7 @@ Media companies and digital publishers are one of the largest groups using Plaus
 
 {% include cta-buttons.html %}
 
-![Website analytics for publishers and content creators](/uploads/plausible-bloggers-creators.png "Website analytics for publishers and content creators")
+![A Plausible dashboard faded behind four points: Simple & intuitive dashboard, No cookie banners, Privacy-first tracking and Quick & easy install](/uploads/plausible-bloggers-creators.webp "Website analytics for publishers and content creators")
 
 1. Ordered list
 {:toc}
@@ -86,7 +86,7 @@ Among your hundreds or thousands of articles, some perform well immediately whil
 
 Open the **[Top Pages](https://plausible.io/docs/top-pages)** report in your Plausible dashboard. You can quickly see which pages attract the most readers and how those readers engage with each story.
 
-![Top pages report in Plausible](/uploads/top-pages-in-plausible.png "Top pages report in Plausible")
+![Top pages report in Plausible](/uploads/top-pages-in-plausible.webp "Top pages report in Plausible")
 
 The report includes metrics such as:
 
@@ -111,7 +111,7 @@ Search remains one of the most important ways readers discover content.
 
 In Plausible, open the **Channels** tab and filter by **Organic search**. You can see which articles attract search traffic and which continue to perform long after publication. The **Entry Pages** tab shows the pages actually pulling in organic visitors.
 
-![Organic search performance in Plausible](/uploads/organic-search-performance-in-plausible.png "Organic search performance in Plausible")
+![Organic search performance in Plausible](/uploads/organic-search-performance-in-plausible.webp "Organic search performance in Plausible")
 
 You can even [connect Search Console](https://plausible.io/docs/google-search-console-integration) to Plausible to see the search terms in Google bringing you traffic and a better analysis of SEO efforts.
 

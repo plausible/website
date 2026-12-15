@@ -115,6 +115,8 @@ We do not sell your data and only share it with trusted service providers where 
 
 Your data is not used for advertising, profiling or monetization.
 
+There's no retention limit on your site stats. They're kept for as long as your subscription is active. If your trial expires or your subscription lapses, they're deleted as our [Terms of Service](https://plausible.io/terms#cancellation-and-termination) describe.
+
 You can delete your account and your site data at any time. All data will be permanently deleted without undue delay and you can't recover it. Copies in our encrypted backups are removed automatically within 30 days.
 
 ---
@@ -140,4 +142,4 @@ You can [sign up for a free trial](https://plausible.io/register) and explore pr
 ---
 
 **Last updated: December 2026**  
-Added how long backup copies are kept after deletion. No material changes to data handling.
+Added how long site stats are kept and how long backup copies are kept after deletion. No material changes to data handling.
