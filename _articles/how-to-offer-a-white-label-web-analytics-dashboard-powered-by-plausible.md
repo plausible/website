@@ -88,9 +88,10 @@ You can combine both approaches. Embed the complete dashboard in one section of 
 
 The embedded dashboard, Stats API and Consolidated View are available on Business plans and during the 30-day free trial, so you can test all three without a credit card.
 
-If your product needs to provision sites automatically for each customer, you need the Sites API and an Enterprise plan. Enterprise is also required for a managed proxy or more than 10 sites.
+How you set up your customers' sites decides the plan:
 
-Enterprise pricing is based on your customers' combined monthly pageviews and custom events, the number of sites, members of your own team who need access to the Plausible account, API limits and any other requirements. Within your site allowance, adding another site does not create a separate subscription or charge.
+- **Your product creates a site for each new customer.** That needs the [Sites API](/docs/sites-api), which is part of our Enterprise plan, as is a managed proxy. Enterprise pricing is based on your customers' combined monthly pageviews and custom events, the number of sites, the members of your own team who need access to the Plausible account and your API limits. Within your site allowance, adding another site doesn't create a separate subscription or charge.
+- **You add each customer's site yourself in the dashboard.** Business includes up to 10 sites, and you can add extra sites in blocks: up to 500 sites for $50 a month. [How extra sites work](/docs/subscription-plans#need-more-than-10-sites)
 
 ## Ready to integrate?
 
@@ -111,7 +112,7 @@ We'll reply with the likely setup and pricing.
 White-label analytics is an analytics product you integrate into your own product under your own brand. Your customers see the dashboard inside your product while Plausible runs the underlying analytics infrastructure.
 
 **Which plan includes white-label features?**
-The embedded dashboard, Stats API and Consolidated View are available on Business plans and during the 30-day free trial. The Sites API, managed proxy and setups with more than 10 sites require an [Enterprise plan](https://plausible.io/enterprise-web-analytics).
+The embedded dashboard, Stats API and Consolidated View are available on Business plans and during the 30-day free trial. The Sites API and managed proxy require an [Enterprise plan](https://plausible.io/enterprise-web-analytics).
 
 **Can I match the dashboard to my product?**
 Yes. The embedded dashboard supports light, dark or system themes, a custom background color and manual width control. For complete design control, use the Stats API to build your own interface.
@@ -137,7 +138,7 @@ Each shared link is scoped to one site, so the embedded view contains only that 
       "name": "Which plan includes white-label features?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The embedded dashboard, Stats API and Consolidated View are available on Business plans and during the 30-day free trial. The Sites API, managed proxy and setups with more than 10 sites require an Enterprise plan."
+        "text": "The embedded dashboard, Stats API and Consolidated View are available on Business plans and during the 30-day free trial. The Sites API and managed proxy require an Enterprise plan."
       }
     },
     {

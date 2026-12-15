@@ -62,7 +62,7 @@ Plausible can handle any volume of pageviews and events. The largest site in our
 
 You can have any number of sites and [teams](https://plausible.io/docs/users-roles#working-with-your-team) on your Plausible account. Your data stays accurate and easy to understand, whether you are analyzing one site or hundreds.
 
-If your monthly usage exceeds 10 million pageviews and custom events combined, or you need more than 10 sites, more than 10 team members or higher API limits, a custom Enterprise plan is required.
+If your monthly usage exceeds 10 million pageviews and custom events combined, or you need higher API limits, a custom Enterprise plan is required.
 
 Setup is straightforward. Plausible runs from a single lightweight script tag added to your site. No heavy SDK, no complex configuration required.
 
