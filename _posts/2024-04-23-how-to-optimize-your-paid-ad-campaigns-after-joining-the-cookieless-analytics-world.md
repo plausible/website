@@ -1,7 +1,6 @@
 ---
 layout: post
-title: Optimizing paid ad campaigns with cookieless tracking in a
-  post-third-party cookie world
+title: Paid ads with cookieless analytics
 description: Let’s explore what we can do as digital advertisers to stay
   relevant, while respecting user-privacy and staying compliant with
   privacy-preserving regulatory bodies.
