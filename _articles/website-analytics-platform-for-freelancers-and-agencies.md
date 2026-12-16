@@ -98,7 +98,9 @@ If clients manage their own sites, send them our [setup instructions](/docs/regi
 
 Our standard plans include one site on Starter, up to 3 on Growth and up to 10 on Business. See the [pricing](/#pricing) for the full list.
 
-Past 10 sites, add extra sites to your Business plan in blocks: up to 500 sites for $50 a month, up to 1,000 for $100 or up to 2,000 for $200 (yearly: 10 times the monthly price). Your plan still follows the pageviews and custom events across your whole portfolio, and you add client sites as you go, right up to the block's limit, with no plan change each time. Some customers run thousands of sites on one account. If you'd like to create sites automatically, the [Sites API](/docs/sites-api) is part of our Enterprise plan.
+Past 10 sites, add extra sites to your Business plan in blocks: up to 500 sites for $50 a month, up to 1,000 for $100 or up to 2,000 for $200 (yearly: 10 times the monthly price). That's 10 cents a month per site once a block is full. Your plan still follows the pageviews and custom events across your whole portfolio, and you add client sites as you go, right up to the block's limit, with no plan change each time. Some customers run thousands of sites on one account. If you'd like to create sites automatically, the [Sites API](/docs/sites-api) is part of our Enterprise plan.
+
+Growing team? Business includes 10 team members, and each extra person is $15 a month. Clients who only need to see their stats don't count: give them a [shared link](/docs/shared-links) instead. Building client reports through the API or [Data Studio](/docs/looker-studio) across many sites? Business includes 600 API requests an hour, and you can [add more](/docs/subscription-plans#need-more-api-requests) in steps of 1,000.
 
 Email us at [hello@plausible.io](mailto:hello@plausible.io) with your number of sites and combined monthly usage, and we'll set up the plan for you to choose in your account. See [how to get more sites](/docs/subscription-plans#need-more-than-10-sites).
 
@@ -106,7 +108,7 @@ Email us at [hello@plausible.io](mailto:hello@plausible.io) with your number of 
 
 We get asked this a lot. There's no separate program to sign up for, because the ways agencies work with us are already built into the product:
 
-* **Include analytics in your retainer.** Put client sites on your own plan and present the dashboards under your brand with our [white-label options](/white-label-web-analytics). If you want to resell access to Plausible itself, [contact us](/contact) first so we can confirm the arrangement.
+* **Include analytics in your retainer.** Put client sites on your own plan, present the dashboards under your brand with our [white-label options](/white-label-web-analytics) and charge clients however you like. Reselling your Plausible subscription as part of your service is fine.
 * **Set clients up on their own subscription.** They pay us directly and you stay on as a team member.
 * **Recommend us.** Send clients the [instructions](/docs/register-account) and they're up and running in minutes.
 

@@ -6,7 +6,7 @@ permalink: /compliance
 cta_headline: "Ready? Your legal team will approve"
 ---
 
-Plausible is typically straightforward to approve in vendor reviews. Not because of optimized paperwork, but because the product does not collect personal data, does not use cookies and does not send visitor data outside the EU. A simpler product means a simpler review. Organizations like Hugging Face, Harvard and the Scottish and Welsh governments have completed this review and run Plausible at scale.
+Plausible is typically straightforward to approve in vendor reviews. Not because of optimized paperwork, but because the product does not collect personal data, does not use cookies and does not send visitor data outside the EU. A simpler product means a simpler review. Organizations like Hugging Face, Harvard and the UK, Scottish and Welsh governments have completed this review and run Plausible at scale.
 
 For purchasing steps, payment-recipient details and supplier documentation, see [Purchasing and vendor information](https://plausible.io/procurement).
 
@@ -65,6 +65,8 @@ Available on Enterprise plans:
 ## Security questionnaires
 
 The documents above answer most questions in standard vendor security reviews.
+
+We don't hold SOC 2 or ISO 27001 certification yet. Our SOC 2 Type II audit is in progress. Until then, our completed CAIQ Lite, the Cloud Security Alliance's standard security questionnaire, covers our security practices in one place.
 
 Our DPA is part of our terms and applies automatically, so no signature is needed. If your organization still requires a signed copy, or needs our CAIQ Lite security questionnaire or VPAT 2.5 Accessibility Conformance Report, email us at [hello@plausible.io](mailto:hello@plausible.io) and we'll send them over.
 
