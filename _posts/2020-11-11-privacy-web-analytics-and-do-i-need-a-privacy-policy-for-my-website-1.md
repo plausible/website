@@ -5,7 +5,7 @@ description: If you collect personal data or use cookies, a privacy policy is
   legally required. Here's what to include and how to write one.
 slug: /privacy-policy-page
 date: 2020-11-11T10:32:28.848Z
-last_modified_at: 2026-04-15
+last_modified_at: 2026-12-16
 author: marko-saric
 image: /uploads/plausible-october-traffic.png
 image-alt: Do I need a privacy policy for my website?
@@ -93,6 +93,10 @@ The Steve Jobs Archives website [handles it](https://stevejobsarchive.com/privac
 And an example from the privacy policy of [The Scottish Government](https://www.mygov.scot/privacy):
 
 > Additionally, we use Plausible Analytics on this site to collect some anonymous usage data for statistical purposes. This is to track overall trends in our website traffic, not to track individual visitors.
+
+The UK government's Ministry of Housing, Communities and Local Government in the [privacy notice](https://www.gov.uk/government/publications/register-your-rental-property-landlord-privacy-notice/register-your-rental-property-landlord-privacy-notice) for its Register your rental property service:
+
+> We use Plausible Analytics to collect aggregated information about how the Register your rental property service is used. Plausible Analytics does not use cookies, create individual user profiles, track you across other websites or use session recordings or heatmaps.
 
 The Rails Foundation in their [privacy policy](https://rubyonrails.org/foundation/privacy):
 

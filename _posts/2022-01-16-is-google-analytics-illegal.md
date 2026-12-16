@@ -7,7 +7,7 @@ description: "Several European Data Protection Authorities ruled Google Analytic
   it means for your website."
 slug: google-analytics-illegal
 date: 2023-07-06T05:06:21.605Z
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-16
 author: marko-saric
 image: /uploads/is-google-analytics-illegal.png
 image-alt: Is Google Analytics illegal?
@@ -97,7 +97,7 @@ Wondering what to do about it? Our [legal assessment on GDPR-compliant web analy
 
 If you are looking for a genuine EU alternative to Google Analytics, do give Plausible a chance. We're an independent and bootstrapped project incorporated in Estonia. Our team is based in Estonia, Germany and Belgium. All visitor data we collect is hosted in Germany on servers owned by a German company (Hetzner). We use a Slovenian-owned provider for our global CDN (Bunny).
 
-Thousands of organizations have switched to Plausible, including brands like Oatly, Basecamp and Ghost, institutions like Harvard University and MongoDB, and government organizations like the Scottish and Welsh governments. It is a [genuine Google Analytics alternative](https://plausible.io/vs-google-analytics) built for scale, serving sites with hundreds of millions of monthly visitors.
+Thousands of organizations have switched to Plausible, including brands like Oatly, Basecamp and Ghost, institutions like Harvard University and MongoDB, and government organizations like the UK, Scottish and Welsh governments. It is a [genuine Google Analytics alternative](https://plausible.io/vs-google-analytics) built for scale, serving sites with hundreds of millions of monthly visitors.
 
 Plausible is an independent, bootstrapped project with {{ site.data.site.subscriber_count }} paying subscribers and {{ site.data.site.events_stored }} events stored.
 

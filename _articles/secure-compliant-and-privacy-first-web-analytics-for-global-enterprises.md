@@ -11,7 +11,7 @@ Large organizations need reliable analytics without creating more compliance wor
 
 Plausible takes a simpler, privacy-first approach. We don’t use cookies or collect personal data about website visitors, so our analytics don’t need a consent banner. All visitor data is processed and stored on European-owned infrastructure and never leaves the EEA.
 
-Organizations like Stripe, Mozilla, Hugging Face, MongoDB, Basecamp, Sentry, the Python Software Foundation, the Steve Jobs Archive, Harvard University and the Scottish and Welsh governments use Plausible.
+Organizations like Stripe, Mozilla, Hugging Face, MongoDB, Basecamp, Sentry, the Python Software Foundation, the Steve Jobs Archive, Harvard University and the UK, Scottish and Welsh governments use Plausible.
 
 <figure class="my-6 pl-5 border-l-4 border-indigo-200">
   <p class="italic text-gray-700 leading-relaxed">
@@ -172,7 +172,7 @@ For most organizations, the cloud product is the better fit. It includes automat
 
 Enterprise plans are priced using your monthly usage and any higher limits you need. Monthly usage is the total pageviews plus custom events across all your sites.
 
-You can also combine higher usage limits, more sites, more team members, higher API limits and Enterprise features in whatever combination fits your needs. For a full breakdown of which features are Enterprise-only and what cannot be added to lower plans, see the [subscription plans documentation](https://plausible.io/docs/subscription-plans#enterprise-only-features).
+You can also combine higher usage limits, more sites, more team members, higher API limits and Enterprise features in whatever combination fits your needs. For which features can be added on their own and what comes with the full Enterprise plan, see the [subscription plans documentation](https://plausible.io/docs/subscription-plans#enterprise-features).
 
 We'll work with you to put together a plan that matches your usage and workflows. If your legal or procurement team has questions about our security practices, data processing or compliance documentation, we're happy to help.
 
