@@ -58,7 +58,7 @@ And there’s an “**advanced**” mode where tags load with default denial, se
 
 So GA4 cannot link one page to another. A single user moving around your site may appear as ten separate events.
 
-The thing to note is that in advanced mode, saying no to cookies does not stop Google tags from firing. Some information still gets sent. Basic mode keeps the tags blocked when consent is denied. Google explains the difference [here](https://developers.google.com/tag-platform/security/concepts/consent-mode).
+The thing to note is that even if consent is not given, Google tags still fire but dynamically adapt and anonymize the customer data. So some information is still collected.
 
 To explain: say a visitor rejects the tracking cookies through your consent banner. You'd think now no tracking would happen but actually, the google tag still fires, except that the tag dynamically adapts and anonymizes the customer data this time. 
 
@@ -88,14 +88,14 @@ It is not a plug and play feature. It requires Tag Manager configuration, banner
 
 If you want modeling to appear in your GA4 interface, you must switch your reporting identity to “Blended” from your settings.
 
-This is where observed activity and estimates come together in your reports. Not every event count becomes a prediction, but metrics like user and session counts can include modeled data.
+This mixes real, observed events AND modeled, predicted events. GA4 does not tell you which is which in the final reports.
 
 And you can’t just turn behavioral modeling on for any site. Google requires advanced mode and enough traffic to work with:
 
 * at least one thousand daily events where analytics storage is denied for at least seven days
 * at least one thousand daily users sending events with analytics storage granted on at least seven of the previous twenty eight days
 
-Even meeting these numbers doesn’t guarantee that modeling will kick in. Small sites may simply not have enough data for Google to train the model.
+Small sites often cannot meet these requirements. So for many websites, modeling never happens.
 
 #### The reality: you still lose data
 
@@ -105,7 +105,7 @@ Consent Mode is not a magic fix. Google is very clear that:
 * Modeling does not fill everything
 * Reports will still be incomplete
 
-And if you export the raw data to BigQuery, the behavioral estimates don’t come with it. You can still get cookieless events from advanced mode, but without persistent analytics identifiers, you can’t follow someone’s activity in the same way.
+Even the raw data you can export to BigQuery is mostly empty for non consenting visitors. You get event timestamps, but no identifiers, no session linking, no user counts, nothing that helps you understand journeys.
 
 It is only useful for basic things like:
 
