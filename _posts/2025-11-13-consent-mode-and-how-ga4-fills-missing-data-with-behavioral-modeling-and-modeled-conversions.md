@@ -72,7 +72,7 @@ Without modeling, your GA4 report would simply show 5 conversions and nothing fr
 
 With Consent Mode modeling enabled, GA4 looks at how the consenting users behaved and uses that pattern to estimate what the non consenting users might have done. Based on the model, GA4 may decide that around 3 additional conversions likely happened among the 40 users who rejected tracking.
 
-Your report now shows a total of 8 conversions instead of 5. The numbers here are just an example, of course. Google calls these [modeled key events](https://support.google.com/analytics/answer/10710245), which are combined with observed ones. This is separate from behavioral modeling, which estimates things like users and sessions. The final numbers look complete, but some of them were predicted rather than observed.
+Your report now shows a total of 8 conversions instead of 5. GA4 mixes the 3 modeled conversions with the 5 real ones, and you cannot see which is which. The final numbers look complete, but some of them were predicted rather than observed.
 
 ### Setting up Consent Mode
 
