@@ -6,6 +6,7 @@ description: Google Consent Mode, why GA4 depends on modeled data, and how
   Plausible offers a simple, privacy friendly alternative with real insights.
 slug: consent-mode-ga4-modeled-data
 date: 2025-11-14T09:15:10.562Z
+last_modified_at: 2026-12-18
 author: hricha-shandily
 image: /uploads/blended-data-consent-mode-setting-in-ga4.png
 image-alt: blended-data-consent-mode-setting-in-ga4
