@@ -117,9 +117,9 @@ And you need SQL skills to work with it.
 
 ## Why Consent Mode creates a legal gray area
 
-With advanced mode, the visitor says no to analytics cookies, but limited pings still go to Google. Those pings and the behaviour of people who said yes help Google estimate what’s missing. Basic mode doesn’t send those pings.
+Consent Mode does not observe non-consenting users directly, but indirectly without clearly communicating it to the end-user. Instead it uses limited pings and the behaviour of consenting users to predict how rejected sessions might have played out.
 
-So Google has data to learn from, but it’s still estimating what it couldn’t observe in full. Legal experts highlight that predicting behaviour after a user rejects tracking can be problematic. It does not go with the spirit of privacy-friendliness. This is why Consent Mode is seen as a gray area instead of a clear privacy solution.
+This reconstruction is triggered by a mathematical model, not by real data. Legal experts highlight that predicting behaviour after a user rejects tracking can be problematic. It does not go with the spirit of privacy-friendliness. This is why Consent Mode is seen as a gray area instead of a clear privacy solution.
 
 Some might argue that such data doesn’t go with personally identifiable information like complete IP Addresses (semi-anonymized IP Addresses still register), so it should be okay.
 
@@ -132,7 +132,7 @@ A complete nightmare for a company if found indulging in such practices, usually
 To put it plainly:
 
 * Your reports may look complete, but parts of them are *guesses*
-* You need to check which reports include estimates
+* You cannot tell what is real from fake
 * Understanding your own data gets harder
 * Debugging becomes a challenge
 * BigQuery exports can be confusing 
@@ -153,7 +153,7 @@ You **need**, or rather might want to explore, Google Consent Mode if:
 * You want GA4 to fill the gaps with modeled data
 * You rely on Google Ads and need modeled conversions
 
-If your banner blocks GA4 when someone says no, GA4 gets no data from that visit. Consent Mode tells the tags what the visitor chose. Whether they still send those limited pings depends on whether you picked basic or advanced mode.
+Without Consent Mode, GA4 will simply stop collecting data whenever a visitor declines tracking. You will lose a lot of information, and nothing will be reconstructed.
 
 You **do not need** Consent Mode if: 
 
@@ -164,13 +164,12 @@ You **do not need** Consent Mode if:
 * You are operating on a smaller scale
 * You want to avoid dealing with consent banners, GTM settings, and the legal gray area
 
-You still need to make sure your tags respect the visitor’s choice. But using GA4 doesn’t mean you have to use behavioral modeling. That part is optional, and your site needs to qualify for it anyway.
-
+In other words, Consent Mode is required only if you want GA4 to keep "fully" functioning in a privacy regulated world. If you want to keep using GA4 and want your numbers to look somewhat complete, Consent Mode is basically unavoidable.
 ## GA4 is reconstructing data, not recovering it
 
 This distinction matters. Recovery means the data existed and we got it back. Reconstruction means the data did not exist and we estimated it.
 
-GA4 learns from the activity it can observe and estimates what’s missing. It doesn’t get back the exact steps each non-consenting visitor took.
+GA4’s modeled metrics are reconstruction. They are not real events. They are predictions. Once modeling is active, GA4 mixes real observed data and predicted modeled data.
 
 You can check the data-quality icon to see when a report includes behavioral estimates, or switch away from Blended to hide them. Google explains how [here](https://support.google.com/analytics/answer/11161109). So there are ways to see when modeling is involved. What you still don’t get is a recovered record of what each non-consenting visitor actually did.
 
@@ -196,7 +195,16 @@ The numbers you see in your dashboard are based entirely on real events and [tru
 
 ### What GA4 still cannot rebuild even with modeling
 
-Google can estimate things like user counts, sessions and attribution. It can also use modeling in path and funnel explorations. But none of that brings back the exact journey of each visitor who said no.
+Google’s modeling system only fills in the broad strokes. Even with all modeling features enabled, GA4 cannot reconstruct:
+
+- individual user journeys
+- full session behaviour
+- what pages a single non consenting user visited
+- actual time spent on a visit
+- accurate source attribution
+- whether a specific visitor is new or returning
+
+This is why GA4 reports can still feel misleading or incomplete. You avoid this problem entirely with Plausible.
 
 With Plausible, you don’t need cookies or persistent identifiers to measure website activity in the first place. So there’s no consent-related gap for a model to try to fill.
 
