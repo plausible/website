@@ -12,7 +12,7 @@ image-alt: blended-data-consent-mode-setting-in-ga4
 ---
 For a long time, website owners could collect as much data as they wanted without asking anyone. Nobody had to give consent, nobody questioned tracking, and tools like Google Analytics worked perfectly.
 
-That time is gone. People say no to tracking, browsers block cookies, and privacy laws demand real consent. When a visitor says no to analytics cookies, GA4 loses the identifiers it relies on to connect one page visit to the next. To help patch this loss, Google created something called the Consent Mode.
+That time is gone. People say no to tracking, browsers block cookies, and privacy laws demand real consent. When a visitor rejects tracking, GA4 loses almost all data. To help patch this loss, Google created something called the Consent Mode.
 
 Let’s break down what it is, why Google introduced it, what happens behind the scenes, and how Plausible takes a very different approach where you don't have to lose data in the first place.
 
