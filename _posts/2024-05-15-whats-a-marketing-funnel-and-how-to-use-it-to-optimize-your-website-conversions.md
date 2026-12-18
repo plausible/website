@@ -7,7 +7,7 @@ description: Learn how to build, track, and optimize marketing funnels. Covers
   where visitors drop off.
 slug: funnels-conversion-optimization
 date: 2024-05-15T19:00:03.647Z
-last_modified_at: 2026-05-21T00:00:00.000Z
+last_modified_at: 2026-12-18
 author: hricha-shandily
 image: /uploads/marketing-funnel-example.png
 image-alt: Marketing funnel optimization example
@@ -110,9 +110,9 @@ The largest part of your funnel exists on your website, since that’s where max
 
 Web analytics tools can track all types of events on a website like pageviews, purchases, signups, button clicks, form submissions, etc. Some events are tracked by default, while others can be added with custom code snippets.
 
-You can mark such events as goals, and simply weave those goals into specific funnels. This is a great way to visualize different funnel-flows, filtered by time periods, understanding drop-off rates at every stage, omitted stages if any, and seeing the conversion rate of every goal that has a funnel of its own.
+In Plausible, you can simply weave recorded pages and events into a funnel. You don’t need to turn each one into a goal first, unless you want to group pages or use things like scroll depth, specific property values or revenue. We explain the setup [here](/docs/funnel-analysis). This is a great way to visualize different funnel-flows, filtered by time periods, understanding drop-off rates at every stage, omitted stages if any, and seeing the conversion rate of every goal that has a funnel of its own.
 
-This gives enough data to conduct qualitative analysis, understand buyer personas better, conduct A/B tests and other marketing experiments to optimize the funnel in question.
+This gives you a place to start: where are people dropping off? It won’t tell you why on its own. That’s where things like visitor feedback and qualitative research come in, helping you decide what to test and improve.
 
 You can do funnel analytics in seconds with a privacy-first tool like Plausible. The biggest advantage is that the data you can get with a privacy-centric tool like Plausible is more truthful because we [don’t use ML to model presumed analytics](https://plausible.io/blog/consent-mode-ga4-modeled-data) to fill in data gaps that stem from cookie consent banner declines.
 

@@ -6,6 +6,7 @@ description: Is SEO dead, the role of AI and privacy, how to stay relevant, and
   everything in between.
 slug: seo-dead
 date: 2025-02-07T05:23:37.073Z
+last_modified_at: 2026-12-18
 author: hricha-shandily
 image: /uploads/organic-search-sources.png
 image-alt: organic search sources
@@ -108,7 +109,7 @@ Your consumers care more and more about privacy. Becoming more customer oriented
 
 * Companies like Apple have used privacy as a competitive advantage by educating and protecting its users from being tracked by introducing features like Private Relay, app tracking protection, etc.
 * Companies like Meta, Amazon, Google, WhatsApp, Tiktok, etc. have faced GDPR fines in millions of dollars within the last few recent years. In fact, Meta faced a fine of €1.2 billion in May 2023. All this for mishandling personal data.
-* Third-party cookie tracking is coming to a demise, which we covered [here](https://plausible.io/blog/chrome-third-party-cookies).
+* Google had planned to phase out third-party cookies in Chrome, but backed away from it. We covered what happened [here](https://plausible.io/blog/chrome-third-party-cookies).
 * Increasing use of VPNs, ad blockers, and private browsing tools. Another study we did [here](https://plausible.io/blog/google-analytics-adblockers-missing-data) that revealed 58% of tech-savvy audiences use such methods.
 * There is a shift towards self-hosted and decentralized services as users move away from centralized Big Tech platforms.
 * Younger generations are increasingly aware of data rights and privacy risks.
