@@ -5,6 +5,7 @@ description: Here's a look at 404 page not found errors and how you can identify
   and fix those broken links using your website analytics.
 slug: track-404-errors
 date: 2020-12-04T10:06:52.410Z
+last_modified_at: 2026-12-18
 author: marko-saric
 image: /uploads/track-404-error-pages.png
 image-alt: Track and fix 404 error pages on your site
@@ -58,9 +59,9 @@ Another point to consider are the links on other sites pointing to a 404 page on
 
 ## How to find 404 error pages in Google Analytics
 
-In your [Google Analytics](https://plausible.io/vs-google-analytics) dashboard, go into "Behavior" in the left-hand navigation, then choose "Site Content" and click on the "All Pages" report.
+In your [Google Analytics](https://plausible.io/vs-google-analytics) dashboard, go into "Reports", choose "Engagement" and click on "Pages and screens". Select "Page title and screen class" and search for the title of your 404 page, such as "404" or "Page not found". Add "Page path and screen class" as a secondary dimension to see which URLs visitors tried to open.
 
-Select "Page Title" as the primary dimension and search for 404. This will give you the list of 404 page errors.
+Your 404 page needs to send a pageview and have a title you can recognize for this to work. Google Analytics won’t detect the 404 status code itself. If you can’t find the report, Google explains where to look [here](https://support.google.com/analytics/answer/12926732).
 
 Not using Google Analytics? There are more ways you can identify 404 errors.
 
@@ -70,7 +71,7 @@ You can track 404 page errors using many other tools. Here are some examples:
 
 ### Google Search Console
 
-You can also find 404 page errors in your [Google Search Console](https://plausible.io/docs/google-search-console-integration). Go into the "Index" section on the left-hand side menu and click on "Coverage". Then click on "Excluded" and choose "Not found (404)" or "Soft 404" in the list to get the full list of 404 page errors Google has discovered.
+You can also find 404 page errors in your [Google Search Console](https://plausible.io/docs/google-search-console-integration). Go into "Indexing" in the left-hand menu and click on "Pages". Under "Why pages aren’t indexed", choose "Not found (404)" or "Soft 404". This shows errors Google has discovered, so it won’t necessarily include every broken URL on your site. Google explains the report [here](https://support.google.com/webmasters/answer/7440203).
 
 ### Server logs
 
@@ -110,24 +111,17 @@ The process below works on all the different content management systems you may 
 
 ### Add the script snippet to your site
 
-Add the Plausible script snippet to your site and make sure your tracking setup includes the second script as shown below:
-
-```html
-<script defer data-domain="<yourdomain.com>" src="https://plausible.io/js/script.js"></script>
-<script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
-```
-
-You need to place your Plausible Analytics tracking script code into the Header (`<head>`) section of your site. Place the tracking script within the `<head> … </head>` tags.
+First, get your tracking snippet from your site settings. Go into "General", scroll down to "Tracking" and click "Review" next to "Site installation". Copy the snippet and place it in the `<head>` section of your site. Here’s the [full installation guide](/docs/plausible-script) if you need a hand.
 
 ### Paste this piece of code to your 404 page template
 
 Add this code to your 404 page. For instance, if you're using WordPress, your 404 page template will be called 404.php. It will be located within your theme files.
 
 ```html
-<script>document.addEventListener('DOMContentLoaded', function () { plausible('404', { props: { path: document.location.pathname } }); });</script>
+<script>document.addEventListener('DOMContentLoaded', function () { plausible('404'); });</script>
 ```
 
-You need to place this code on your 404 page below the header section. Put it somewhere after the closing `</head>` tag.
+You can place this code in the `<head>` or `<body>` of your 404 page template. You can also follow along with our [404 tracking guide](/docs/error-pages-tracking-404).
 
 If you're on WordPress, you can easily enable 404 error page tracking using [our WordPress plugin](https://plausible.io/wordpress-analytics-plugin).
 
@@ -175,7 +169,7 @@ You may reach out to the author in question and ask them to fix the link. This m
 
 The easiest solution is to simply do a [301 permanent redirect](https://en.wikipedia.org/wiki/HTTP_301) so any traffic to the broken page gets redirected to an existing and relevant replacement page on your site.
 
-Different site builders and content management systems have different methods for creating 301 redirects. If you're using WordPress, you would need to locate the `.htaccess` file and add a line for each individual redirect:
+Different site builders and content management systems have different methods for creating 301 redirects. If your WordPress site runs on Apache and lets you edit `.htaccess`, you can add a line for each individual redirect as shown below. If it doesn’t, check your hosting provider’s instructions for setting up redirects:
 
 `Redirect 301 /old-path/ https://yourdomain.com/new-path/`
 

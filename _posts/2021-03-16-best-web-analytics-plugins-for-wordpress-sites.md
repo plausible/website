@@ -5,6 +5,7 @@ description: As a WordPress user, you have access to countless ways to check
   your blog stats. Here's what you need to know about WordPress analytics.
 slug: /best-wordpress-analytics-plugins
 date: 2021-03-17T10:02:59.434Z
+last_modified_at: 2026-12-18
 author: marko-saric
 image: /uploads/wordpress-web-analytics-plugins.png
 image-alt: WordPress web analytics plugins
@@ -32,7 +33,7 @@ Let's take a look at some of the main options.
 
 Official WordPress plugin made by Google. 
 
-Integrates your site with Google Analytics, Google Tag Manager, Google Optimize, Google Search Console, Google AdSense and other services. 
+Integrates your site with Google Analytics, Google Tag Manager, Google Search Console, Google AdSense and other services.
 
 This plugin is used on more than one million sites. It is free to use. 
 
@@ -111,7 +112,7 @@ What insights can you get from Matomo? It is very similar to Google Analytics. Y
 
 ### Plausible Analytics - Best for simple but powerful privacy-first analytics
 
-Plausible Analytics is a new player on the WordPress analytics market. We've built an analytics tool that is simple to use, easy to understand, lightweight and privacy-first. No cookies are used and there is no cross-site or cross-device tracking. 
+We've built Plausible Analytics to replace Google Analytics with something simple to use, easy to understand, lightweight and privacy-first. No cookies are used and there is no cross-site or cross-device tracking.
 
 Here's how the dashboard looks like and you can [explore the live demo](https://plausible.io/plausible.io):
 
