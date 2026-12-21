@@ -9,7 +9,7 @@ date: 2020-04-08T12:20:53.993Z
 author: marko-saric
 image: /uploads/remove-google-analytics.png
 image-alt: Why you should stop using Google Analytics on your website
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-21
 ---
 We are working on a leaner and more transparent alternative to Google Analytics. It's called Plausible Analytics and it comes without all the privacy baggage. Here's a look at some of the issues with Google Analytics.
 
@@ -142,7 +142,9 @@ But it is an [open-source analytics tool](https://plausible.io/open-source-websi
 
 * ### Search Console for data on search engine visibility
 
-For those who just use Google Analytics to understand their search engine visibility and traffic they get from Google search, there’s the [Google Search Console](https://search.google.com/search-console). It is the most accurate way of doing that. It's completely independent of Google Analytics and you don’t need to add any tracking scripts to your site to use it.
+For understanding how your site appears in Google search, there’s [Google Search Console](https://search.google.com/search-console). It's completely independent of Google Analytics and you don’t need to add any tracking scripts to your site to use it.
+
+**P.S.** Search clicks aren't always visits. [Morningscore compared Search Console with Plausible](https://morningscore.io/google-search-console-has-been-counting-bot-clicks-since-october-31-2026/) and found 2,106 clicks but just 95 visits from Google across 28 pages. They suspected bots. It's worth checking those clicks against visits recorded on your site.
 
 * ### Privacy-friendly and simple to understand alternatives
 

@@ -8,6 +8,7 @@ date: 2025-10-27T13:33:24.328Z
 author: hricha-shandily
 image: /uploads/dashboard_plausible.png
 image-alt: Plausible dashboard stats
+last_modified_at: 2026-12-21
 ---
 If you’re comparing the data that you see in your Plausible dashboard with another tool you use like Google Analytics 4, Google Search Console, an email provider, Facebook ads, etc., seeing some differences is almost guaranteed.
 
@@ -157,7 +158,11 @@ What Plausible reports:
 * Visits and page views captured when your site loads the script and registers an event.\
   So, for example, a user could click your search result (counted in GSC), but if they navigate away before your page loads, or your script fails, or they block scripts, Plausible won’t count the visit. That explains many mismatches.
 
-For instance,If you see 1,000 clicks in GSC and 850 visits in Plausible in the same period, that doesn’t indicate a “loss” necessarily – it just means ~150 clicks didn’t lead to a page view recorded by Plausible (for any of the reasons above). That’s expected. Use GSC for how you appear in search; use Plausible for what happens on your site. The difference tells you something meaningful (for example: maybe your page loads slowly, causing drop-off before analytics loads).
+Small differences can come from these counting methods. But a sudden gap on a group of pages deserves a closer look. In [a December 2026 investigation](https://morningscore.io/google-search-console-has-been-counting-bot-clicks-since-october-31-2026/), Morningscore compared Search Console with Plausible for the same dates. Across 14 pages, 2,350 search clicks corresponded to 2,318 visits from Google. Across another 28 pages, Search Console reported 2,106 clicks while Plausible recorded just 95 visits.
+
+Morningscore concluded that bots were inflating Search Console clicks, based on the sudden bursts, unusual click-through rates and concentration on particular pages. They had not yet verified that conclusion against server logs. The comparison shows why it helps to check search clicks against visits recorded on your site rather than treating every click as a visitor.
+
+To investigate your own gap, compare Search Console clicks by page with Plausible's Entry Pages report filtered to Google for the same dates. Check that tracking works on the affected pages, then look for a sudden change concentrated on particular pages, countries or devices.
 
 ## Category 3: Why ad platform clicks don’t match what you see in Plausible
 
