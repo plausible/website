@@ -8,6 +8,7 @@ date: 2020-04-27T13:30:20.745Z
 author: marko-saric
 image: /uploads/google-analytics-alternatives.png
 image-alt: Best Google Analytics alternatives
+last_modified_at: 2026-12-21
 ---
 Google Analytics is the largest web analytics platform. 84% of sites that use a known web analytics provider, use Google Analytics to track their visitors and get website statistics.
 
@@ -124,7 +125,7 @@ Facebook Analytics helps you get a deeper understanding of where and how people 
 * Open-source: No
 * Demo: Not available
 
-For those who just use Google Analytics to understand their search engine visibility and traffic they get from Google search, there’s the Google Search Console. It is the most accurate way of doing that. It’s completely independent of Google Analytics and you don’t need to add any tracking scripts to your site to use it.
+If you mainly use Google Analytics to understand your visibility in Google search, [Google Search Console](https://search.google.com/search-console) may give you what you need. It shows the queries your site appears for and the clicks your results receive. It's completely independent of Google Analytics and you don’t need to add any tracking scripts to your site to use it.
 
 ### FoxMetrics
 
