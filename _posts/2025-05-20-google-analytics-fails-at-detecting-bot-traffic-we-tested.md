@@ -8,7 +8,6 @@ date: 2025-05-22T10:57:32.789Z
 author: hricha-shandily
 image: /uploads/ga-bot-traffic-test.png
 image-alt: ga-bot-traffic-testing
-last_modified_at: 2026-12-21
 ---
 The traffic you see in Google Analytics could contain bots (or non-human traffic to be more precise). We tested by simulating bot traffic to a test site. Google Analytics recorded it as real traffic. Plausible Analytics rejected it all. 
 
@@ -226,8 +225,6 @@ Accurate analytics are essential for making smart decisions. When bots, crawlers
 * False sense of growth or success: Seeing traffic growth from bots can mask the reality that your actual audience is stagnant—or even shrinking.
 * Polluted user behavior insights: Understanding what real users do on your site becomes much harder when noise from scripts and crawlers is in the mix.
 * False conversions: Bots can accidentally (or deliberately) trigger conversion events, such as submitting forms, reaching thank-you pages, or firing eCommerce purchase events. This can make it look like your campaigns are performing well when in reality, no real user completed the action.
-
-That false sense of growth isn't just a hypothetical risk. In a separate [investigation comparing Search Console with Plausible](https://morningscore.io/google-search-console-has-been-counting-bot-clicks-since-october-31-2026/), Morningscore found that Search Console clicks were up 22% year over year while visits from Google recorded in Plausible were down 43%. They concluded that bots were inflating the search clicks, though server log verification was still pending. Checking the clicks against Plausible changed the story from apparent SEO growth to a decline in recorded visits.
 
 Keeping your analytics clean isn’t about perfection – it’s about removing the obvious noise so you can focus on what matters: your real audience.
 
