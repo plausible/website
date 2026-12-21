@@ -7,6 +7,7 @@ date: 2026-06-11T10:30:00.000Z
 author: hricha-shandily
 image: /uploads/traffic-spike-graph.webp
 image-alt: traffic spike visible in Plausible dashboard
+last_modified_at: 2026-12-21
 ---
 
 Are you seeing a spike in your website traffic? That can be either good news or a warning sign.
@@ -167,6 +168,8 @@ If Organic Search is responsible, check whether the spike came from:
 * A wider increase across many pages
 
 In Plausible, you can use the [Google Search Console integration](https://plausible.io/docs/google-search-console-integration) to see search terms inside your dashboard. You can also open Search Console directly and compare clicks, impressions, average position and CTR for the spike period.
+
+A spike in Search Console clicks alone doesn't establish that more people arrived. [Morningscore found](https://morningscore.io/google-search-console-has-been-counting-bot-clicks-since-october-31-2026/) 2,106 Search Console clicks but only 95 visits from Google in Plausible across 28 pages. They suspected bots. Compare clicks by page with Plausible's Entry Pages report filtered to Google for the same dates. If the spike only appears in Search Console, check tracking on those pages before treating it as traffic growth.
 
 Google's guidance for debugging search traffic changes recommends looking at the Search Console performance report, comparing date ranges, separating search types and checking whether the change is limited to specific pages, queries, countries or devices.
 
