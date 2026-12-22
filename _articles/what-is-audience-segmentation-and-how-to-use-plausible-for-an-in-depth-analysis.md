@@ -58,11 +58,11 @@ If you don’t have a Plausible account yet, you can explore [our live demo](htt
 
 ### Example: Free Trial visitors from Twitter, USA (excluding CO, MN, AZ)  
 
-If we wanted to segment the audience that came to our [Free Trial registration page](https://plausible.io/register), from Twitter, from the USA (but excluding the regions of Colorado, Minnesota and Arizona because we ran paid ads in those regions and only want to understand organic traffic), in the year so far, then we would get this:
+If we wanted to segment the audience that came to our [Free Trial registration page](https://plausible.io/register), from Twitter, from the USA (but excluding the regions of Colorado, Minnesota and Arizona because we ran paid ads in those regions and only want to understand organic traffic), over all time, then we would get this:
 
-![Example of a segment of audience visiting free trial registration page from Twitter, USA](/uploads/plausible-segment-free-trial-visitors.png "Example of a segment of audience visiting free trial registration page from Twitter, USA")
+![Example of a segment of audience visiting free trial registration page from Twitter, USA](/uploads/plausible-segment-free-trial-visitors.webp "Example of a segment of audience visiting free trial registration page from Twitter, USA")
 
-You can explore this exact segment on our [filtered live dashboard](https://plausible.io/plausible.io?filters=((is,country,(US)),(is_not,region,(US-CO,US-MN,US-AZ)),(is,goal,(Visit%2B/register)),(is,utm_source,(Twitter)))&labels=(US:United%2BStates,US-CO:Colorado,US-MN:Minnesota,US-AZ:Arizona)).
+You can explore this exact segment on our [filtered live dashboard](https://plausible.io/plausible.io?f=is,country,US&f=is,goal,Visit%20/register&f=is,utm_source,Twitter&f=is_not,region,US-CO,US-MN,US-AZ&l=US,United%20States&l=US-CO,Colorado&l=US-MN,Minnesota&l=US-AZ,Arizona&period=all).
 
 ### Example: Logged-in users who viewed the Goals Settings page  
 
@@ -70,13 +70,13 @@ Filtering by active users (a custom property) and the Goals Settings page (a Top
 
 From there, we can improve the feature experience or adjust how we market it.
 
-![Example of a segment of audience that was logged in and viewed the Goal Settings page](/uploads/plausible-segment-loggedin-users-viewing-goal-settings.png "Example of a segment of audience that was logged in and viewed the Goal Settings page")
+![Example of a segment of audience that was logged in and viewed the Goal Settings page](/uploads/plausible-segment-loggedin-users-viewing-goal-settings.webp "Example of a segment of audience that was logged in and viewed the Goal Settings page")
 
 ### Example: UK users who upgraded to paid subscription, in the year so far  
 
 This segment tells us how many paid subscriptions (a custom goal) we got from the United Kingdom in the year so far, and what the conversion rate looks like.
 
-![Example of a segment of audience from the United Kingdom who upgraded](/uploads/plausible-segment-uk-paid-subscribers.png "Example of a segment of audience from the United Kingdom who upgraded")
+![Example of a segment of audience from the United Kingdom who upgraded](/uploads/plausible-segment-uk-paid-subscribers.webp "Example of a segment of audience from the United Kingdom who upgraded")
 
 Looking deeper at this report reveals more. For example, we can see that England drove the most conversions from the United Kingdom, and that Chrome has been the most popular browser.
 
@@ -86,7 +86,7 @@ If we wanted to run an ad campaign, we could target by those two factors directl
 
 A simpler use case: understanding which blog authors (tracked as a custom property) generate the most page views and on which posts. This gives a clear picture of writing effectiveness.
 
-![Example of a segment of audience that visited blog pages written by a specific author](/uploads/plausible-segment-author.png "Example of a segment of audience that visited blog pages written by a specific author")
+![Example of a segment of audience that visited blog pages written by a specific author](/uploads/plausible-segment-author.webp "Example of a segment of audience that visited blog pages written by a specific author")
 
 You can also see which pages rank for which keywords from Google. More on that below.
 

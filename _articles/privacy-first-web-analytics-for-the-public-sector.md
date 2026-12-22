@@ -13,7 +13,7 @@ This page covers what public-sector reviews usually ask us: where the data lives
 
 {% include cta-buttons.html %}
 
-![Plausible Analytics for public-sector organizations](/uploads/plausible-public-sector.png "Plausible Analytics for public-sector organizations")
+![A Plausible dashboard faded behind four points: cookieless and privacy-first, EU-owned infrastructure, open source and auditable, centralized multi-site analytics](/uploads/plausible-public-sector.webp "Plausible Analytics for public-sector organizations")
 
 1. Ordered list
 {:toc}

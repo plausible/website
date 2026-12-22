@@ -36,7 +36,7 @@ More than {{ site.data.site.search_console_connected_sites }} sites have connect
 
 {% include cta-buttons.html secondary_link="/plausible.io?f=is,source,Google" secondary_text="See search queries in the demo" %}
 
-![Google Search Console queries alongside website analytics in Plausible](/uploads/google-search-console-plausible-dashboard.png "Google Search Console queries alongside website analytics in Plausible")
+![Google Search Console queries alongside website analytics in Plausible](/uploads/google-search-console-plausible-dashboard.webp "Google Search Console queries alongside website analytics in Plausible")
 
 1. Ordered list
 {:toc}
@@ -47,7 +47,7 @@ In Plausible, you can select **Google** under **Sources** to see the **Search te
 
 Expand the report to compare impressions, click-through rate and average position for each query. Together, these figures show whether a page is appearing more often, earning a larger share of clicks or moving up or down in the results. Compare date ranges to see which searches gained or lost traffic, including terms you were not already tracking.
 
-![Expanded Google search terms report showing visitors, impressions, CTR and position in Plausible](/uploads/google-search-terms-report.png "Google search terms report in Plausible")
+![Expanded Google search terms report showing visitors, impressions, CTR and position in Plausible](/uploads/google-search-terms-report.webp "Google search terms report in Plausible")
 
 ### Find the pages attracting search traffic
 

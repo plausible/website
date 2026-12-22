@@ -62,7 +62,7 @@ Plausible connects the [goals you track](https://plausible.io/docs/custom-event-
 
 If you sell online, [revenue attribution](https://plausible.io/docs/ecommerce-revenue-tracking) reveals whether the assistant sending the most visits is also producing the most orders, revenue or average order value. For longer journeys, [funnels](https://plausible.io/docs/funnel-analysis) show how AI visitors progress from a landing page to signup or checkout.
 
-![Goals report filtered by the AI Assistants channel, showing conversions, conversion rates and revenue](/uploads/ai-assistants-goals-revenue.png "Goals and revenue from AI assistant traffic")
+![Goals report filtered by the AI Assistants channel, showing conversions, conversion rates and revenue](/uploads/ai-assistants-goals-revenue.webp "Goals and revenue from AI assistant traffic")
 
 ## How to track AI traffic with Plausible
 

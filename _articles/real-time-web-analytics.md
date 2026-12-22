@@ -110,7 +110,7 @@ You do not need to enable a separate real-time product or add another tracking s
 
 See an example of a real-time dashboard in Plausible, filtered by a goal, showing how it is being completed in real-time:
 
-![Plausible real-time dashboard filtered by a conversion goal, showing sources, pages, cities, browsers and properties](/uploads/plausible-realtime-dashboard-filtered-by-goal.png "Plausible real-time dashboard filtered by a conversion goal")
+![Plausible real-time dashboard filtered by a conversion goal, showing conversions in the last 30 minutes, cities and browsers](/uploads/plausible-realtime-dashboard-filtered-by-goal.webp "Plausible real-time dashboard filtered by a conversion goal")
 
 ## Plausible vs Google Analytics real-time reports
 
