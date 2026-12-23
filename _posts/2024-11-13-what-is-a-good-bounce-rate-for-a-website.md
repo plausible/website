@@ -5,7 +5,7 @@ description: What is bounce rate, what are some industry benchmarks, and how to
   maintain a lower number?
 slug: bounce-rate
 date: 2024-11-13T15:49:28.697Z
-last_modified_at: 2026-08-03T00:00:00.000Z
+last_modified_at: 2026-12-21
 author: hricha-shandily
 image: /uploads/bounce-rate.png
 image-alt: bounce rates of webpages
@@ -308,6 +308,11 @@ You can optionally experiment with different approaches to help you learn what k
 </style>
 
 <div class="bounce-rate-faq">
+<details>
+  <summary>Does a high bounce rate hurt SEO?</summary>
+  <p>A high bounce rate doesn't automatically mean poor SEO, and lowering the number alone won't guarantee better rankings. Someone can find the answer they need on one page and leave happy. Look at which search queries brought people there, whether the page answered them and whether visitors completed the action the page was meant to support.</a>.</p>
+</details>
+
 <details>
   <summary>Is a 20% or 30% bounce rate good?</summary>
   <p>A bounce rate between 20% and 30% is generally low and can be a positive sign for eCommerce, product, and other websites where visitors are expected to view multiple pages. However, an unusually low bounce rate can sometimes result from duplicate tracking or events being counted as interactions, so confirm that your analytics setup is working correctly.</p>

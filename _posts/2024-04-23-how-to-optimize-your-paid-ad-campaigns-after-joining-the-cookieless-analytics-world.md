@@ -9,9 +9,9 @@ date: 2024-04-25T15:16:05.303Z
 author: hricha-shandily
 image: /uploads/is-google-analytics-illegal.png
 image-alt: How to optimize your paid ads after joining the cookieless analytics world
-last_modified_at: 2026-05-18
+last_modified_at: 2026-12-21
 ---
-Update: Google delayed the third-party cookie phase-out in 2024, then reversed course entirely in April 2025. Chrome will keep third-party cookies with a user-choice model rather than removing them by default. The forced deprecation is no longer planned. The advice below still holds: browser restrictions in Safari and Firefox, tightening regulation and shifting user expectations all point away from cross-site tracking regardless of what Chrome decides.
+Update: Google dropped Chrome's universal third-party cookie phase-out in July 2024, then [dropped the proposed new cookie prompt in April 2025](https://privacysandbox.google.com/blog/privacy-sandbox-next-steps). Chrome kept its existing cookie settings. Google also [announced the retirement of the advertising APIs discussed below in October 2025](https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies), and their documentation is now a [historical archive](https://privacysandbox.google.com/). The point of this post still holds: you can measure useful campaign outcomes without following people across the web.
 
 Advertising has evolved from mass broadcasts to individualized targeting. Earlier, advertising success used to come easier with limited media channels like early TV and radio, because of their sheer novelty and lower competition rates.
 
@@ -25,7 +25,7 @@ Such digital surveillance essentially builds very sophisticated and individualiz
 
 On the other hand, audiences are far more knowledgeable and demand better standards that resonate with their values and preferences. This tug of war between Google Chrome and privacy advocates has led to a time where privacy-consciousness is at an all-time high, and rightfully so.
 
-Naturally, internet-users and governments are unhappy and this made Chrome take down their abundant usage of third-party cookies –– a key element of the tech that makes digital surveillance our daily reality. The “pinpointed advertising” culture has now taken a massive hit.
+Naturally, internet-users and governments are unhappy. Chrome planned to phase out third-party cookies, then backed away. But that doesn't make the privacy problem go away, or make people any happier about being followed around the web.
 
 Let’s explore what we can do as digital advertisers to stay relevant, while respecting user-privacy and staying compliant with privacy-preserving regulatory bodies.
 
@@ -46,21 +46,21 @@ A third-party cookie is a tracking code that is set up on a visitor’s browser 
 
 This data is utilized to create valuable individual user profiles, and understand their behavior patterns and, in turn, behavior predictions. Such insights empower the ad tech to be able to predict clickthrough rates, and help advertisers optimize their ads and targeting reach.
 
-A big use case of that is remarketing campaigns that show “reminder” ads to an audience who have engaged with a brand once but haven’t taken a desired action such as signup or purchase. This won’t be possible without third-party cookies, which provide advertisers with the intelligence to locate previous web visitors and show them their ads.
+A big use case of that is remarketing campaigns that show “reminder” ads to an audience who have engaged with a brand once but haven’t taken a desired action such as signup or purchase. That version of remarketing depends on recognizing previous visitors across websites. Third-party cookies have been one way to do that, but removing them doesn't remove every form of remarketing.
 
 In the offline world, it’d have been like putting an undercover tracker on a customer that came to your grocery store and left. This tracker is engineered by a company that specializes in monitoring people's behaviors and creating detailed profiles. 
 
 Once a customer leaves the store, even if they didn't buy anything, the tracking company (which also works in advertising technology) helps the store's advertising manager. They can follow the customer's journey beyond the store, continually showing them personalized ads for the store, enticing them to return and make a purchase.
 
-That *undercover* tracker is a third-party cookie in a nutshell. Mostly, advertisers don’t employ them directly. This happens automatically, behind the scenes, 24x7, through Google’s services. To put into perspective, websites employ such third-party cookies on a user’s browser through a code snippet from Google Analytics, or an embed from a YouTube video –– whether explicitly disclosed or not.
+That *undercover* tracker is a third-party cookie in a nutshell. Mostly, advertisers don’t employ them directly. This happens automatically, behind the scenes, 24x7, through Google’s services. For example, third-party ad scripts or video embeds can place cookies through a domain other than the site you're visiting. Google Analytics' own measurement cookies are first-party, as we explain in our [cookies guide](/blog/google-analytics-cookies).
 
 Since Google also operates a vast network of Android apps, search engine, and other services to gather loads of first-party and third-party data on individuals, it helps it make its advertising reach and effectiveness very targeted and robust –– something advertisers bear the fruit of.
 
 For this privacy-intrusive nature of third-party cookies, they have been actively criticized by digital privacy advocates. This led to the formation of regulatory bodies like the [GDPR (General Data Protection Regulation)](https://plausible.io/blog/legal-assessment-gdpr-eprivacy) and [CCPA (California Consumer Privacy Act)](https://plausible.io/blog/google-analytics-ccpa), that made the collection and usage of personal data of online users much stricter.
 
-We explain more in depth about third-party cookies, the role of Google in surveillance capitalism, why Chrome is having to phase them out, and what it means for digital marketers in [this article](https://plausible.io/blog/chrome-third-party-cookies).
+We explain more in depth about third-party cookies, the role of Google in surveillance capitalism, what happened to Chrome’s phase-out plans and what it means for digital marketers in [this article](https://plausible.io/blog/chrome-third-party-cookies).
 
-All in all, if you use Google's advertising services — such as on Google Search, YouTube, Google Display Network, Google Shopping, Google Play, and Local Services — and especially rely on remarketing ads to convert sign-ups or other actions, you may need to revisit your advertising strategy. Google Chrome started phasing out third-party cookies for a portion of users but reversed course in April 2025, announcing a user-choice model instead. Third-party cookies remain in Chrome for now, though restrictions in other browsers and tightening regulations make the broader trend clear.
+All in all, if you use Google's advertising services, especially remarketing, it's worth knowing which parts of your strategy depend on recognizing someone across websites. Chrome kept third-party cookies, but browser restrictions and visitor choices still affect what you can measure. Waiting for a universal cookie deadline won't answer that question for your business.
 
 ## Replacements of third-party cookies
 
@@ -70,9 +70,9 @@ Many of these alternatives are not truly privacy-friendly but are more complianc
 
 ### Privacy Sandbox
 
-The Privacy Sandbox is Google’s initiative to build a more private web. It has certain APIs to help advertisers, while staying compliant with regulatory bodies.
+Privacy Sandbox was Google's proposed answer to advertising without third-party cookies. The four advertising APIs below have since been retired. Their descriptions and the concerns that follow explain the approach Google pursued at the time, not tools to adopt now.
 
-In short, the approach followed by them prioritizes concealing personal data points of the Chrome-users, but still tracks our cross-site behavior. So whether they are truly privacy-preserving or not is debatable. Let’s explore the four main advertising APIs that replace the traditional third-party cookies:
+The idea was to conceal individual data points while still using browsing behavior for advertising. Whether that met the privacy expectations of the people being tracked was always debatable.
 
 #### Google’s Privacy Sandbox APIs for private advertising
 
@@ -135,7 +135,7 @@ Such data can prove to be valuable for helping with [audience segmentation](http
 
 ### Server-Side Tracking
 
-Server-side tracking bypasses the need for cookies by moving the tracking from the client-side (a user's Chrome browser) to the server-side (an advertiser or an ad-tech provider). The server tracks user behaviors like clicks, form submissions, or page visits –– making it all first-party to the platform.
+Server-side tracking moves collection from a visitor's browser to your server. It can send events without cookies, but whether cookies or personal identifiers are used depends on the setup. Your server can record actions it confirms, such as a completed signup or purchase, and send them to an analytics or advertising service. Browser-only interactions still need browser code to be observed.
 
 After collecting this data, the advertiser’s server can then communicate directly with other platforms (such as Google Ads) via APIs. Sensitive information is supposed to be handled within the server’s controlled environment and can be hashed to protect identities.
 
@@ -153,7 +153,7 @@ If you decide to do this, be sure to:
 
 Cookies store information on a user’s browser and device. Whereas, “Fingerprinting” services work by collecting various details about a user’s device and browser settings, such as screen resolution, operating system, browser version, installed fonts, etc. These data points are combined to create a unique identifier or "fingerprint" for each user without needing to store any information on their devices.
 
-With this method, you can continue ID’ing users for targeted and retargeted advertising. However, fingerprinting raises even deeper privacy concerns because it is harder for users to detect and control them as compared to cookies. Even Google’s Privacy Sandbox blocks fingerprinting services.
+With this method, you can continue ID’ing users for targeted and retargeted advertising. However, fingerprinting raises even deeper privacy concerns because it is harder for users to detect and control them as compared to cookies. Calling a method “cookieless” does not make it privacy-friendly.
 
 ### Universal IDs
 
@@ -209,15 +209,11 @@ Google matches your business’ first-party data with their databases and behavi
 
 #### Google ads remarketing using server-side tracking
 
-To control the access of your customers’ data while being able to retarget them with ads, you can use [server-side tagging](https://developers.google.com/tag-platform/tag-manager/server-side/ads-remarketing-setup). This will prevent Google Ads (a third party to your business’ data) from accessing your customers’ raw PII, and keep the privacy and security controls with you.
+You can use [server-side tagging](https://developers.google.com/tag-platform/tag-manager/server-side/ads-remarketing-setup) to control what your server sends to Google Ads. Moving the request to your server doesn't, by itself, prevent personal data from reaching Google or remove consent requirements. You still need to choose what to send and check how it will be used.
 
 #### Privacy Sandbox APIs
 
-To effectively adopt Privacy Sandbox APIs (as explained above) into your advertising strategy, start by learning their intricacies to understand how they can really help your strategy. 
-
-You can also participate in Google’s origin trials to get first-hand information and experience with using these APIs and other privacy-compliant advertising solutions that Google continues experimenting with.
-
-You would need to implement these Privacy Sandbox APIs actively; they are not automatically integrated by Google Chrome, Google Analytics 4 (GA4), or Google Ads. It's up to you to incorporate these APIs into your systems and strategies according to your specific needs.
+These are no longer an adoption route. Google retired Topics, Protected Audience, Private Aggregation and Attribution Reporting, among other technologies. If an advertising guide still tells you to build around them, check its date. The [current status of the retired APIs](https://privacysandbox.google.com/) is documented in Google's archive.
 
 ### Other advertising solutions worth exploring
 
@@ -270,6 +266,14 @@ Although we don’t support any tools and tech that intrude on an individual’s
 There are many open-source, private-by-design, [alternatives](https://plausible.io/open-source-website-analytics) to Google Analytics. They are good enough to track essential web metrics like pageviews, bounce rates, traffic sources, exit pages, etc. that do not ever covertly track a user beyond your website.
 
 These tools are good with providing metrics that are [sufficient](https://plausible.io/simple-web-analytics) to optimize your web and brand experience, and also offer a cleaner UI. And they would never need you to be worried about compliances, degrading your web experience with [consent banners] (https://plausible.io/blog/cookie-consent-banners), and putting user trust at risk.
+
+#### What would this look like for one campaign?
+
+Say you're advertising a workshop and want bookings, not a trail of everything a visitor did before finding you. Tag the ad's destination link with UTMs, then measure a completed booking as a goal. In Plausible, select that goal and open the Campaigns tab to see which tagged campaigns brought bookings.
+
+For a simple example, if you spent €200 on a campaign and measured 10 bookings attributed to it, that's €20 per measured booking. You can compare that with another campaign's spend and bookings instead of judging the ads by clicks alone. The spend comes from your ad platform; Plausible doesn't import it automatically.
+
+This won't uncover someone who saw an ad on their phone and booked later on a laptop. It gives you a useful view of the visits and outcomes you measured. Our [paid campaign tracking guide](/blog/google-ads-tracking) walks through the setup and the limits, including what Plausible can and cannot send back to Google Ads.
 
 ### Other important things to keep in mind
 

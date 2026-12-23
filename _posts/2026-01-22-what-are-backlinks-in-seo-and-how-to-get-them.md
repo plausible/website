@@ -5,7 +5,7 @@ description: Learn what backlinks are, how they affect SEO, how to earn quality
   links, avoid bad practices, and track their real impact on traffic.
 slug: backlinks-seo-guide
 date: 2026-01-22T07:34:52.738Z
-last_modified_at: 2026-05-20T00:00:00.000Z
+last_modified_at: 2026-12-21
 author: hricha-shandily
 image: /uploads/plausible-s-backlink-from-wikipedia.png
 image-alt: plausible analytics backlink from wikipedia
@@ -105,9 +105,15 @@ Ten backlinks from ten different authoritative domains would carry more weight t
 
 By now, you have gotten a good idea of what backlinks are! You must be curious about how many backlinks you have and which ones.
 
-All you need to do is open the search engine you use and type backlink checkers and you’ll get a ton of free backlink checkers.
+If you want to see backlinks to your own site for free, start with [Google Search Console's Links report](https://support.google.com/webmasters/answer/9049606):
 
-Just add your domain name and you will get a list of your website’s backlinks, and usually a lot of other info as well.
+1. Open your verified website property and select **Links**.
+2. Under **External links**, open **Top linking sites** to see which sites link to you, or **Top linked pages** to see which pages on your site attract links.
+3. Select an entry to dig into the linking sites and pages.
+
+This is a sample of links Google has found, not a complete, live inventory. Some links may have disappeared since Google found them. It also won't show a competitor's links unless you have access to their property.
+
+For competitor research or more detail, search for backlink checkers. Add a domain name and you'll usually get a list of backlinks along with other reports.
 
 ### Backlink Analytics
 
