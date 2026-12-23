@@ -32,6 +32,8 @@ All of it is set up with checkboxes and GTM triggers:
 * Pageviews on every page, including sites with hash-based routing
 * [File downloads](https://plausible.io/docs/file-downloads-tracking), [form submissions](https://plausible.io/docs/form-submissions-tracking) and [outbound link clicks](https://plausible.io/docs/outbound-link-click-tracking)
 * [404 error pages](https://plausible.io/docs/error-pages-tracking-404)
+* [Selected URL query parameters](https://plausible.io/docs/google-tag-manager-integration#track-query-parameters), such as `lang` or `category`, as custom properties
+* [What visitors search for on your site](https://plausible.io/docs/google-tag-manager-integration#track-site-searches), using the query parameters in your search results URLs
 * [Custom events](https://plausible.io/docs/custom-event-goals) from any GTM trigger, such as button and link clicks
 * Events your site already sends to Google Analytics 4 through the data layer, such as `sign_up`, `add_to_cart` or `purchase`
 * [Revenue](https://plausible.io/docs/ecommerce-revenue-tracking) from purchases and other events

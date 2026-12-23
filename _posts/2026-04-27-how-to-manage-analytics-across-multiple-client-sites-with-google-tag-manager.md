@@ -64,8 +64,10 @@ The Initialization tag has built-in checkboxes for the most common tracking need
 * **File downloads**: track PDF, image and other file downloads automatically
 * **Form submissions**: track form completions across the site
 * **404 error pages**: catch broken links and missing pages
+* **Query Params**: record selected URL query parameters, such as `lang` or `category`, as custom properties
+* **Search Queries**: see what visitors search for on the client's site, using the query parameters in search results URLs
 
-Check what applies, save, and those measurements are live.
+For query parameters and site searches, enable the option and enter the parameter names used on the client's site. The [GTM setup guide](https://plausible.io/docs/google-tag-manager-integration#track-query-parameters) explains how to configure both and see the results in Plausible. Then test the tag and publish the container.
 
 ### Step 5: Add custom event tracking for anything else
 
@@ -96,7 +98,7 @@ Once you have the pattern established, a few GTM practices keep multi-site manag
 The Initialization tag has two options that are useful during development and testing:
 
 * **Capture on Localhost**: unchecked by default. Leave it off during local development so test traffic never reaches the client's Plausible dashboard.
-* **Auto Capture Pageviews**: if unchecked, the Plausible script loads but sends no pageviews automatically. Useful for staging environments where you want the script present but not actively tracking.
+* **Auto Capture Pageviews**: if unchecked, the Plausible script loads but sends no pageviews automatically. Enabled event tracking, including query parameter and site search tracking, can still send events.
 
 For your own traffic, Plausible ignores it automatically once you [add the exclusion setting](https://plausible.io/docs/excluding) to your browser. You can also pause or unpublish tags in GTM entirely without removing them, which is useful when auditing a staging environment.
 
