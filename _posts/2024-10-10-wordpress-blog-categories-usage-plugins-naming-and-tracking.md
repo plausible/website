@@ -8,6 +8,7 @@ date: 2024-10-10T09:38:52.038Z
 author: hricha-shandily
 image: /uploads/wordpress-post-categories.png
 image-alt: "using categories in wordpress "
+last_modified_at: 2026-12-21
 ---
 Most of the time, we visit a site or a blog with a goal (or at least intent) in mind. Imagine you're searching for home workout ideas and land on a fitness blog with hundreds of unorganized posts. You were likely looking for something specific, like "yoga for beginners" or "quick cardio routines."
 
@@ -38,6 +39,12 @@ Basically, categories help in the following: 
 * Providing structure to your site.
 * Helping search engines understand a content piece better (sometimes), and improve SEO.
 * Planning your content better, keeping a balance amongst the things you post.
+
+### Can WordPress Pages have categories?
+
+By default, categories belong to posts, not Pages. So if you're editing an About or Contact page and can't find the Categories box, you haven't missed a setting. A plugin can add categories to Pages if you need them; we cover plugins for those extra needs [below](#wordpress-plugins-to-enhance-and-simplify-category-management).
+
+A **category page** means something different. WordPress automatically creates an archive listing the posts in each category, often at a URL like `/category/recipes/`. You don't need to create a separate Page and assign it a category for that archive to exist.
 
 ## What is the difference between categories and tags in WordPress?
 
@@ -84,8 +91,6 @@ You can use the bulk actions to delete multiple categories at once.
 When a category is deleted, all the posts listed under that category get auto-assigned to the default category. From our example above, a deleted post would have gone into the default “Uncategorized” category.
 
 If a post was under multiple categories, the other categories would remain unaffected.
-
-The other thing to note is that pages don’t have categories in WordPress, this is only related to blog posts.
 
 ### How to convert categories to tags?
 

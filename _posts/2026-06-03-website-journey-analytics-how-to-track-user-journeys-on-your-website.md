@@ -7,6 +7,7 @@ date: 2026-06-04T14:58:06.000Z
 author: hricha-shandily
 image: /uploads/website-user-journeys-exploration.png
 image-alt: User Journeys report in Plausible Analytics
+last_modified_at: 2026-12-21
 ---
 People do not experience your website one page at a time. They arrive with a goal, move between pages and events, get answers, get stuck, compare options, drop off, or convert. User journey data helps you see those paths instead of looking at each page in isolation.
 
@@ -173,6 +174,12 @@ Dashboard [filters](https://plausible.io/docs/filters-segments) also apply to Us
 * Any other available dashboard dimension
 
 This helps you compare how different audiences move through your site. For example, you can check whether visitors from a paid campaign go from the landing page to signup, whether mobile visitors drop off earlier than desktop visitors, or whether visitors from a specific country take a different path through your docs or pricing pages.
+
+### Turning a path into something to investigate
+
+Say you want to know whether your docs help people sign up. Start with the signup goal as the end point and work backwards. If the docs appear in those paths, click through to see which pages preceded them. You might find a route from a comparison page to the docs and then to signup that you hadn't thought to measure as a funnel.
+
+Now compare mobile and desktop visitors using the device filter. If that route appears less often on mobile, check whether the relevant links are easy to find and use on a phone. The path doesn't prove the links are the problem, but it gives you a specific question to investigate. That's more useful than deciding the docs need a new call-to-action just because they have plenty of pageviews.
 
 ## GA4 Path Exploration vs Plausible User Journeys
 

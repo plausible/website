@@ -5,7 +5,7 @@ description: What is A/B testing, real examples, and how to run A/B tests on a
   website and analyze the results.
 slug: ab-testing
 date: 2025-06-23T09:33:05.092Z
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-21
 author: hricha-shandily
 image: /uploads/ab-testing-layout.png
 image-alt: a/b testing of a landing page layout
@@ -112,6 +112,8 @@ If there are more versions, divide equally still. For a A/B/C/D test, you could 
 Again, this can be achieved programmatically or with the A/B testing tool of your choice.
 
 **5. Let the test run long enough**\
+Before launching, work out whether your traffic can support the test. Use the planning section of our [A/B test significance calculator](/ab-test-significance-calculator#how-many-visitors-does-your-test-need) with your current conversion rate and the smallest improvement worth acting on. It estimates how many visitors each version needs. Compare that with the traffic the tested page actually receives, remembering that you're splitting it between variants. A small button-copy improvement may need more traffic than you can realistically wait for.
+
 Be patient—don’t stop the test too early. You need enough data from both versions to get trustworthy results. A general rule: run it for at least one full business cycle, to account for day-to-day variation.
 
 Also, resist the urge to constantly check results. Looking too soon (and making decisions based on early results) can lead to false positives. Stick to your planned test duration.
@@ -130,7 +132,7 @@ If you want to see how the rest of the dashboard looks, feel free to explore our
 
 ### How to set up A/B test tracking in Plausible?
 
-You can make use of [custom properties](https://plausible.io/docs/custom-props/introduction) (available on the Business plan) to see analytics for different tested versions of your website elements. You can attach custom properties in two ways:
+You can make use of [custom properties](https://plausible.io/docs/custom-props/introduction) to see analytics for different tested versions of your website elements. You can attach custom properties in two ways:
 
 **With a pageview**
 

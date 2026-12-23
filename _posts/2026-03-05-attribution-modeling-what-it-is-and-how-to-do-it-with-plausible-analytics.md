@@ -9,6 +9,7 @@ date: 2026-03-05T11:38:13.415Z
 author: hricha-shandily
 image: /uploads/attribution-modeling.png
 image-alt: attribution modeling with privacy-friendly web analytics tool
+last_modified_at: 2026-12-21
 ---
 Attribution modeling is how marketing teams decide where growth really comes from. In other words, it’s about attributing the touchpoints (specific channels, campaigns, ads, etc.) that led someone to take a desired action (like purchase, sign up, etc.) in your business.
 
@@ -39,6 +40,20 @@ Credit is shared across multiple interactions. This can be evenly shared, weight
 Each model has a purpose and a context where it’s most relevant. Which one a business uses depends on what questions they want answered.
 
 But eventually, the goal is to answer relevant business questions like where to allocate budget, which campaign to stop, which to keep running, etc.
+
+### The same sale, three different answers
+
+Imagine someone finds your shop through Google, returns through an Instagram ad and later buys a €120 pair of shoes after clicking your newsletter. If you could observe all three interactions, the models would divide the credit like this:
+
+| Model | Google | Instagram ad | Newsletter |
+| --- | --- | --- | --- |
+| First-touch | €120 | €0 | €0 |
+| Last-touch | €0 | €0 | €120 |
+| Linear multi-touch | €40 | €40 | €40 |
+
+Same shoes, same sale. The answer changes because the question changes: what introduced the shop, what preceded the purchase or what appeared along the way? None of these models proves which interaction caused the sale.
+
+This is an illustration of the models, not a journey Plausible would stitch together across separate visits. Keeping that distinction in mind helps you choose useful measurements without pretending you can see everything.
 
 ## Why is traditional attribution becoming less reliable?
 
@@ -156,17 +171,18 @@ How to use this info:
 
 This is especially useful for paid campaigns, email, and bottom-of-funnel activity.
 
-### 3. Use Entry pages to approximate first-touch attribution
+### 3. See which Entry pages lead to conversions
+{: #use-entry-pages-to-approximate-first-touch-attribution}
 
-To understand what creates demand, look at your Entry pages report, while still having the dashboard filtered by the goal in question. 
+To see which pages start visits that convert, look at your Entry pages report, while still having the dashboard filtered by the goal in question. 
 
 Entry pages show where sessions begin. When you filter by conversions, you can see which landing pages tend to start journeys that result in goal completions.
 
 ![first-touch-attribution-in-plausible-analytics](/uploads/first-touch-attribution-in-plausible-analytics.png "first-touch-attribution-in-plausible-analytics")
 
-This is your practical first-touch view as you’ll discover:
+This tells you about the first page of the converting visit, not the person's first-ever interaction with your business. You’ll discover:
 
-* Which blog posts introduce converting users
+* Which blog posts start visits that convert
 * Which feature pages attract high-intent visitors
 * Which content pieces generate qualified traffic
 * Which landing pages (esp. if they’re from an ad/marketing campaign) converted
@@ -237,7 +253,7 @@ This also adds behavioral context to your source-level attribution.
 Taken together, this gives you:
 
 * A demand capture view through sources
-* A demand creation view through entry pages
+* A view of where converting visits begin through entry pages
 * A campaign optimization layer through UTMs
 * A behavioral layer through funnels
 
